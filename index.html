@@ -1,0 +1,2070 @@
+
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#eeeeee">
+
+<title data-i18n="pageTitle">An-Nur — Informasi Pondok Pesantren An-Nur</title>
+
+<!-- Google Fonts -->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+<!-- Font Awesome -->
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+
+<style>
+:root {
+    --background: #f1f1f1;
+    --dark: #171717;
+    --muted: #858585;
+    --white: #ffffff;
+    --radius: 25px;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Inter', sans-serif;
+    background: #e7e7e7;
+    color: var(--dark);
+    -webkit-font-smoothing: antialiased;
+}
+
+button, input {
+    font: inherit;
+}
+
+button {
+    cursor: pointer;
+}
+
+.container {
+    width: 100%;
+    max-width: 430px;
+    min-height: 100vh;
+    margin: 0 auto;
+    overflow: hidden;
+    background: var(--background);
+}
+
+/* =========================
+   HERO SECTION
+========================= */
+
+.hero {
+    height: 350px;
+    position: relative;
+    isolation: isolate;
+    background:
+        linear-gradient(180deg, rgba(0, 0, 0, .26), rgba(0, 0, 0, .16)),
+        url('./fadli.jpg') center / cover no-repeat;
+}
+
+/* =========================
+   HEADER
+========================= */
+
+.header {
+    position: absolute;
+    top: 13px;
+    left: 12px;
+    right: 12px;
+    display: grid;
+    grid-template-columns: 58px 1fr 58px;
+    align-items: center;
+    z-index: 5;
+}
+
+.user-avatar {
+    width: 56px;
+    height: 56px;
+    overflow: hidden;
+    border: 2px solid rgba(255,255,255,.62);
+    border-radius: 50%;
+    background: #d7ddc4;
+    box-shadow: 0 4px 14px rgba(22,38,26,.14);
+}
+
+.user-avatar img {
+    width: 100%;
+    height: 100%;
+    display: block;
+    object-fit: cover;
+    object-position: center 28%;
+}
+
+.language-picker {
+    position: relative;
+    justify-self: center;
+}
+
+.location-label {
+    padding: 9px 12px;
+    border: 1px solid rgba(255,255,255,.25);
+    border-radius: 24px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 7px;
+    background: rgba(255,255,255,.16);
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(12px);
+    color: rgba(255,255,255,.96);
+    text-shadow: 0 1px 5px rgba(27,45,29,.22);
+    font-size: 12px;
+    font-weight: 600;
+    white-space: nowrap;
+    transition: background .2s ease;
+}
+
+.location-label:hover,
+.location-label[aria-expanded="true"] {
+    background: rgba(255,255,255,.28);
+}
+
+.location-label .language-chevron {
+    font-size: 9px;
+    transition: transform .2s ease;
+}
+
+.location-label[aria-expanded="true"] .language-chevron {
+    transform: rotate(180deg);
+}
+
+.language-menu {
+    position: absolute;
+    top: calc(100% + 9px);
+    left: 50%;
+    z-index: 20;
+    width: 176px;
+    padding: 6px;
+    display: none;
+    transform: translateX(-50%);
+    border: 1px solid rgba(25,35,27,.08);
+    border-radius: 15px;
+    background: rgba(255,255,255,.97);
+    box-shadow: 0 12px 32px rgba(20,35,24,.2);
+}
+
+.language-menu.show {
+    display: grid;
+    gap: 3px;
+}
+
+.language-option {
+    width: 100%;
+    padding: 10px 11px;
+    border: 0;
+    border-radius: 10px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    color: #303630;
+    background: transparent;
+    text-align: left;
+    font-size: 12px;
+}
+
+.language-option:hover,
+.language-option.active {
+    color: #263b52;
+    background: #edf4fc;
+}
+
+.language-option i {
+    font-size: 14px;
+    visibility: hidden;
+}
+
+.language-option.active i {
+    visibility: visible;
+}
+
+.language-error {
+    display: none;
+    margin: 4px 8px 6px;
+    color: #a12622;
+    font-size: 11px;
+    line-height: 1.4;
+}
+
+.language-error.show {
+    display: block;
+}
+
+.profile-btn {
+    width: 56px;
+    height: 56px;
+    border: 1px solid rgba(255,255,255,.18);
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: white;
+    background: rgba(255,255,255,.18);
+    backdrop-filter: blur(14px);
+    -webkit-backdrop-filter: blur(14px);
+    font-size: 17px;
+    transition: .25s ease;
+}
+
+.profile-btn:hover {
+    background: rgba(255,255,255,.4);
+    transform: scale(1.05);
+}
+
+.hero-greeting {
+    position: absolute;
+    top: 200px;
+    left: 12px;
+    right: 12px;
+    z-index: 4;
+    color: white;
+    text-shadow: 0 2px 10px rgba(25,42,26,.15);
+}
+
+.hero-greeting h1 {
+    font-size: 28px;
+    line-height: 1.12;
+    font-weight: 600;
+    letter-spacing: -.9px;
+}
+
+.hero-greeting p {
+    margin-top: 4px;
+    color: rgb(255, 255, 255);
+    font-size: 13.5px;
+    font-weight: 600;
+    letter-spacing: .1px;
+    text-shadow:
+        0 1px 3px rgb(0 0 0 / 36%), 0 2px 10px rgba(0, 0, 0, .42);
+}
+
+/* =========================
+   SEARCH BAR
+========================= */
+
+.search-wrapper {
+    position: absolute;
+    left: 7px;
+    right: 7px;
+    bottom: 20px;
+
+    height: 63px;
+    padding: 6px 7px 6px 17px;
+
+    display: flex;
+    align-items: center;
+    gap: 11px;
+
+    border: 1px solid rgba(255,255,255,.55);
+    border-radius: 40px;
+
+    background: rgba(255,255,255,.38);
+    backdrop-filter: blur(18px);
+    -webkit-backdrop-filter: blur(18px);
+
+    box-shadow:
+        0 5px 20px rgba(0,0,0,.08),
+        inset 0 1px 1px rgba(255,255,255,.25);
+
+    z-index: 4;
+}
+
+.search-icon {
+    color: rgba(255,255,255,.95);
+    font-size: 17px;
+}
+
+.search-wrapper input {
+    flex: 1;
+    width: 100%;
+    min-width: 0;
+
+    border: none;
+    outline: none;
+    background: transparent;
+
+    color: white;
+    font-size: 13px;
+    font-weight: 500;
+}
+
+.search-wrapper input::placeholder {
+    color: rgba(255,255,255,.95);
+    opacity: 1;
+}
+
+.search-wrapper input::-webkit-search-cancel-button {
+    cursor: pointer;
+    filter: brightness(0);
+    opacity: .85;
+}
+
+.filter-btn {
+    width: 46px;
+    height: 46px;
+    flex-shrink: 0;
+
+    border: none;
+    border-radius: 50%;
+
+    background: white;
+    color: #242424;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    font-size: 17px;
+    transition: .25s ease;
+}
+
+.filter-btn:hover {
+    background: #ededed;
+    transform: rotate(25deg);
+}
+
+.filter-btn:active {
+    transform: scale(.92);
+}
+
+/* =========================
+   MAIN CONTENT
+========================= */
+
+.content {
+    padding: 25px 14px 18px;
+}
+
+.section-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.section-title {
+    font-size: 15px;
+    font-weight: 750;
+    letter-spacing: -.6px;
+}
+
+.view-all {
+    text-decoration: none;
+    color: #333;
+
+    font-size: 11px;
+    font-weight: 500;
+
+    transition: .2s;
+}
+
+.view-all:hover {
+    color: #999;
+}
+
+.section-subtitle {
+    margin-top: 3px;
+    font-size: 11px;
+    font-weight: 400;
+    color: var(--muted);
+}
+
+/* =========================
+   FILTER PANEL
+========================= */
+
+.filter-panel {
+    margin-top: 15px;
+    padding: 15px;
+
+    background: white;
+    border: 1px solid #eaeaea;
+    border-radius: 17px;
+
+    box-shadow: 0 8px 25px rgba(0,0,0,.05);
+
+    display: none;
+    animation: slideDown .25s ease;
+}
+
+@keyframes slideDown {
+    from {
+        opacity: 0;
+        transform: translateY(-7px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.filter-heading {
+    font-size: 12px;
+    font-weight: 700;
+    margin-bottom: 12px;
+}
+
+.filter-options {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 7px;
+}
+
+.filter-option {
+    padding: 8px 14px;
+
+    border: 1px solid #e8e8e8;
+    border-radius: 30px;
+
+    background: #fff;
+    color: #555;
+
+    font-size: 10px;
+    font-weight: 500;
+
+    transition: .2s;
+}
+
+.filter-option:hover {
+    border-color: #222;
+}
+
+.filter-option.active {
+    background: #191919;
+    color: white;
+    border-color: #191919;
+}
+
+/* =========================
+   EMPTY CAR SECTION
+========================= */
+
+.car-placeholder {
+    display: none;
+    min-height: 92px;
+    margin: 0 0 16px;
+    padding: 18px 15px;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    flex-direction: column;
+    background: white;
+    border-radius: 18px;
+    text-align: center;
+}
+
+.car-placeholder.show {
+    display: flex;
+}
+
+.car-placeholder i {
+    font-size: 24px;
+    color: #aaa;
+    margin-bottom: 10px;
+}
+
+.car-placeholder p {
+    font-size: 12px;
+    color: #777;
+}
+
+/* FEATURE SECTION */
+
+.airpods-feature {
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+    padding: 18px 15px 22px;
+    overflow: hidden;
+    color: #202522;
+    background: #eef1ee;
+    border-top: 1px solid #e2e6e2;
+}
+
+.rental-creator {
+    position: relative;
+    min-height: 200px;
+    overflow: hidden;
+    border: 1px solid rgba(255,255,255,.4);
+    border-radius: 22px;
+    color: #242a25;
+    background:
+        radial-gradient(ellipse at 82% 100%, rgb(28 92 173 / 72%), transparent 49%),
+    linear-gradient(135deg, #dceafa00 0%, #b2d0f385 58%, #006adde8 100%);
+    box-shadow: 0 12px 30px rgba(0,0,0,.2);
+}
+
+.rental-creator-head {
+    display: flex;
+    align-items: center;
+    gap: 9px;
+    padding: 14px 14px 0;
+}
+
+.rental-creator-avatar {
+    width: 31px;
+    height: 31px;
+    display: grid;
+    place-items: center;
+    border-radius: 50%;
+    color: #f5ffe9;
+    background: linear-gradient(135deg, #1476e8, #1760d2);
+    font-size: 15px;
+}
+
+.rental-creator-name {
+    font-size: 12px;
+    font-weight: 700;
+}
+
+.rental-token-count {
+    display: inline-flex;
+    align-items: center;
+    gap: 5px;
+    color: #5a5c58;
+    font-size: 10px;
+    font-weight: 600;
+}
+
+.rental-creator-message {
+    max-width: 290px;
+    margin: 8px 14px 0 16px;
+    color: rgba(48,52,48,.7);
+    font-size: 10px;
+    line-height: 1.4;
+}
+
+.rental-creator-art {
+    position: absolute;
+    left: 14px;
+    bottom: 20px;
+    width: 48%;
+    height: 85px;
+}
+
+.rental-art-tile {
+    position: absolute;
+    width: 76px;
+    height: 67px;
+    overflow: hidden;
+    border: 1px solid rgba(255,255,255,.62);
+    border-radius: 15px;
+    background: rgba(188,219,222,.88);
+    box-shadow: 0 7px 18px rgba(53,78,70,.14);
+}
+
+.rental-art-tile img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.rental-art-tile:nth-child(1) {
+    left: 8px;
+    bottom: 0;
+    transform: rotate(-8deg);
+}
+
+.rental-art-tile:nth-child(2) {
+    left: 72px;
+    top: 0;
+    transform: rotate(7deg);
+}
+
+.rental-art-tile:nth-child(3) {
+    left: 48px;
+    bottom: -7px;
+    width: 68px;
+    height: 72px;
+    border: 0;
+    background: transparent;
+    box-shadow: none;
+    transform: rotate(-13deg);
+}
+
+.rental-creator-tools {
+    position: absolute;
+    right: 10px;
+    bottom: 12px;
+    width: 48%;
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) 42px;
+    gap: 7px;
+}
+
+.rental-creator-tool {
+    min-height: 29px;
+    padding: 0 8px;
+    border: 1px solid rgba(255,255,255,.46);
+    border-radius: 18px;
+    color: rgba(255,255,255,.95);
+    background: rgba(255,255,255,.15);
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(12px);
+    font-size: 9px;
+    cursor: pointer;
+}
+
+.rental-creator-tool.active {
+    color: #30402e;
+    background: rgba(255,255,255,.68);
+}
+
+.beach-section {
+    width: 100%;
+    max-width: 390px;
+    margin: 0 auto;
+    padding: 8px 0 20px;
+    overflow: hidden;
+}
+
+.beach-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 20px 0px 0px 10px;
+}
+
+.beach-title-heading {
+    font-size: 15px;
+    font-weight: 750;
+    letter-spacing: -.6px;
+}
+
+.beach-view-all {
+    color: #1a1a1a;
+    font-size: 11px;
+    font-weight: 700;
+    text-decoration: none;
+}
+
+.beach-section-subtitle {
+    padding: 5px 10px 20px;
+    color: #858585;
+    font-size: 11px;
+}
+
+.beach-slider {
+    display: flex;
+    gap: 13px;
+    overflow-x: auto;
+    overflow-y: hidden;
+    padding: 0 10px;
+    scroll-snap-type: x mandatory;
+    scrollbar-width: none;
+    -webkit-overflow-scrolling: touch;
+}
+
+.beach-slider::-webkit-scrollbar {
+    display: none;
+}
+
+.beach-card {
+    position: relative;
+    flex: 0 0 224px;
+    height: 207px;
+    border-radius: 25px;
+    overflow: hidden;
+    scroll-snap-align: start;
+    isolation: isolate;
+    background: #ddd;
+}
+
+.beach-card img.beach-image {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    z-index: -2;
+}
+
+.beach-card::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    z-index: -1;
+    background: linear-gradient(
+        to bottom,
+        rgba(0,0,0,.02) 25%,
+        rgba(0,0,0,.08) 48%,
+        rgba(0,0,0,.58) 100%
+    );
+}
+
+.beach-section .glass-button {
+    position: absolute;
+    top: 17px;
+    right: 16px;
+    width: 47px;
+    height: 47px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: rgba(255,255,255,.95);
+    font-size: 17px;
+    background: rgba(255,255,255,.20);
+    border: 1px solid rgba(255,255,255,.38);
+    border-radius: 50%;
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(12px);
+    box-shadow:
+        0 4px 15px rgba(0,0,0,.08),
+        inset 0 1px 1px rgba(255,255,255,.25);
+    cursor: pointer;
+    transition: .3s ease;
+}
+
+.beach-section .glass-button:hover {
+    background: rgba(255,255,255,.35);
+    transform: scale(1.06);
+}
+
+.beach-info {
+    position: absolute;
+    bottom: 14px;
+    left: 0;
+    width: 100%;
+    text-align: center;
+    color: #fff;
+}
+
+.beach-title {
+    font-size: 16px;
+    font-weight: 700;
+    letter-spacing: .2px;
+    margin-bottom: 7px;
+    text-transform: uppercase;
+}
+
+.beach-subtitle {
+    font-size: 12px;
+    font-weight: 400;
+    letter-spacing: .3px;
+    text-transform: uppercase;
+    opacity: .95;
+}
+
+.travel-card {
+    width: calc(100% + 28px);
+    margin: 0 -14px;
+    padding: 30px 24px 15px;
+    background: transparent;
+    border-radius: 0;
+    overflow: hidden;
+    text-align: center;
+    position: relative;
+}
+
+.travel-image-area {
+    width: 100%;
+    height: 260px;
+    position: relative;
+    margin: 0 auto 10px;
+}
+
+.travel-photo {
+    position: absolute;
+    width: 145px;
+    height: 190px;
+    object-fit: cover;
+    border-radius: 22px;
+    border: 2px solid rgba(255,255,255,.9);
+    box-shadow: 0 10px 25px rgba(25,45,75,.12);
+}
+
+.travel-photo-left {
+    top: 5px;
+    left: 12px;
+    transform: rotate(-8deg);
+    z-index: 1;
+}
+
+.travel-photo-right {
+    top: 17px;
+    right: 12px;
+    transform: rotate(8deg);
+    z-index: 2;
+}
+
+.travel-photo-center {
+    width: 155px;
+    height: 200px;
+    top: 45px;
+    left: 50%;
+    transform: translateX(-50%) rotate(2deg);
+    z-index: 3;
+    border: 3px solid rgba(255,255,255,.95);
+    box-shadow: 0 12px 30px rgba(20,35,60,.19);
+}
+
+.travel-card-content {
+    position: relative;
+    z-index: 5;
+}
+
+.travel-card-content h2 {
+    font-size: 19px;
+    font-weight: 750;
+    line-height: 1.35;
+    letter-spacing: -.8px;
+    color: #17191e;
+    margin-bottom: 7px;
+}
+
+.travel-card-content p {
+    font-size: 12.5px;
+    color: #777d87;
+    line-height: 1.5;
+    margin-bottom: 16px;
+}
+
+.create-trip-btn {
+    width: 100%;
+    max-width: 225px;
+    height: 42px;
+    border: 1px solid rgba(255,255,255,.35);
+    border-radius: 50px;
+    background: linear-gradient(135deg, #1476e8, #1760d2);
+    color: #fff;
+    font-family: inherit;
+    font-size: 12px;
+    font-weight: 650;
+    cursor: pointer;
+    box-shadow: 0 5px 14px rgba(25,103,215,.19);
+    transition: all .3s ease;
+}
+
+.create-trip-btn i {
+    margin-left: 6px;
+    font-size: 11px;
+}
+
+.booking-reminder-card {
+    width: 100%;
+    min-height: 94px;
+    margin: 0px;
+    padding: 14px 14px 14px 18px;
+    border: 1px solid rgba(255,255,255,.05);
+    border-radius: 16px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+    overflow: hidden;
+    background: linear-gradient(135deg, #17202c 0%, #202534 58%, #272938 100%);
+    box-shadow: 0 12px 28px rgba(24,28,40,.16);
+    text-align: left;
+}
+
+.booking-reminder-content {
+    min-width: 0;
+    align-self: flex-start;
+    padding-top: 2px;
+}
+
+.booking-reminder-content h3 {
+    margin: 0 0 7px;
+    color: #f7f8fb;
+    font-size: 12px;
+    font-weight: 800;
+    line-height: 1.2;
+}
+
+.booking-reminder-content p {
+    max-width: 215px;
+    margin: 0;
+    color: rgba(238,240,245,.67);
+    font-size: 10.5px;
+    line-height: 1.45;
+}
+
+.booking-reminder-icon {
+    width: 76px;
+    height: 65px;
+    flex: 0 0 76px;
+    border-radius: 18px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: linear-gradient(135deg, #1476e8, #1760d2);
+    box-shadow: inset 0 1px 1px rgba(255,255,255,.12);
+    color: rgba(255,255,255,.72);
+    font-size: 24px;
+}
+
+.friends-section {
+    padding: 26px 10px 0;
+}
+
+.friends-heading {
+    font-size: 12px;
+    font-weight: 800;
+    margin-bottom: 8px;
+    text-transform: uppercase;
+}
+
+.friends-bottom {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.friends-description {
+    font-size: 12px;
+    font-weight: 500;
+    text-transform: uppercase;
+    white-space: nowrap;
+}
+
+.friends-avatars {
+    display: flex;
+    align-items: center;
+    padding-right: 2px;
+}
+
+.friends-avatars img {
+    width: 25px;
+    height: 25px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 2px solid #fff;
+    margin-left: -5px;
+}
+
+.more-friends {
+    width: 27px;
+    height: 27px;
+    margin-left: -4px;
+    border-radius: 50%;
+    background: #222;
+    color: #fff;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border: 2px solid white;
+    font-size: 9px;
+    font-weight: 700;
+    z-index: 2;
+}
+
+.rental-actions {
+    display: grid;
+    gap: 10px;
+}
+
+.rental-action {
+    width: 100%;
+    min-height: 62px;
+    padding: 0 18px;
+    border: 0;
+    border-radius: 19px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    font-size: 13px;
+    font-weight: 650;
+    cursor: pointer;
+    transition: transform .18s ease;
+}
+
+.rental-action:active {
+    transform: scale(.985);
+}
+
+.rental-action-primary {
+    color: #151515;
+    background: rgba(255,255,255,.96);
+    box-shadow: 0 8px 20px rgba(24,35,28,.1);
+}
+
+.rental-action-arrow {
+    width: 32px;
+    height: 32px;
+    display: grid;
+    place-items: center;
+    border-radius: 50%;
+    background: #f1f1f1;
+}
+
+.rental-action-secondary {
+    min-height: 60px;
+    justify-content: center;
+    border: 1px solid #d9dfda;
+    color: #29312d;
+    background: #e2e7e3;
+}
+
+.rental-carousel {
+    width: 100%;
+    overflow-x: auto;
+    overflow-y: hidden;
+    border-radius: 24px;
+    scrollbar-width: none;
+    scroll-snap-type: x mandatory;
+    overscroll-behavior-x: contain;
+    touch-action: pan-x pan-y;
+}
+
+.rental-carousel::-webkit-scrollbar {
+    display: none;
+}
+
+.rental-track {
+    display: flex;
+    gap: 10px;
+    width: 100%;
+    height: 250px;
+}
+
+.rental-post {
+    position: relative;
+    flex: 0 0 100%;
+    min-width: 0;
+    height: 100%;
+    overflow: hidden;
+    border: 1px solid rgba(255,255,255,.3);
+    border-radius: 25px;
+    background: #30343b;
+    box-shadow: 0 12px 28px rgba(19,24,21,.2);
+    scroll-snap-align: start;
+    cursor: pointer;
+}
+
+.rental-post-image {
+    width: 100%;
+    height: 100%;
+    display: block;
+    object-fit: cover;
+    object-position: center 36%;
+}
+
+.rental-post-shade {
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(180deg, rgba(0,0,0,.3), transparent 38%, rgba(0,0,0,.72));
+}
+
+.rental-post-profile {
+    position: absolute;
+    top: 13px;
+    left: 14px;
+    z-index: 2;
+    display: flex;
+    align-items: center;
+    gap: 9px;
+    color: white;
+    text-shadow: 0 1px 5px rgba(0,0,0,.6);
+}
+
+.rental-post-profile img {
+    width: 40px;
+    height: 40px;
+    border: 1px solid rgba(255,255,255,.9);
+    border-radius: 50%;
+    object-fit: cover;
+}
+
+.rental-post-profile strong {
+    display: block;
+    font-size: 12px;
+    font-weight: 600;
+}
+
+.rental-post-profile small {
+    display: block;
+    margin-top: 2px;
+    color: rgba(255,255,255,.82);
+    font-size: 10px;
+}
+
+.rental-verified {
+    color: #55a4ff;
+    font-size: 9px;
+}
+
+.rental-more {
+    position: absolute;
+    top: 11px;
+    right: 11px;
+    z-index: 3;
+    width: 40px;
+    height: 40px;
+    border: 1px solid rgba(255,255,255,.25);
+    border-radius: 50%;
+    color: white;
+    background: rgba(255,255,255,.25);
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(12px);
+}
+
+.rental-post-details {
+    position: absolute;
+    left: 14px;
+    right: 12px;
+    bottom: 12px;
+    z-index: 2;
+    color: white;
+    text-shadow: 0 1px 5px rgba(0,0,0,.8);
+}
+
+.rental-post-stats {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    margin-bottom: 6px;
+    font-size: 10px;
+}
+
+.rental-post-details p {
+    overflow: hidden;
+    font-size: 10px;
+    line-height: 1.35;
+    white-space: nowrap;
+    text-overflow: ellipsis;
+}
+
+.rental-pagination {
+    min-height: 10px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 8px;
+}
+
+.rental-dot {
+    width: 7px;
+    height: 7px;
+    border: 0;
+    border-radius: 8px;
+    background: rgba(39,49,43,.28);
+}
+
+.rental-dot.active {
+    width: 19px;
+    background: #27322c;
+}
+
+.rental-bottom-nav {
+    position: fixed;
+    left: 50%;
+    bottom: 12px;
+    z-index: 20;
+    width: min(410px, calc(100% - 24px));
+    height: 70px;
+    padding: 8px 10px;
+    transform: translateX(-50%);
+    display: flex;
+    align-items: center;
+    border: 1px solid rgba(255,255,255,.72);
+    border-radius: 28px;
+    background: rgba(255,255,255,.62);
+    box-shadow:
+        0 10px 28px rgba(30,38,48,.16),
+        inset 0 1px 1px rgba(255,255,255,.85);
+    backdrop-filter: blur(20px) saturate(130%);
+    -webkit-backdrop-filter: blur(20px) saturate(130%);
+    opacity: 1;
+    transform: translate(-50%, 0);
+    transition:
+        opacity .55s cubic-bezier(.4, 0, .2, 1),
+        transform .55s cubic-bezier(.4, 0, .2, 1);
+}
+
+.rental-bottom-nav.is-fading {
+    opacity: 0;
+    transform: translate(-50%, 18px) scale(.96);
+    pointer-events: none;
+}
+
+.rental-nav-item {
+    min-width: 0;
+    height: 54px;
+    flex: 1;
+    border: 0;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #596777;
+    background: transparent;
+    transition: color .2s ease, transform .2s ease;
+}
+
+.rental-nav-item i {
+    font-size: 18px;
+}
+
+.rental-nav-item.active {
+    color: white;
+}
+
+.rental-nav-item.active i {
+    width: 48px;
+    height: 48px;
+    display: grid;
+    place-items: center;
+    border-radius: 50%;
+    color: white;
+    background: linear-gradient(135deg, #1476e8, #1760d2);
+    box-shadow: 0 7px 16px rgba(20,118,232,.32);
+}
+
+.rental-nav-item span {
+    display: none;
+}
+
+/* =========================
+   RESPONSIVE
+========================= */
+
+@media (min-width: 600px) {
+    body {
+        padding: 30px 15px;
+    }
+
+    .container {
+        min-height: 600px;
+        border-radius: 22px;
+        box-shadow: 0 15px 50px rgba(0,0,0,.10);
+    }
+
+    .hero {
+        border-radius: 22px 22px 0 0;
+    }
+}
+
+@media (max-width: 350px) {
+    .hero {
+        height: 175px;
+    }
+
+    .content {
+        padding-left: 12px;
+        padding-right: 12px;
+    }
+
+    .rental-art-tile:nth-child(2) {
+        left: 44px;
+    }
+
+    .rental-art-tile:nth-child(3) {
+        left: 30px;
+    }
+
+    .rental-creator-tools {
+        width: 49%;
+        grid-template-columns: minmax(0, 1fr) 36px;
+    }
+
+    .rental-creator-tool {
+        padding: 0 6px;
+        font-size: 8px;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<div class="container">
+
+    <!-- HERO -->
+    <section class="hero">
+
+        <!-- HEADER -->
+        <header class="header">
+            <div class="user-avatar">
+                <img src="./annur.png" alt="logo an-nur ">
+            </div>
+            <div class="language-picker">
+                <button
+                    class="location-label"
+                    id="languageToggle"
+                    type="button"
+                    aria-label="Select language"
+                    aria-haspopup="menu"
+                    aria-expanded="false"
+                    aria-controls="languageMenu"
+                >
+                    <i class="fa-solid fa-globe"></i>
+                    <span id="currentLanguage">Indonesia</span>
+                    <i class="fa-solid fa-chevron-down language-chevron"></i>
+                </button>
+                <div class="language-menu" id="languageMenu" role="menu" aria-label="Choose language">
+                    <button class="language-option active" type="button" role="menuitem" data-language="id">
+                        <span>Indonesia</span><i class="fa-solid fa-check" aria-hidden="true"></i>
+                    </button>
+                    <button class="language-option" type="button" role="menuitem" data-language="en">
+                        <span>English</span><i class="fa-solid fa-check" aria-hidden="true"></i>
+                    </button>
+                    <button class="language-option" type="button" role="menuitem" data-language="ar">
+                        <span>العربية</span><i class="fa-solid fa-check" aria-hidden="true"></i>
+                    </button>
+                    <p class="language-error" id="languageError" role="status" aria-live="polite"></p>
+                </div>
+            </div>
+            <button class="profile-btn" aria-label="Open menu">
+                <i class="fa-solid fa-bars"></i>
+            </button>
+        </header>
+
+        <div class="hero-greeting">
+            <h1 data-i18n="greeting">Selamat Datang</h1>
+            <p data-i18n="heroSubtitle">Pondok Pesantren An-Nur Sumber Taman</p>
+        </div>
+
+        <!-- SEARCH -->
+        <form class="search-wrapper" id="searchForm">
+
+            <i class="fa-solid fa-magnifying-glass search-icon"></i>
+
+            <input
+                type="search"
+                id="searchInput"
+                placeholder="search your destination"
+                data-i18n-placeholder="searchPlaceholder"
+                autocomplete="off"
+            >
+
+            <button
+                type="button"
+                class="filter-btn"
+                id="filterBtn"
+                aria-label="Open filters"
+                data-i18n-aria-label="filterToggle"
+                aria-expanded="false"
+            >
+                <i class="fa-solid fa-arrow-right"></i>
+            </button>
+
+        </form>
+
+    </section>
+
+    <!-- CONTENT -->
+    <main class="content">
+
+        <!-- EMPTY STATE -->
+        <div class="car-placeholder" id="carPlaceholder">
+            <i class="fa-solid fa-xmark"></i>
+            <p data-i18n="emptyCars">
+                Start exploring your favorite cars.
+            </p>
+        </div>
+
+        <div class="section-header">
+
+            <h2 class="section-title" data-i18n="topChoice">
+                Top Choice Cars
+            </h2>
+
+            <a href="#" class="view-all" id="viewAll" data-i18n="viewAll">
+                View all
+            </a>
+
+        </div>
+
+        <p class="section-subtitle" data-i18n="tripPrompt">
+            Planning your trip?
+        </p>
+
+        <!-- FILTER -->
+        <div class="filter-panel" id="filterPanel">
+
+            <h3 class="filter-heading" data-i18n="filterHeading">
+                Choose car category
+            </h3>
+
+            <div class="filter-options">
+
+                <button class="filter-option active" data-category="all" data-i18n="all">
+                    All
+                </button>
+
+                <button class="filter-option" data-category="luxury" data-i18n="luxury">
+                    Luxury
+                </button>
+
+                <button class="filter-option" data-category="suv" data-i18n="suv">
+                    SUV
+                </button>
+
+                <button class="filter-option" data-category="sport" data-i18n="sport">
+                    Sport
+                </button>
+
+            </div>
+
+        </div>
+
+    </main>
+
+    <section class="airpods-feature" aria-label="AirPods inspiration">
+        <section class="rental-carousel" aria-label="AirPods post carousel">
+            <div class="rental-track">
+                <article class="rental-post" role="link" tabindex="0"
+                    data-title="Informasi Pendaftaran Santri Baru"
+                    data-description="Informasi lengkap mengenai proses pendaftaran santri baru Pondok Pesantren Annur. Temukan persyaratan, jadwal, dan langkah yang perlu dipersiapkan untuk bergabung bersama keluarga Annur."
+                    data-image="https://i.pinimg.com/736x/05/51/7c/05517c7c72324025eb3211238d71c134.jpg"
+                    data-author="Naila Faza Aisyi Nadhira"
+                    data-author-image="https://i.pinimg.com/736x/82/44/f6/8244f61037a522a4911692b991d52890.jpg"
+                    data-rating="4.9"
+                    data-reviews="1245">
+                    <img class="rental-post-image" src="https://i.pinimg.com/736x/05/51/7c/05517c7c72324025eb3211238d71c134.jpg" alt="Alana Maesya portrait">
+                    <div class="rental-post-shade"></div>
+                    <header class="rental-post-profile">
+                        <img src="https://i.pinimg.com/736x/82/44/f6/8244f61037a522a4911692b991d52890.jpg" alt="">
+                        <span><strong>Naila Faza Aisyi Nadhira </strong><small data-i18n="editorialTeam">Tim Redaksi</small></span>
+                    </header>
+                    <button class="rental-more" aria-label="More post options"><i class="fa-solid fa-ellipsis-vertical"></i></button>
+                    <footer class="rental-post-details">
+                        <div class="rental-post-stats">
+                            <span><i class="fa-solid fa-heart"></i> 1245</span>
+                            <span><i class="fa-solid fa-comment"></i> 173</span>
+                            <span><i class="fa-solid fa-share"></i> 229</span>
+                        </div>
+                        <p data-i18n="newStudentInfo">Informasi Pendaftaran Santri Baru</p>
+                        <p>#psb #annur #probolinggo</p>
+                    </footer>
+                </article>
+                <article class="rental-post" role="link" tabindex="0"
+                    data-title="Hari-hari Baik, Momen-momen Indah"
+                    data-description="Catatan tentang hari-hari penuh makna, kebersamaan, dan momen-momen indah yang layak dikenang. Setiap perjalanan menghadirkan pengalaman baru untuk tumbuh bersama."
+                    data-image="https://i.pinimg.com/736x/40/b9/70/40b97054e5e5dba4bc74b9553c982b4d.jpg"
+                    data-author="Zadiel Mirbath Al-Bash"
+                    data-author-image="https://i.pinimg.com/736x/e9/40/c7/e940c79e37476823a81e6d0e22eed341.jpg"
+                    data-rating="4.8"
+                    data-reviews="982">
+                    <img class="rental-post-image" src="https://i.pinimg.com/736x/40/b9/70/40b97054e5e5dba4bc74b9553c982b4d.jpg" alt="Alana Maesya portrait">
+                    <div class="rental-post-shade"></div>
+                    <header class="rental-post-profile">
+                        <img src="https://i.pinimg.com/736x/e9/40/c7/e940c79e37476823a81e6d0e22eed341.jpg" alt="">
+                        <span><strong>Zadiel Mirbath Al-Bash</strong><small data-i18n="editorialTeam">Tim Redaksi</small></span>
+                    </header>
+                    <button class="rental-more" aria-label="More post options"><i class="fa-solid fa-ellipsis-vertical"></i></button>
+                    <footer class="rental-post-details">
+                        <div class="rental-post-stats">
+                            <span><i class="fa-regular fa-heart"></i> 982</span>
+                            <span><i class="fa-regular fa-comment"></i> 146</span>
+                            <span><i class="fa-regular fa-paper-plane"></i> 201</span>
+                        </div>
+                        <p data-i18n="goodMoments">Hari-hari baik, momen-momen indah.</p>
+                        <p>#daily #beautiful #moments</p>
+                    </footer>
+                </article>
+                <article class="rental-post" role="link" tabindex="0"
+                    data-title="Hari ini Aku Menjadi Diriku Sendiri"
+                    data-description="Pencarian jati diri tidak selalu harus dibuat rumit. Melalui gaya, ekspresi, dan hal-hal sederhana dalam keseharian, kita dapat belajar lebih percaya untuk menjadi diri sendiri."
+                    data-image="https://i.pinimg.com/1200x/04/cc/f3/04ccf3e64f18785896d4b3b9f43d5766.jpg"
+                    data-author="Fadli Iwan Saputra"
+                    data-author-image="https://i.pinimg.com/1200x/f7/8c/e0/f78ce0a1a51e19a9ae82fbae6ac87cb0.jpg"
+                    data-rating="4.9"
+                    data-reviews="1502">
+                    <img class="rental-post-image" src="https://i.pinimg.com/1200x/04/cc/f3/04ccf3e64f18785896d4b3b9f43d5766.jpg" alt="Alana Maesya portrait">
+                    <div class="rental-post-shade"></div>
+                    <header class="rental-post-profile">
+                        <img src="https://i.pinimg.com/1200x/f7/8c/e0/f78ce0a1a51e19a9ae82fbae6ac87cb0.jpg" alt="">
+                        <span><strong>Fadli Iwan Saputra</strong><small data-i18n="editorialTeam">Tim Redaksi</small></span>
+                    </header>
+                    <button class="rental-more" aria-label="More post options"><i class="fa-solid fa-ellipsis-vertical"></i></button>
+                    <footer class="rental-post-details">
+                        <div class="rental-post-stats">
+                            <span><i class="fa-regular fa-heart"></i> 1502</span>
+                            <span><i class="fa-regular fa-comment"></i> 218</span>
+                            <span><i class="fa-regular fa-paper-plane"></i> 304</span>
+                        </div>
+                        <p data-i18n="beingMyself">Hari ini aku menjadi diriku sendiri.</p>
+                        <p>#style #portrait #goodvibes</p>
+                    </footer>
+                </article>
+            </div>
+        </section>
+
+        <div class="rental-pagination" aria-label="Post slides">
+            <button class="rental-dot active" aria-label="Slide 1"></button>
+            <button class="rental-dot" aria-label="Slide 2"></button>
+            <button class="rental-dot" aria-label="Slide 3"></button>
+        </div>
+
+        <article class="rental-creator">
+            <header class="rental-creator-head">
+                <span class="rental-creator-avatar"><i class="fa-solid fa-fire"></i></span>
+                <span class="rental-creator-name">Alamsyah Almalibari</span>
+                <span class="rental-token-count">
+            </header>
+            <p class="rental-creator-message" data-i18n="creatorMessage">
+                Congratulations! You've just received 55 free tokens. Let's put them to work and create something truly amazing!
+            </p>
+            <div class="rental-creator-art" aria-hidden="true">
+                <span class="rental-art-tile">
+                    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQzsewjAe9G5fKDvkmMb_Y1BeMesUHc3K6YWzmsh5HmIg&s=10" alt="">
+                </span>
+                <span class="rental-art-tile">
+                    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ7_d1rC6VzS1JEq8gQ3Z7F93Jad9bt8l7AlUGx-ftPuQ&s=10" alt="">
+                </span>
+                <span class="rental-art-tile">
+                    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSXbJdLtC-dpz-nLFBm3zznVAxSlK34l4m6TJ8n0C4SMA&s=10" alt="">
+                </span>
+            </div>
+            <div class="rental-creator-tools" aria-label="Creation options">
+                <button class="rental-creator-tool active" aria-pressed="true" data-i18n="generateVideo">Generate video</button>
+                <button class="rental-creator-tool" aria-label="More creation tools" data-i18n-aria-label="moreCreationTools" aria-pressed="false">
+                    <i class="fa-solid fa-share-nodes"></i>
+                </button>
+                <button class="rental-creator-tool" aria-pressed="false" data-i18n="stickers">Stickers</button>
+                <button class="rental-creator-tool" aria-label="Next" aria-pressed="false">
+                    <i class="fa-solid fa-earth-asia"></i>
+                </button>
+            </div>
+        </article>
+
+        <div class="beach-section">
+            <div class="beach-header">
+                <h2 class="beach-title-heading" data-i18n="pondokPrograms">Program Pondok</h2>
+                <a href="#" class="beach-view-all" data-i18n="viewAll">Lihat semua</a>
+            </div>
+            <p class="beach-section-subtitle" data-i18n="discoverPrograms">Cari tahu program-program kami</p>
+
+            <div class="beach-slider" id="beachSlider">
+                <div class="beach-card">
+                    <img class="beach-image"
+                    src="https://i.pinimg.com/736x/90/da/0d/90da0dae59e9bca017137a40227ae34f.jpg"
+                    alt="Goa Beach">
+                    <button class="glass-button" aria-label="Save beach">
+                        <i class="fa-solid fa-globe"></i>
+                    </button>
+                    <div class="beach-info">
+                        <div class="beach-title" data-i18n="sorogan">Sorogan</div>
+                        <div class="beach-subtitle" data-i18n="specializationProgram">Program Peminatan</div>
+                    </div>
+                </div>
+
+                <div class="beach-card">
+                    <img class="beach-image"
+                    src="https://i.pinimg.com/1200x/b7/25/dc/b725dc2dbba62d6735f9e4f38693ee24.jpg"
+                    alt="Jimbaran Beach">
+                    <button class="glass-button" aria-label="Save beach">
+                        <i class="fa-solid fa-globe"></i>
+                    </button>
+                    <div class="beach-info">
+                        <div class="beach-title" data-i18n="quranStudy">Ngaji</div>
+                        <div class="beach-subtitle" data-i18n="coreProgram">Program Inti</div>
+                    </div>
+                </div>
+
+                <div class="beach-card">
+                    <img class="beach-image"
+                    src="https://i.pinimg.com/1200x/48/7d/ac/487daca6835d051ce6b50b463f20b1ca.jpg"
+                    alt="Tropical Beach">
+                    <button class="glass-button" aria-label="Save beach">
+                        <i class="fa-solid fa-globe"></i>
+                    </button>
+                    <div class="beach-info">
+                        <div class="beach-title" data-i18n="languageClass">Kelas Bahasa</div>
+                        <div class="beach-subtitle" data-i18n="coreProgram">Program Inti</div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="friends-section">
+                <div class="friends-heading" data-i18n="annurInstitutions">Lembaga An-Nur</div>
+                <div class="friends-bottom">
+                    <div class="friends-description" data-i18n="exploreOtherInfo">Jelajahi informasi lainnya</div>
+                    <div class="friends-avatars">
+                        <img src="https://i.pinimg.com/736x/4a/f6/ef/4af6efb62440c7a655f9607707546a06.jpg" alt="Friend">
+                        <img src="https://i.pinimg.com/236x/5d/c0/19/5dc019e9fa1cfe3160327f366a8bb639.jpg" alt="Friend">
+                        <img src="https://i.pinimg.com/736x/ce/95/e8/ce95e8d917109c0591c9f9872f3d4bef.jpg" alt="Friend">
+                        <img src="https://i.pinimg.com/1200x/c8/d6/47/c8d64787fc1217df7b107cae22822f23.jpg" alt="Friend">
+                        <div class="more-friends">2+</div>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+
+        <div class="rental-actions">
+            <button class="rental-action rental-action-primary">
+                <span data-i18n="exploreAirPods">Explore AirPods</span>
+                <span class="rental-action-arrow"><i class="fa-solid fa-arrow-right"></i></span>
+            </button>
+            <button class="rental-action rental-action-secondary" data-i18n="compareModels">Compare Models</button>
+        </div>
+
+        <div class="travel-card">
+            <div class="travel-image-area">
+                <img class="travel-photo travel-photo-left"
+                    src="https://i.pinimg.com/736x/d4/96/a3/d496a339333c6a2c2571d6b2271441f6.jpg"
+                    alt="Pemandangan perjalanan">
+                <img class="travel-photo travel-photo-right"
+                    src="https://i.pinimg.com/736x/c6/71/a5/c671a5ee722c48325b09b533cc746ff1.jpg"
+                    alt="Pemandangan alam">
+                <img class="travel-photo travel-photo-center"
+                    src="https://i.pinimg.com/736x/94/6a/cb/946acbfa0bfee53834165291146cc0f0.jpg"
+                    alt="Pemandangan dari pesawat">
+            </div>
+
+            <div class="travel-card-content">
+                <h2 data-i18n="feedbackTitle">Kirimkan Kritik &amp; Saran Anda</h2>
+                <p data-i18n="feedbackText">Sampaikan kritik dan saran Anda untuk membantu kami menjadi lebih baik.</p>
+                <button class="create-trip-btn" id="createTrip">
+                    <span data-i18n="sendNow">Kirimkan Sekarang</span>
+                    <i class="fa-solid fa-arrow-right"></i>
+                </button>
+            </div>
+        </div>
+
+        <div class="booking-reminder-card">
+            <div class="booking-reminder-content">
+                <h3 data-i18n="poweredBy">Didukung oleh An-Nur Probolinggo</h3>
+                <p data-i18n="officialWebsite">Website resmi An-Nur Probolinggo sebagai pusat informasi pendidikan.</p>
+            </div>
+            <div class="booking-reminder-icon" aria-hidden="true">
+                <i class="fa-solid fa-code"></i>
+            </div>
+        </div>
+
+        <nav class="rental-bottom-nav" aria-label="Navigasi utama">
+            <button class="rental-nav-item">
+                <i class="fa-brands fa-whatsapp"></i><span data-i18n="whatsapp">WhatsApp</span>
+            </button>
+            <button class="rental-nav-item">
+                <i class="fa-solid fa-camera"></i><span data-i18n="gallery">Galeri</span>
+            </button>
+            <button class="rental-nav-item active" aria-current="page">
+                <i class="fa-solid fa-house"></i><span data-i18n="home">Beranda</span>
+            </button>
+            <button class="rental-nav-item">
+                <i class="fa-solid fa-earth-asia"></i><span data-i18n="news">Berita</span>
+            </button>
+            <button class="rental-nav-item">
+                <i class="fa-solid fa-location-dot"></i><span data-i18n="location">Lokasi</span>
+            </button>
+        </nav>
+    </section>
+
+</div>
+
+<script>
+const filterBtn = document.getElementById('filterBtn');
+const filterPanel = document.getElementById('filterPanel');
+const searchForm = document.getElementById('searchForm');
+const searchInput = document.getElementById('searchInput');
+const viewAll = document.getElementById('viewAll');
+
+const filterOptions = document.querySelectorAll('.filter-option');
+const carPlaceholder = document.getElementById('carPlaceholder');
+const languageToggle = document.getElementById('languageToggle');
+const languageMenu = document.getElementById('languageMenu');
+const languagePicker = document.querySelector('.language-picker');
+const languageOptions = document.querySelectorAll('.language-option');
+const currentLanguage = document.getElementById('currentLanguage');
+
+const translations = {
+    en: {
+        pageTitle: 'An-Nur — Information for An-Nur Islamic Boarding School',
+        greeting: 'Welcome',
+        heroSubtitle: 'An-Nur Islamic Boarding School, Sumber Taman',
+        searchPlaceholder: 'Search for information',
+        filterToggle: 'Open filters',
+        topChoice: 'Latest Programs',
+        viewAll: 'View all',
+        tripPrompt: 'View Islamic boarding school events',
+        filterHeading: 'Choose a category',
+        all: 'All',
+        luxury: 'Community',
+        suv: 'Congregation',
+        sport: 'Students',
+        emptyCars: 'No information was found.',
+        creatorMessage: 'Congratulations to Alam for winning third place in the Kitab Reading Competition at the 14th Al-Huda commemoration event.',
+        generateVideo: 'View video',
+        moreCreationTools: 'More creation tools',
+        stickers: 'Stickers',
+        image: 'Image',
+        exploreAirPods: 'Management Structure',
+        compareModels: 'Academic Calendar',
+        home: 'Home',
+        whatsapp: 'WhatsApp',
+        gallery: 'Gallery',
+        news: 'News',
+        location: 'Location',
+        newStudentInfo: 'New Student Registration Information',
+        goodMoments: 'Good days and beautiful moments.',
+        beingMyself: 'Just being myself today.',
+        pondokPrograms: 'Islamic Boarding School Programs',
+        discoverPrograms: 'Explore our programs',
+        specializationProgram: 'Specialization Program',
+        coreProgram: 'Core Program',
+        annurInstitutions: 'An-Nur Institutions',
+        exploreOtherInfo: 'Explore other information',
+        sorogan: 'Sorogan',
+        quranStudy: 'Quran Study',
+        languageClass: 'Language Class',
+        feedbackTitle: 'Send Us Your Criticism and Suggestions',
+        feedbackText: 'Send your criticism and suggestions to help us improve.',
+        sendNow: 'Send Now',
+        poweredBy: 'Powered by An-Nur Probolinggo',
+        officialWebsite: 'The official An-Nur Probolinggo website and education information center.',
+        editorialTeam: 'Editorial Team',
+        searchResult: 'Searching for '
+    },
+    id: {
+        pageTitle: 'An-Nur — Informasi Pondok Pesantren An-Nur',
+        greeting: 'Selamat Datang',
+        heroSubtitle: 'Pondok Pesantren An-Nur Sumber Taman',
+        searchPlaceholder: 'Cari Informasi Kami di Sini',
+        filterToggle: 'Buka filter',
+        topChoice: 'Agenda Terbaru',
+        viewAll: 'Lihat semua',
+        tripPrompt: 'Lihat Acara Pondok Pesantren',
+        filterHeading: 'Pilih kategori ',
+        all: 'Semua',
+        luxury: 'Masyarakat',
+        suv: 'Jamaah',
+        sport: 'Santri',
+        emptyCars: 'Tidak ditemukan informasi semacam ini.',
+        creatorMessage: 'Selamat kepada Ananda Alam atas keberhasilannya meraih juara 3 lomba baca kitab pada acara haul ke-14 Al-Huda.',
+        generateVideo: 'Lihat Video',
+        moreCreationTools: 'Alat kreasi lainnya',
+        stickers: 'Lihat Foto',
+        image: 'Gambar',
+        exploreAirPods: 'Struktur Pengurus',
+        compareModels: 'Kalender Pendidikan',
+        home: 'Beranda',
+        whatsapp: 'WhatsApp',
+        gallery: 'Galeri',
+        news: 'Berita',
+        location: 'Lokasi',
+        newStudentInfo: 'Informasi Pendaftaran Santri Baru',
+        goodMoments: 'Hari-hari baik, momen-momen indah.',
+        beingMyself: 'Hari ini aku menjadi diriku sendiri.',
+        pondokPrograms: 'Program Pondok',
+        discoverPrograms: 'Cari tahu program-program kami',
+        specializationProgram: 'Program Peminatan',
+        coreProgram: 'Program Inti',
+        annurInstitutions: 'Lembaga An-Nur',
+        exploreOtherInfo: 'Jelajahi informasi lainnya',
+        sorogan: 'Sorogan',
+        quranStudy: 'Ngaji',
+        languageClass: 'Kelas Bahasa',
+        feedbackTitle: 'Kirimkan Kritik & Saran Anda',
+        feedbackText: 'Sampaikan kritik dan saran Anda untuk membantu kami menjadi lebih baik.',
+        sendNow: 'Kirimkan Sekarang',
+        poweredBy: 'Didukung oleh An-Nur Probolinggo',
+        officialWebsite: 'Website resmi An-Nur Probolinggo sebagai pusat informasi pendidikan.',
+        editorialTeam: 'Tim Redaksi',
+        searchResult: 'Mencari informasi untuk '
+    },
+    ar: {
+        pageTitle: 'النور - معلومات مدرسة النور الداخلية',
+        greeting: 'مرحباً بكم',
+        heroSubtitle: 'مدرسة النور الداخلية، سومبر تامان',
+        searchPlaceholder: 'ابحث عن المعلومات',
+        filterToggle: 'فتح المرشحات',
+        topChoice: 'أحدث البرامج',
+        viewAll: 'عرض الكل',
+        tripPrompt: 'عرض فعاليات المدرسة الداخلية',
+        filterHeading: 'اختر فئة',
+        all: 'الكل',
+        luxury: 'المجتمع',
+        suv: 'الجمهور',
+        sport: 'الطلاب',
+        emptyCars: 'لم يتم العثور على معلومات.',
+        creatorMessage: 'تهانينا للأخ علم لفوزه بالمركز الثالث في مسابقة قراءة الكتب ضمن فعالية الذكرى السنوية الرابعة عشرة للحُدَى.',
+        generateVideo: 'عرض الفيديو',
+        moreCreationTools: 'أدوات الإبداع الأخرى',
+        stickers: 'عرض الصور',
+        image: 'صورة',
+        exploreAirPods: 'هيكل الإدارة',
+        compareModels: 'التقويم الأكاديمي',
+        home: 'الرئيسية',
+        whatsapp: 'واتساب',
+        gallery: 'المعرض',
+        news: 'الأخبار',
+        location: 'الموقع',
+        newStudentInfo: 'معلومات تسجيل الطلاب الجدد',
+        goodMoments: 'أيام سعيدة ولحظات جميلة.',
+        beingMyself: 'أنا اليوم على طبيعتي.',
+        pondokPrograms: 'برامج المدرسة الداخلية',
+        discoverPrograms: 'تعرّف على برامجنا',
+        specializationProgram: 'برنامج التخصص',
+        coreProgram: 'البرنامج الأساسي',
+        annurInstitutions: 'مؤسسات النور',
+        exploreOtherInfo: 'استكشف معلومات أخرى',
+        sorogan: 'سوروغان',
+        quranStudy: 'تدريس القرآن',
+        languageClass: 'فصل اللغة',
+        feedbackTitle: 'أرسل انتقادك واقتراحاتك',
+        feedbackText: 'أرسل انتقادك واقتراحاتك لمساعدتنا على التحسين.',
+        sendNow: 'أرسل الآن',
+        poweredBy: 'بدعم من النور بروبولينجو',
+        officialWebsite: 'الموقع الرسمي للنور بروبولينجو كمركز للمعلومات التعليمية.',
+        editorialTeam: 'فريق التحرير',
+        searchResult: 'البحث عن '
+    }
+};
+
+let selectedLanguage = 'id';
+let lastDestination = '';
+
+function applyLanguage(language) {
+    selectedLanguage = language;
+    const copy = translations[language];
+    document.documentElement.lang = language;
+    document.documentElement.dir = language === 'ar' ? 'rtl' : 'ltr';
+    currentLanguage.textContent =
+        language === 'id' ? 'Indonesia' :
+        language === 'ar' ? 'العربية' : 'English';
+    languageToggle.setAttribute(
+        'aria-label',
+        language === 'id' ? 'Pilih bahasa' :
+        language === 'ar' ? 'اختر اللغة' : 'Select language'
+    );
+    document.title = copy.pageTitle;
+
+    document.querySelectorAll('[data-i18n]').forEach(element => {
+        element.textContent = copy[element.dataset.i18n];
+    });
+
+    document.querySelectorAll('[data-i18n-placeholder]').forEach(element => {
+        element.placeholder = copy[element.dataset.i18nPlaceholder];
+    });
+
+    document.querySelectorAll('[data-i18n-aria-label]').forEach(element => {
+        element.setAttribute('aria-label', copy[element.dataset.i18nAriaLabel]);
+    });
+
+    languageOptions.forEach(option => {
+        option.classList.toggle('active', option.dataset.language === language);
+    });
+
+    if (lastDestination) {
+        carPlaceholder.querySelector('p').textContent =
+            copy.searchResult + lastDestination + '...';
+    }
+}
+
+languageToggle.addEventListener('click', () => {
+    const isOpen = languageMenu.classList.toggle('show');
+    languageToggle.setAttribute('aria-expanded', String(isOpen));
+});
+
+languageOptions.forEach(option => {
+    option.addEventListener('click', () => {
+        applyLanguage(option.dataset.language);
+        languageMenu.classList.remove('show');
+        languageToggle.setAttribute('aria-expanded', 'false');
+        languageToggle.focus();
+    });
+});
+
+document.addEventListener('click', event => {
+    if (!languagePicker.contains(event.target)) {
+        languageMenu.classList.remove('show');
+        languageToggle.setAttribute('aria-expanded', 'false');
+    }
+});
+
+document.addEventListener('keydown', event => {
+    if (event.key === 'Escape') {
+        languageMenu.classList.remove('show');
+        languageToggle.setAttribute('aria-expanded', 'false');
+    }
+});
+
+applyLanguage(selectedLanguage);
+
+let placeholderTimer;
+
+function showPlaceholderTemporarily(message) {
+    window.clearTimeout(placeholderTimer);
+    carPlaceholder.querySelector('p').textContent = message;
+    carPlaceholder.classList.add('show');
+    carPlaceholder.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
+
+    placeholderTimer = window.setTimeout(() => {
+        carPlaceholder.classList.remove('show');
+    }, 1000);
+}
+
+// FILTER BUTTON
+filterBtn.addEventListener('click', () => {
+    filterPanel.classList.remove('show');
+    filterBtn.setAttribute('aria-expanded', 'false');
+    showPlaceholderTemporarily(
+        lastDestination
+            ? translations[selectedLanguage].searchResult + lastDestination + '...'
+            : translations[selectedLanguage].emptyCars
+    );
+});
+
+// SEARCH DESTINATION
+searchForm.addEventListener('submit', (event) => {
+    event.preventDefault();
+
+    const destination = searchInput.value.trim();
+
+    if (!destination) {
+        searchInput.focus();
+        return;
+    }
+
+    console.log('Destination:', destination);
+
+    lastDestination = destination;
+    showPlaceholderTemporarily(
+        translations[selectedLanguage].searchResult + destination + '...'
+    );
+});
+
+// FILTER CATEGORY
+filterOptions.forEach(option => {
+    option.addEventListener('click', () => {
+
+        filterOptions.forEach(item => {
+            item.classList.remove('active');
+        });
+
+        option.classList.add('active');
+
+        const category = option.dataset.category;
+
+        console.log('Selected category:', category);
+    });
+});
+
+// VIEW ALL
+viewAll.addEventListener('click', (event) => {
+    event.preventDefault();
+
+    console.log('View all cars');
+});
+
+const rentalCarousel = document.querySelector('.rental-carousel');
+const rentalSlides = [...document.querySelectorAll('.rental-post')];
+const rentalDots = document.querySelectorAll('.rental-dot');
+
+const openRentalArticle = (card) => {
+    const params = new URLSearchParams({
+        title: card.dataset.title || '',
+        description: card.dataset.description || '',
+        image: card.dataset.image || '',
+        author: card.dataset.author || '',
+        authorImage: card.dataset.authorImage || '',
+        rating: card.dataset.rating || '',
+        reviews: card.dataset.reviews || ''
+    });
+
+    window.location.href = `article.html?${params.toString()}`;
+};
+
+rentalSlides.forEach(card => {
+    card.addEventListener('click', event => {
+        if (event.target.closest('.rental-more')) return;
+        openRentalArticle(card);
+    });
+
+    card.addEventListener('keydown', event => {
+        if (event.key === 'Enter' || event.key === ' ') {
+            event.preventDefault();
+            openRentalArticle(card);
+        }
+    });
+});
+
+rentalDots.forEach((dot, index) => {
+    dot.addEventListener('click', () => {
+        rentalCarousel.scrollTo({
+            left: rentalSlides[index].offsetLeft - rentalSlides[0].offsetLeft,
+            behavior: 'smooth'
+        });
+        rentalDots.forEach(item => item.classList.remove('active'));
+        dot.classList.add('active');
+    });
+});
+
+rentalCarousel.addEventListener('scroll', () => {
+    const activeIndex = rentalSlides.reduce((closestIndex, slide, index) => {
+        const distance = Math.abs(
+            slide.offsetLeft - rentalSlides[0].offsetLeft - rentalCarousel.scrollLeft
+        );
+        const closestDistance = Math.abs(
+            rentalSlides[closestIndex].offsetLeft -
+            rentalSlides[0].offsetLeft -
+            rentalCarousel.scrollLeft
+        );
+        return distance < closestDistance ? index : closestIndex;
+    }, 0);
+
+    rentalDots.forEach((dot, index) => {
+        dot.classList.toggle('active', index === activeIndex);
+    });
+}, { passive: true });
+
+document.querySelectorAll('.rental-creator-tool').forEach(tool => {
+    tool.addEventListener('click', () => {
+        document.querySelectorAll('.rental-creator-tool').forEach(item => {
+            const selected = item === tool;
+            item.classList.toggle('active', selected);
+            item.setAttribute('aria-pressed', String(selected));
+        });
+    });
+});
+
+document.querySelectorAll('.beach-section .glass-button').forEach(button => {
+    button.addEventListener('click', function() {
+        const icon = this.querySelector('i');
+        icon.classList.toggle('fa-regular');
+        icon.classList.toggle('fa-solid');
+        this.style.background =
+            icon.classList.contains('fa-solid')
+            ? 'rgba(255,255,255,0.42)'
+            : 'rgba(255,255,255,0.20)';
+    });
+});
+
+document.getElementById('createTrip')?.addEventListener('click', function() {
+    window.alert('Start Your Journey!');
+});
+
+document.querySelectorAll('.rental-nav-item').forEach(item => {
+    item.addEventListener('click', () => {
+        document.querySelectorAll('.rental-nav-item').forEach(nav => {
+            nav.classList.remove('active');
+        });
+        item.classList.add('active');
+    });
+});
+
+const bottomNav = document.querySelector('.rental-bottom-nav');
+const secondaryAction = document.querySelector('.rental-action-secondary');
+
+if (bottomNav && secondaryAction) {
+    const updateBottomNav = () => {
+        const actionTop = secondaryAction.getBoundingClientRect().top + window.scrollY;
+        const hideThreshold = actionTop - window.innerHeight + 70;
+
+        if (window.scrollY >= hideThreshold) {
+            bottomNav.classList.add('is-fading');
+        } else {
+            bottomNav.classList.remove('is-fading');
+        }
+    };
+
+    window.addEventListener('scroll', updateBottomNav, { passive: true });
+    updateBottomNav();
+}
+</script>
+
+</body>
+</html>
