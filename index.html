@@ -248,6 +248,15 @@ button {
         0 1px 3px rgb(0 0 0 / 36%), 0 2px 10px rgba(0, 0, 0, .42);
 }
 
+.desktop-greeting,
+.desktop-hero-subtitle {
+    display: none;
+}
+
+.hero-timeline {
+    display: none;
+}
+
 /* =========================
    SEARCH BAR
 ========================= */
@@ -502,6 +511,10 @@ button {
         radial-gradient(ellipse at 82% 100%, rgb(28 92 173 / 72%), transparent 49%),
     linear-gradient(135deg, #dceafa00 0%, #b2d0f385 58%, #006adde8 100%);
     box-shadow: 0 12px 30px rgba(0,0,0,.2);
+}
+
+.rental-creator-section {
+    width: 100%;
 }
 
 .rental-creator-head {
@@ -1036,7 +1049,6 @@ button {
     border: 1px solid rgba(255,255,255,.3);
     border-radius: 25px;
     background: #30343b;
-    box-shadow: 0 12px 28px rgba(19,24,21,.2);
     scroll-snap-align: start;
     cursor: pointer;
 }
@@ -1230,17 +1242,418 @@ button {
 
 @media (min-width: 600px) {
     body {
-        padding: 30px 15px;
+        padding: 24px;
+        background: #fff;
     }
 
     .container {
+        max-width: 760px;
         min-height: 600px;
         border-radius: 22px;
+        background: transparent;
         box-shadow: 0 15px 50px rgba(0,0,0,.10);
     }
 
     .hero {
+        height: 420px;
         border-radius: 22px 22px 0 0;
+    }
+
+    .header {
+        top: 18px;
+        left: 24px;
+        right: 24px;
+    }
+
+    .hero-greeting {
+        top: 240px;
+        left: 28px;
+        right: 28px;
+    }
+
+    .hero-greeting h1 {
+        font-size: 38px;
+    }
+
+    .hero-greeting p {
+        font-size: 16px;
+        font-weight: 400;
+    }
+
+    .search-wrapper {
+        left: 24px;
+        right: 24px;
+        bottom: 24px;
+    }
+
+    .content {
+        padding: 30px 24px 22px;
+    }
+
+    .section-title,
+    .beach-title-heading {
+        font-size: 18px;
+    }
+
+    .section-subtitle,
+    .beach-section-subtitle {
+        font-size: 12px;
+    }
+
+    .airpods-feature {
+        padding: 24px;
+    }
+
+    .rental-track {
+        height: 340px;
+    }
+
+    .rental-post {
+        flex-basis: calc((100% - 20px) / 2);
+    }
+
+    .rental-creator {
+        min-height: 280px;
+    }
+
+    .rental-creator-section {
+        min-height: 280px;
+    }
+
+    .beach-section {
+        max-width: none;
+    }
+
+    .beach-slider {
+        gap: 16px;
+    }
+
+    .beach-card {
+        flex-basis: calc((100% - 32px) / 2.25);
+        height: 260px;
+    }
+
+    .travel-card {
+        width: 100%;
+        margin: 0;
+        padding: 30px 24px 18px;
+    }
+
+    .travel-image-area {
+        max-width: 520px;
+        height: 300px;
+    }
+
+    .travel-photo-left,
+    .travel-photo-right {
+        width: 190px;
+        height: 220px;
+    }
+
+    .travel-photo-left {
+        left: 15%;
+    }
+
+    .travel-photo-right {
+        right: 15%;
+    }
+
+    .travel-photo-center {
+        width: 205px;
+        height: 245px;
+    }
+
+    .rental-bottom-nav {
+        width: min(560px, calc(100% - 48px));
+    }
+
+    .rental-nav-item {
+        border-radius: 18px;
+        gap: 7px;
+        font-size: 11px;
+    }
+
+    .rental-nav-item span {
+        display: inline;
+    }
+}
+
+@media (min-width: 1024px) {
+    body {
+        padding: 36px;
+    }
+
+    .container {
+        max-width: 1180px;
+    }
+
+    .hero {
+        height: 520px;
+        overflow: hidden;
+        border-radius: 22px;
+        background:
+            linear-gradient(90deg, rgba(8, 18, 24, .82) 0%, rgba(8, 18, 24, .48) 42%, rgba(8, 18, 24, .08) 72%, rgba(8, 18, 24, .12) 100%),
+            linear-gradient(180deg, rgba(8, 18, 24, .05), rgba(8, 18, 24, .12)),
+            url('./fadli.jpg') center 42% / cover no-repeat;
+    }
+
+    .hero-timeline {
+        position: absolute;
+        top: 23%;
+        right: 32px;
+        z-index: 3;
+        width: 28%;
+        height: 63%;
+        min-width: 280px;
+        padding: 14px 14px 10px 42px;
+        display: grid;
+        align-content: center;
+        gap: 8px;
+        border: 1px solid rgba(255,255,255,.58);
+        border-radius: 26px;
+        background: rgba(255,255,255,.28);
+        box-shadow:
+            0 18px 45px rgba(12,28,40,.16),
+            inset 0 1px 1px rgba(255,255,255,.35);
+        backdrop-filter: blur(14px) saturate(125%);
+        -webkit-backdrop-filter: blur(14px) saturate(125%);
+        overflow: hidden;
+    }
+
+    .hero-timeline::before {
+        content: "";
+        position: absolute;
+        top: 34px;
+        bottom: 34px;
+        left: 24px;
+        width: 2px;
+        background: #aab9c8;
+    }
+
+    .hero-timeline-item {
+        position: relative;
+        min-height: 58px;
+        padding: 8px 12px;
+        border: 0;
+        border-radius: 14px;
+        background: rgba(247,249,251,.58);
+        border: 1px solid rgba(255,255,255,.38);
+        box-shadow:
+            0 7px 18px rgba(12,28,40,.06),
+            inset 0 1px 1px rgba(255,255,255,.45);
+        backdrop-filter: blur(8px);
+        -webkit-backdrop-filter: blur(8px);
+    }
+
+    .hero-timeline-item::before {
+        content: "";
+        position: absolute;
+        left: -24px;
+        top: 24px;
+        width: 11px;
+        height: 11px;
+        border: 3px solid #fff;
+        border-radius: 50%;
+        background: #1476e8;
+        box-shadow: 0 2px 8px rgba(20,118,232,.22);
+    }
+
+    .hero-timeline-copy {
+        display: grid;
+        grid-template-columns: 1fr auto;
+        align-items: start;
+        gap: 8px;
+    }
+
+    .hero-timeline-copy strong {
+        display: block;
+        color: #17212b;
+        font-size: 12px;
+        font-weight: 800;
+    }
+
+    .hero-timeline-copy span {
+        display: block;
+        grid-column: 1;
+        color: #737f8c;
+        font-size: 9.5px;
+        line-height: 1.35;
+    }
+
+    .hero-timeline-time {
+        grid-column: 2;
+        grid-row: 1;
+        color: #697890;
+        font-size: 9.5px;
+        font-weight: 650;
+        white-space: nowrap;
+    }
+
+    .hero-timeline-item.active {
+        min-height: 68px;
+        background: rgba(47,134,233,.82);
+        border: 1px solid rgba(255,255,255,.48);
+        box-shadow:
+            0 10px 24px rgba(24,105,202,.22),
+            inset 0 1px 1px rgba(255,255,255,.32);
+    }
+
+    .hero-timeline-item.active::before {
+        background: #fff;
+        box-shadow: 0 0 0 3px #1476e8;
+    }
+
+    .hero-timeline-item.active strong,
+    .hero-timeline-item.active .hero-timeline-time,
+    .hero-timeline-item.active span {
+        color: #fff;
+    }
+
+    .hero-timeline-see-all {
+        justify-self: end;
+        height: 10px;
+        margin: 4px 2px 0 0;
+        color: #17212b;
+        font-size: 11px;
+        font-weight: 800;
+        text-decoration: none;
+        transition: color .2s ease;
+    }
+
+    .hero-timeline-see-all:hover {
+        color: #0d5db8;
+    }
+
+    .header {
+        grid-template-columns: 58px 1fr 58px;
+        top: 22px;
+        left: 42px;
+        right: 42px;
+        z-index: 6;
+    }
+
+    .hero-greeting {
+        top: 160px;
+        left: 64px;
+        right: 34%;
+        z-index: 5;
+    }
+
+    .hero-greeting h1 {
+        max-width: 620px;
+        font-size: 52px;
+        line-height: 1.02;
+        letter-spacing: -2px;
+    }
+
+    .hero-greeting p {
+        max-width: 620px;
+        margin-top: 14px;
+        font-size: 17px;
+        line-height: 1.5;
+    }
+
+    .mobile-greeting,
+    .mobile-hero-subtitle {
+        display: none;
+    }
+
+    .desktop-greeting,
+    .desktop-hero-subtitle {
+        display: inline;
+    }
+
+    .search-wrapper {
+        left: 64px;
+        right: auto;
+        bottom: 72px;
+        width: min(520px, 48%);
+        height: 72px;
+        padding-left: 23px;
+        border-radius: 36px;
+    }
+
+    .search-wrapper input {
+        font-size: 14px;
+    }
+
+    .filter-btn {
+        width: 54px;
+        height: 54px;
+        font-size: 18px;
+    }
+
+    .content {
+        padding: 34px 42px 26px;
+    }
+
+    .airpods-feature {
+        display: flex;
+        flex-direction: column;
+        gap: 22px;
+        padding: 32px 42px;
+    }
+
+    .rental-carousel {
+        width: 100%;
+    }
+
+    .rental-track {
+        height: 390px;
+    }
+
+    .rental-post {
+        flex-basis: calc((100% - 20px) / 3);
+    }
+
+    .rental-pagination {
+        width: 100%;
+    }
+
+    .rental-creator-section {
+        width: 100%;
+    }
+
+    .rental-creator {
+        width: 100%;
+        min-height: 300px;
+    }
+
+    .beach-section,
+    .rental-actions,
+    .booking-reminder-card {
+        grid-column: 1 / -1;
+    }
+
+    .beach-card {
+        flex-basis: calc((100% - 32px) / 3);
+        height: 300px;
+    }
+
+    .rental-actions {
+        grid-template-columns: 1fr 1fr;
+    }
+
+    .travel-card {
+        grid-column: 1;
+        max-width: none;
+    }
+
+    .booking-reminder-card {
+        grid-column: 2;
+        align-self: end;
+    }
+}
+
+@media (max-width: 599px) {
+    body {
+        padding: 0;
+    }
+
+    .container {
+        max-width: 430px;
+        border-radius: 0;
+        box-shadow: none;
     }
 }
 
@@ -1320,8 +1733,46 @@ button {
         </header>
 
         <div class="hero-greeting">
-            <h1 data-i18n="greeting">Selamat Datang</h1>
-            <p data-i18n="heroSubtitle">Pondok Pesantren An-Nur Sumber Taman</p>
+            <h1>
+                <span class="mobile-greeting" data-i18n="greeting">Selamat Datang</span>
+                <span class="desktop-greeting">Pondok Pesantren<br>An-Nur Sumber Taman</span>
+            </h1>
+            <p>
+                <span class="mobile-hero-subtitle" data-i18n="heroSubtitle">Pondok Pesantren An-Nur Sumber Taman</span>
+                <span class="desktop-hero-subtitle">Merupakan pesantren salaf modern bernuansa wisata dengan visi tercetaknya putra-putri kader ulama' intelektual &amp; berhaluan Ahlussunnah Wal Jama'ah.</span>
+            </p>
+        </div>
+
+        <div class="hero-timeline" aria-label="Agenda pondok">
+            <article class="hero-timeline-item">
+                <div class="hero-timeline-copy">
+                    <strong>Shalat Subuh</strong>
+                    <span>Mulai hari dengan ibadah berjamaah</span>
+                    <small class="hero-timeline-time">04:30</small>
+                </div>
+            </article>
+            <article class="hero-timeline-item">
+                <div class="hero-timeline-copy">
+                    <strong>Kajian Pagi</strong>
+                    <span>Mengaji dan memperdalam ilmu agama</span>
+                    <small class="hero-timeline-time">06:30</small>
+                </div>
+            </article>
+            <article class="hero-timeline-item active">
+                <div class="hero-timeline-copy">
+                    <strong>Pembelajaran</strong>
+                    <span>Kegiatan pendidikan santri berlangsung</span>
+                    <small class="hero-timeline-time">09:00</small>
+                </div>
+            </article>
+            <article class="hero-timeline-item">
+                <div class="hero-timeline-copy">
+                    <strong>Makan Bersama</strong>
+                    <span>Sarapan dan persiapan belajar kembali</span>
+                    <small class="hero-timeline-time">10:30</small>
+                </div>
+            </article>
+            <a class="hero-timeline-see-all" href="#topChoice">Lihat Semua</a>
         </div>
 
         <!-- SEARCH -->
@@ -1497,6 +1948,7 @@ button {
             <button class="rental-dot" aria-label="Slide 3"></button>
         </div>
 
+        <section class="rental-creator-section" aria-label="Pusat kreator">
         <article class="rental-creator">
             <header class="rental-creator-head">
                 <span class="rental-creator-avatar"><i class="fa-solid fa-fire"></i></span>
@@ -1528,6 +1980,7 @@ button {
                 </button>
             </div>
         </article>
+        </section>
 
         <div class="beach-section">
             <div class="beach-header">
