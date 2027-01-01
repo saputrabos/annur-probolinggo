@@ -1,4 +1,4 @@
-
+﻿
 <!DOCTYPE html>
 <html lang="id">
 <head>
@@ -631,6 +631,14 @@ button {
 .announcement-tool.active {
     color: #30402e;
     background: rgba(255,255,255,.68);
+}
+
+.desktop-tool-text {
+    display: none;
+}
+
+.announcement-tool.desktop-extra {
+    display: none;
 }
 
 .program-section {
@@ -1771,7 +1779,237 @@ button {
 
     .announcement-card {
         width: 100%;
-        min-height: 300px;
+        min-height: 265px;
+        border: 1px solid rgba(255,255,255,.4);
+        border-radius: 24px;
+        color: #242a25;
+        background:
+            radial-gradient(ellipse at 82% 100%, rgb(28 92 173 / 72%), transparent 49%),
+            linear-gradient(135deg, #dceafa00 0%, #b2d0f385 58%, #006adde8 100%);
+        isolation: isolate;
+        box-shadow: 0 12px 30px rgba(0,0,0,.2);
+    }
+
+    .announcement-card::after {
+        content: none;
+    }
+
+    .announcement-head {
+        position: absolute;
+        top: 28px;
+        left: 38px;
+        z-index: 3;
+        display: flex;
+        align-items: center;
+        gap: 10px;
+        padding: 0;
+    }
+
+    .announcement-avatar {
+        width: 38px;
+        height: 38px;
+        display: grid;
+        flex: 0 0 38px;
+        place-items: center;
+        border-radius: 50%;
+        color: #f5ffe9;
+        background: linear-gradient(135deg, #1476e8, #1760d2);
+        font-size: 16px;
+    }
+
+    .announcement-meta {
+        display: none;
+    }
+
+    .announcement-name {
+        max-width: 560px;
+        display: block;
+        color: #242a25;
+        font-size: 32px;
+        font-weight: 800;
+        line-height: 1.08;
+        letter-spacing: -1.5px;
+    }
+
+    .announcement-message {
+        position: absolute;
+        top: 74px;
+        left: 38px;
+        z-index: 3;
+        max-width: 470px;
+        margin: 0;
+        color: rgba(48,52,48,.78);
+        font-size: 11px;
+        line-height: 1.5;
+    }
+
+    .announcement-gallery {
+        position: absolute;
+        left: 38px;
+        bottom: 25px;
+        z-index: 3;
+        width: 390px;
+        height: 118px;
+    }
+
+    .announcement-gallery-item {
+        position: absolute;
+        overflow: hidden;
+        width: 132px;
+        height: 100px;
+        border: 1px solid rgba(255,255,255,.62);
+        border-radius: 18px;
+        background: rgba(188,219,222,.88);
+        box-shadow: 0 10px 24px rgba(53,78,70,.16);
+    }
+
+    .announcement-gallery-item:nth-child(1) {
+        left: 18px;
+        bottom: 2px;
+        height: 100px;
+        transform: rotate(-7deg);
+    }
+
+    .announcement-gallery-item:nth-child(1) img {
+        object-position: center;
+    }
+
+    .announcement-gallery-item:nth-child(2),
+    .announcement-gallery-item:nth-child(3) {
+        display: block;
+    }
+
+    .announcement-gallery-item:nth-child(2) {
+        left: 126px;
+        top: 2px;
+        z-index: 2;
+        transform: rotate(5deg);
+    }
+
+    .announcement-gallery-item:nth-child(3) {
+        left: 234px;
+        bottom: 2px;
+        z-index: 3;
+        width: 132px;
+        height: 100px;
+        border: 1px solid rgba(255,255,255,.62);
+        background: rgba(188,219,222,.88);
+        box-shadow: 0 10px 24px rgba(53,78,70,.16);
+        transform: rotate(-5deg);
+    }
+
+    .announcement-tools {
+        position: absolute;
+        inset: 0;
+        z-index: 4;
+        width: auto;
+        display: block;
+        pointer-events: none;
+    }
+
+    .announcement-tool {
+        position: absolute;
+        pointer-events: auto;
+        min-height: 38px;
+        border: 1px solid rgba(255, 255, 255, .38);
+        border-radius: 20px;
+        color: #fff;
+        background: rgba(31, 48, 67, .76);
+        backdrop-filter: blur(12px);
+        -webkit-backdrop-filter: blur(12px);
+        box-shadow: 0 8px 22px rgba(7, 18, 29, .12);
+    }
+
+    .announcement-tool:nth-child(2) {
+        top: 20px;
+        right: 246px;
+        width: 96px;
+        height: 38px;
+        padding: 0 10px;
+    }
+
+    .announcement-tool:nth-child(3) {
+        top: 20px;
+        right: 142px;
+        width: 96px;
+        height: 38px;
+        padding: 0 10px;
+    }
+
+    .announcement-tool:nth-child(4) {
+        top: 20px;
+        right: 20px;
+        width: 114px;
+        height: 38px;
+        padding: 0 10px;
+    }
+
+    .announcement-tool:nth-child(5) {
+        top: 66px;
+        right: 142px;
+        width: 96px;
+        height: 38px;
+        padding: 0 10px;
+    }
+
+    .announcement-tool:nth-child(6) {
+        top: 66px;
+        right: 20px;
+        width: 114px;
+        height: 38px;
+        padding: 0 10px;
+    }
+
+    .announcement-tool:nth-child(2),
+    .announcement-tool:nth-child(3),
+    .announcement-tool:nth-child(4),
+    .announcement-tool:nth-child(5),
+    .announcement-tool:nth-child(6) {
+        border: 1px solid rgba(255, 255, 255, .22);
+        border-radius: 30px;
+        color: #fff;
+        background: rgba(31, 48, 67, .72);
+        box-shadow:
+            inset 0 1px 0 rgba(255, 255, 255, .16),
+            0 8px 22px rgba(7, 18, 29, .12);
+        backdrop-filter: blur(14px) saturate(130%);
+        -webkit-backdrop-filter: blur(14px) saturate(130%);
+        font-size: 11px;
+        font-weight: 700;
+        text-align: center;
+    }
+
+    .announcement-tool.desktop-extra {
+        display: block;
+    }
+
+    .announcement-tool:nth-child(2) i,
+    .announcement-tool:nth-child(3) i,
+    .announcement-tool:nth-child(4) i,
+    .announcement-tool:nth-child(5) i,
+    .announcement-tool:nth-child(6) i {
+        display: none;
+    }
+
+    .desktop-tool-text {
+        display: inline;
+    }
+
+    .announcement-tool:nth-child(1) {
+        right: 20px;
+        bottom: 20px;
+        left: auto;
+        top: auto;
+        min-width: 190px;
+        height: 52px;
+        padding: 0 18px;
+        border: 0;
+        border-radius: 14px;
+        color: #18202a;
+        background: #fff;
+        font-size: 12px;
+        font-weight: 750;
+        box-shadow: 0 12px 28px rgba(7, 18, 29, .18);
     }
 
     .program-section,
@@ -1912,6 +2150,96 @@ button {
         box-shadow: none;
     }
 
+    .announcement-card {
+        min-height: 200px;
+    }
+
+    .announcement-tools {
+        right: 10px;
+        bottom: 12px;
+        width: 48%;
+        display: grid;
+        grid-template-columns: minmax(0, 1fr) 42px;
+        grid-template-rows: repeat(2, 29px);
+        gap: 7px;
+    }
+
+    .announcement-tool.desktop-extra {
+        display: block;
+    }
+
+    .announcement-tool:nth-child(1),
+    .announcement-tool:nth-child(4) {
+        display: none;
+    }
+
+    .announcement-tool:nth-child(2),
+    .announcement-tool:nth-child(3) {
+        grid-column: 1;
+        width: 100%;
+        min-height: 29px;
+        height: 29px;
+        border-radius: 18px;
+        font-size: 9px;
+    }
+
+    .announcement-tool:nth-child(2) {
+        grid-row: 1;
+    }
+
+    .announcement-tool:nth-child(3) {
+        grid-row: 2;
+    }
+
+    .announcement-tool:nth-child(2) i,
+    .announcement-tool:nth-child(3) i {
+        display: none;
+    }
+
+    .announcement-tool:nth-child(2) .desktop-tool-text,
+    .announcement-tool:nth-child(3) .desktop-tool-text {
+        display: inline;
+    }
+
+    .announcement-tool:nth-child(5),
+    .announcement-tool:nth-child(6) {
+        grid-column: 2;
+        width: 42px;
+        min-height: 29px;
+        height: 29px;
+        padding: 0;
+        border-radius: 50%;
+        font-size: 11px;
+    }
+
+    .announcement-tool:nth-child(5) {
+        grid-row: 1;
+    }
+
+    .announcement-tool:nth-child(6) {
+        grid-row: 2;
+    }
+
+    .announcement-tool:nth-child(5) .desktop-tool-text,
+    .announcement-tool:nth-child(6) .desktop-tool-text {
+        display: none;
+    }
+
+    .announcement-tool:nth-child(5) i,
+    .announcement-tool:nth-child(6) i {
+        display: inline;
+    }
+
+    .announcement-tool.mobile-copy-link i {
+        display: inline;
+        font-size: 13px;
+    }
+
+    .announcement-tool.mobile-share i {
+        display: inline;
+        font-size: 13px;
+    }
+
     .main-bottom-nav .main-nav-item:nth-child(2) {
         order: 1;
     }
@@ -1974,7 +2302,7 @@ button {
         <!-- HEADER -->
         <header class="header">
             <div class="user-avatar">
-                <img src="./annur.png" alt="Logo Pondok Pesantren An-Nur">
+                <img src="./annur.png" alt="Logo Pondok Pesantren An-Nur" data-i18n-alt="logoAlt">
             </div>
             <div class="language-picker">
                 <button
@@ -2059,7 +2387,7 @@ button {
             <input
                 type="search"
                 id="searchInput"
-                placeholder="search your destination"
+                placeholder="Cari Informasi Kami di Sini"
                 data-i18n-placeholder="searchPlaceholder"
                 autocomplete="off"
             >
@@ -2231,7 +2559,7 @@ button {
             <button class="news-dot" aria-label="Halaman 3"></button>
         </div>
 
-        <section class="announcement-section" aria-label="Pengumuman pondok">
+        <section class="announcement-section" aria-label="Pengumuman pondok" data-i18n-aria-label="announcementLabel">
         <article class="announcement-card">
             <header class="announcement-head">
                 <span class="announcement-avatar"><i class="fa-solid fa-fire"></i></span>
@@ -2252,14 +2580,26 @@ button {
                     <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSXbJdLtC-dpz-nLFBm3zznVAxSlK34l4m6TJ8n0C4SMA&s=10" alt="">
                 </span>
             </div>
-            <div class="announcement-tools" aria-label="Pilihan pengumuman">
+            <div class="announcement-tools" aria-label="Pilihan pengumuman" data-i18n-aria-label="announcementToolsLabel">
                 <button class="announcement-tool active" aria-pressed="true" data-i18n="generateVideo">Generate video</button>
-                <button class="announcement-tool" aria-label="More creation tools" data-i18n-aria-label="moreCreationTools" aria-pressed="false">
+                <button class="announcement-tool desktop-extra" aria-pressed="false">
                     <i class="fa-solid fa-share-nodes"></i>
+                    <span class="desktop-tool-text" data-i18n="viewVideo">Lihat Video</span>
                 </button>
-                <button class="announcement-tool" aria-pressed="false" data-i18n="stickers">Stickers</button>
-                <button class="announcement-tool" aria-label="Selanjutnya" aria-pressed="false" data-i18n-aria-label="nextTool">
+                <button class="announcement-tool desktop-extra" aria-pressed="false">
+                    <i class="fa-solid fa-bookmark"></i>
+                    <span class="desktop-tool-text" data-i18n="viewPhoto">Lihat Foto</span>
+                </button>
+                <button class="announcement-tool desktop-extra" aria-pressed="false">
+                    <span class="desktop-tool-text" data-i18n="viewPost">Lihat Postingan</span>
+                </button>
+                <button class="announcement-tool desktop-extra mobile-copy-link" aria-pressed="false">
+                    <i class="fa-solid fa-share-nodes"></i>
+                    <span class="desktop-tool-text" data-i18n="copyLink">Salin Tautan</span>
+                </button>
+                <button class="announcement-tool desktop-extra mobile-share" aria-pressed="false">
                     <i class="fa-solid fa-earth-asia"></i>
+                    <span class="desktop-tool-text" data-i18n="shareLabel">Bagikan</span>
                 </button>
             </div>
         </article>
@@ -2276,7 +2616,7 @@ button {
                 <div class="program-card">
                     <img class="program-image"
                     src="https://i.pinimg.com/736x/90/da/0d/90da0dae59e9bca017137a40227ae34f.jpg"
-                    alt="Program pendidikan pondok">
+                    alt="Program pendidikan pondok" data-i18n-alt="boardingProgramAlt">
                     <button class="program-save-btn" aria-label="Simpan program" data-i18n-aria-label="saveProgram">
                         <i class="fa-solid fa-globe"></i>
                     </button>
@@ -2289,7 +2629,7 @@ button {
                 <div class="program-card">
                     <img class="program-image"
                     src="https://i.pinimg.com/1200x/b7/25/dc/b725dc2dbba62d6735f9e4f38693ee24.jpg"
-                    alt="Program kajian Al-Quran">
+                    alt="Program kajian Al-Quran" data-i18n-alt="quranProgramAlt">
                     <button class="program-save-btn" aria-label="Simpan program" data-i18n-aria-label="saveProgram">
                         <i class="fa-solid fa-globe"></i>
                     </button>
@@ -2302,7 +2642,7 @@ button {
                 <div class="program-card">
                     <img class="program-image"
                     src="https://i.pinimg.com/1200x/48/7d/ac/487daca6835d051ce6b50b463f20b1ca.jpg"
-                    alt="Program pembelajaran bahasa">
+                    alt="Program pembelajaran bahasa" data-i18n-alt="languageProgramAlt">
                     <button class="program-save-btn" aria-label="Simpan program" data-i18n-aria-label="saveProgram">
                         <i class="fa-solid fa-globe"></i>
                     </button>
@@ -2318,10 +2658,10 @@ button {
                 <div class="institutions-bottom">
                     <div class="institutions-description" data-i18n="exploreOtherInfo">Jelajahi informasi lainnya</div>
                     <div class="institutions-avatars">
-                        <img src="https://i.pinimg.com/736x/4a/f6/ef/4af6efb62440c7a655f9607707546a06.jpg" alt="Lembaga An-Nur">
-                        <img src="https://i.pinimg.com/236x/5d/c0/19/5dc019e9fa1cfe3160327f366a8bb639.jpg" alt="Lembaga An-Nur">
-                        <img src="https://i.pinimg.com/736x/ce/95/e8/ce95e8d917109c0591c9f9872f3d4bef.jpg" alt="Lembaga An-Nur">
-                        <img src="https://i.pinimg.com/1200x/c8/d6/47/c8d64787fc1217df7b107cae22822f23.jpg" alt="Lembaga An-Nur">
+                        <img src="https://i.pinimg.com/736x/4a/f6/ef/4af6efb62440c7a655f9607707546a06.jpg" alt="Lembaga An-Nur" data-i18n-alt="institutionImageAlt">
+                        <img src="https://i.pinimg.com/236x/5d/c0/19/5dc019e9fa1cfe3160327f366a8bb639.jpg" alt="Lembaga An-Nur" data-i18n-alt="institutionImageAlt">
+                        <img src="https://i.pinimg.com/736x/ce/95/e8/ce95e8d917109c0591c9f9872f3d4bef.jpg" alt="Lembaga An-Nur" data-i18n-alt="institutionImageAlt">
+                        <img src="https://i.pinimg.com/1200x/c8/d6/47/c8d64787fc1217df7b107cae22822f23.jpg" alt="Lembaga An-Nur" data-i18n-alt="institutionImageAlt">
                         <div class="institutions-more">2+</div>
                     </div>
                 </div>
@@ -2341,19 +2681,19 @@ button {
             <div class="montage-image-area">
                 <img class="montage-photo montage-photo-extra montage-photo-far-left"
                     src="https://i.pinimg.com/736x/0f/1f/53/0f1f53ad3360ce3bcbe69708ce9e1d89.jpg"
-                    alt="Suasana perjalanan santri">
+                    alt="Suasana perjalanan santri" data-i18n-alt="studentJourneyAlt">
                 <img class="montage-photo montage-photo-left"
                     src="https://i.pinimg.com/736x/d4/96/a3/d496a339333c6a2c2571d6b2271441f6.jpg"
-                    alt="Pemandangan perjalanan">
+                    alt="Pemandangan perjalanan" data-i18n-alt="journeyViewAlt">
                 <img class="montage-photo montage-photo-right"
                     src="https://i.pinimg.com/736x/c6/71/a5/c671a5ee722c48325b09b533cc746ff1.jpg"
-                    alt="Pemandangan alam">
+                    alt="Pemandangan alam" data-i18n-alt="natureViewAlt">
                 <img class="montage-photo montage-photo-center"
                     src="https://i.pinimg.com/736x/94/6a/cb/946acbfa0bfee53834165291146cc0f0.jpg"
-                    alt="Pemandangan dari pesawat">
+                    alt="Pemandangan dari pesawat" data-i18n-alt="aerialViewAlt">
                 <img class="montage-photo montage-photo-extra montage-photo-far-right"
                     src="https://i.pinimg.com/736x/94/2f/62/942f62dc02a92dd97ae4bad816573219.jpg"
-                    alt="Kegiatan dan kebersamaan santri">
+                    alt="Kegiatan dan kebersamaan santri" data-i18n-alt="studentTogethernessAlt">
             </div>
 
             <div class="montage-card-content">
@@ -2395,7 +2735,7 @@ button {
             <i class="fa-solid fa-calendar-days"></i><span data-i18n="compareModels">Kalender Pendidikan</span>
         </button>
         <button class="main-nav-item desktop-clock-nav" type="button" aria-label="Jam" data-i18n-aria-label="clockTitle">
-            <i class="fa-solid fa-clock"></i><span>Jam</span>
+            <i class="fa-solid fa-clock"></i><span data-i18n="clockTitle">Jam</span>
         </button>
         <button class="main-nav-item" aria-label="Berita" data-i18n-aria-label="newsLabel">
             <i class="fa-solid fa-earth-asia"></i><span data-i18n="news">Berita</span>
@@ -2429,19 +2769,19 @@ const currentLanguage = document.getElementById('currentLanguage');
 
 const translations = {
     en: {
-        pageTitle: 'An-Nur — Information for An-Nur Islamic Boarding School',
+        pageTitle: 'An-Nur — Information about An-Nur Islamic Boarding School',
         greeting: 'Welcome',
-        desktopGreeting: 'An-Nur Islamic Boarding School',
-        desktopHeroSubtitle: 'A modern Islamic boarding school with educational tourism, committed to nurturing scholars and intellectual leaders who follow Ahlussunnah wal Jamaah.',
-        heroSubtitle: 'An-Nur Islamic Boarding School, Sumber Taman',
-        pondokAgenda: 'Islamic boarding school schedule',
+        desktopGreeting: 'An-Nur Sumber Taman Islamic Boarding School',
+        desktopHeroSubtitle: 'A modern Islamic boarding school that combines traditional Islamic learning with educational tourism, committed to nurturing pious, intellectual students who uphold Ahlussunnah wal Jamaah.',
+        heroSubtitle: 'An-Nur Sumber Taman Islamic Boarding School',
+        pondokAgenda: 'Islamic boarding school agenda',
         fajrPrayer: 'Fajr Prayer',
         fajrActivity: 'Start the day with congregational worship',
         morningStudy: 'Morning Study',
-        morningStudyActivity: 'Study and deepen Islamic knowledge',
+        morningStudyActivity: 'Study and deepen your understanding of Islamic knowledge',
         learning: 'Learning',
         learningActivity: 'Students’ educational activities are in progress',
-        breakfastTogether: 'Community Breakfast',
+        breakfastTogether: 'Breakfast Together',
         breakfastActivity: 'Breakfast and prepare for the next lesson',
         newsFeatureLabel: 'An-Nur news and agenda',
         newsHeaderLabel: 'Latest agenda',
@@ -2449,16 +2789,21 @@ const translations = {
         morePostOptions: 'More news options',
         newStudentImageAlt: 'New student registration announcement',
         goodMomentsImageAlt: 'Meaningful Islamic boarding school activities',
-        beingMyselfImageAlt: 'A student expressing personal character',
+        beingMyselfImageAlt: 'A student showing their best character',
         newStudentTitle: 'New Student Registration Information',
         newStudentDescription: 'Complete information about the new student admission process at An-Nur Islamic Boarding School, including requirements, schedules, and preparation steps.',
         goodMomentsTitle: 'Good Days and Beautiful Moments',
         goodMomentsDescription: 'Notes about meaningful days, togetherness, and beautiful moments worth remembering.',
         beingMyselfTitle: 'Today I Am Myself',
-        beingMyselfDescription: 'Finding your identity can begin with simple daily expressions and a sincere effort to become more confident.',
+        beingMyselfDescription: 'Discovering one’s identity can begin with simple everyday expressions and a sincere effort to grow in confidence.',
         searchPlaceholder: 'Search for information',
         saveProgram: 'Save program',
         nextTool: 'Next',
+        shareLabel: 'Share',
+        viewPhoto: 'View Photo',
+        viewVideo: 'View Video',
+        viewPost: 'View Post',
+        copyLink: 'Copy Link',
         journeyStarted: 'Start your journey!',
         slideLabel: 'Slide',
         mainNavigation: 'Main navigation',
@@ -2471,17 +2816,17 @@ const translations = {
         youtubeLabel: 'YouTube',
         galleryLabel: 'Gallery',
         filterToggle: 'Open filters',
-        topChoice: 'Latest Programs',
+        topChoice: 'Latest Agenda',
         viewAll: 'View all',
-        tripPrompt: 'View Islamic boarding school events',
+        tripPrompt: 'Explore the latest activities at An-Nur Islamic Boarding School',
         filterHeading: 'Choose a category',
         all: 'All',
         luxury: 'Community',
         suv: 'Congregation',
         sport: 'Students',
-        emptyCars: 'No information was found.',
-        creatorMessage: 'Congratulations to Alam for winning third place in the Kitab Reading Competition at the 14th Al-Huda commemoration event.',
-        generateVideo: 'View video',
+        emptyCars: 'No matching information was found.',
+        creatorMessage: 'Congratulations to Alam for winning third place in the kitab-reading competition at the 14th Al-Huda anniversary celebration.',
+        generateVideo: 'View Article',
         moreCreationTools: 'More creation tools',
         stickers: 'Stickers',
         image: 'Image',
@@ -2505,18 +2850,30 @@ const translations = {
         quranStudy: 'Quran Study',
         languageClass: 'Language Class',
         feedbackTitle: 'Send Us Your Criticism and Suggestions',
-        feedbackText: 'Send your criticism and suggestions to help us improve.',
+        feedbackText: 'Share your feedback and suggestions to help us improve.',
         sendNow: 'Send Now',
         poweredBy: 'Powered by An-Nur Probolinggo',
         officialWebsite: 'The official An-Nur Probolinggo website and education information center.',
         editorialTeam: 'Editorial Team',
-        searchResult: 'Searching for '
+        searchResult: 'Searching for ',
+        logoAlt: 'An-Nur Islamic Boarding School logo',
+        announcementLabel: 'Islamic boarding school announcement',
+        announcementToolsLabel: 'Announcement options',
+        boardingProgramAlt: 'Islamic boarding school education program',
+        quranProgramAlt: 'Al-Quran study program',
+        languageProgramAlt: 'Language learning program',
+        institutionImageAlt: 'An-Nur institution',
+        studentJourneyAlt: 'The atmosphere of a student journey',
+        journeyViewAlt: 'Journey scenery',
+        natureViewAlt: 'Natural scenery',
+        aerialViewAlt: 'View from an airplane',
+        studentTogethernessAlt: 'Student activities and togetherness'
     },
     id: {
         pageTitle: 'An-Nur — Informasi Pondok Pesantren An-Nur',
         greeting: 'Selamat Datang',
         desktopGreeting: 'Pondok Pesantren An-Nur Sumber Taman',
-        desktopHeroSubtitle: 'Pesantren salaf modern bernuansa wisata dengan visi mencetak putra-putri kader ulama yang intelektual dan berhaluan Ahlussunnah Wal Jamaah.',
+        desktopHeroSubtitle: 'Pesantren salaf modern yang menggabungkan pendidikan tradisional dengan wisata edukatif, berkomitmen mencetak putra-putri santri yang saleh, intelektual, serta berpegang pada Ahlussunnah wal Jamaah.',
         heroSubtitle: 'Pondok Pesantren An-Nur Sumber Taman',
         pondokAgenda: 'Agenda pondok pesantren',
         fajrPrayer: 'Shalat Subuh',
@@ -2525,15 +2882,15 @@ const translations = {
         morningStudyActivity: 'Mengaji dan memperdalam ilmu agama',
         learning: 'Pembelajaran',
         learningActivity: 'Kegiatan pendidikan santri berlangsung',
-        breakfastTogether: 'Makan Bersama',
-        breakfastActivity: 'Sarapan dan persiapan belajar kembali',
+        breakfastTogether: 'Sarapan Bersama',
+        breakfastActivity: 'Sarapan dan bersiap untuk kegiatan berikutnya',
         newsFeatureLabel: 'Berita dan agenda An-Nur',
         newsHeaderLabel: 'Agenda terbaru',
         newsCarouselLabel: 'Daftar berita pondok',
         morePostOptions: 'Pilihan berita lainnya',
         newStudentImageAlt: 'Pengumuman pendaftaran santri baru',
         goodMomentsImageAlt: 'Kegiatan pondok yang penuh makna',
-        beingMyselfImageAlt: 'Santri menampilkan karakter terbaiknya',
+        beingMyselfImageAlt: 'Santri menampilkan karakter terbaik',
         newStudentTitle: 'Informasi Pendaftaran Santri Baru',
         newStudentDescription: 'Informasi lengkap mengenai proses pendaftaran santri baru Pondok Pesantren An-Nur, termasuk persyaratan, jadwal, dan langkah persiapan.',
         goodMomentsTitle: 'Hari-hari Baik, Momen-momen Indah',
@@ -2543,6 +2900,11 @@ const translations = {
         searchPlaceholder: 'Cari Informasi Kami di Sini',
         saveProgram: 'Simpan program',
         nextTool: 'Selanjutnya',
+        shareLabel: 'Bagikan',
+        viewPhoto: 'Lihat Foto',
+        viewVideo: 'Lihat Video',
+        viewPost: 'Lihat Postingan',
+        copyLink: 'Salin Tautan',
         journeyStarted: 'Mulai perjalanan Anda!',
         slideLabel: 'Halaman',
         mainNavigation: 'Navigasi utama',
@@ -2555,17 +2917,17 @@ const translations = {
         youtubeLabel: 'YouTube',
         galleryLabel: 'Galeri',
         filterToggle: 'Buka filter',
-        topChoice: 'Berita Terbaru',
+        topChoice: 'Agenda Terbaru',
         viewAll: 'Lihat semua',
-        tripPrompt: 'Lihat Artikel Teratas Pondok Pesantren',
-        filterHeading: 'Pilih kategori ',
+        tripPrompt: 'Jelajahi kegiatan terbaru Pondok Pesantren An-Nur',
+        filterHeading: 'Pilih kategori',
         all: 'Semua',
         luxury: 'Masyarakat',
         suv: 'Jamaah',
         sport: 'Santri',
-        emptyCars: 'Tidak ditemukan informasi semacam ini.',
-        creatorMessage: 'Selamat kepada Ananda Alam atas keberhasilannya meraih juara 3 lomba baca kitab pada acara haul ke-14 Al-Huda.',
-        generateVideo: 'Lihat Video',
+        emptyCars: 'Informasi yang dicari tidak ditemukan.',
+        creatorMessage: 'Selamat kepada Ananda Alam atas raihan juara 3 lomba baca kitab pada peringatan haul ke-14 Al-Huda.',
+        generateVideo: 'Lihat Artikel',
         moreCreationTools: 'Alat kreasi lainnya',
         stickers: 'Lihat Foto',
         image: 'Gambar',
@@ -2577,7 +2939,7 @@ const translations = {
         news: 'Berita',
         location: 'Lokasi',
         newStudentInfo: 'Informasi Pendaftaran Santri Baru',
-        goodMoments: 'Hari-hari baik, momen-momen indah.',
+        goodMoments: 'Hari-hari baik dan momen-momen indah.',
         beingMyself: 'Hari ini aku menjadi diriku sendiri.',
         pondokPrograms: 'Program Pondok',
         discoverPrograms: 'Cari tahu program-program kami',
@@ -2588,26 +2950,38 @@ const translations = {
         sorogan: 'Sorogan',
         quranStudy: 'Ngaji',
         languageClass: 'Kelas Bahasa',
-        feedbackTitle: 'Agenda Pondok Pesantren',
-        feedbackText: 'Aktifkan notifikasi di ponsel Anda agar tidak melewatkan agenda terbaru Pondok Pesantren An-Nur.',
-        sendNow: 'Lihat Sekarang',
+        feedbackTitle: 'Kritik & Saran Anda',
+        feedbackText: 'Sampaikan kritik dan saran Anda untuk membantu kami menjadi lebih baik.',
+        sendNow: 'Kirim Sekarang',
         poweredBy: 'Didukung oleh An-Nur Probolinggo',
-        officialWebsite: 'Website resmi An-Nur Probolinggo sebagai pusat informasi pendidikan.',
+        officialWebsite: 'Website resmi An-Nur Probolinggo sebagai pusat informasi dan layanan pendidikan.',
         editorialTeam: 'Tim Redaksi',
-        searchResult: 'Mencari informasi untuk '
+        searchResult: 'Mencari informasi untuk ',
+        logoAlt: 'Logo Pondok Pesantren An-Nur',
+        announcementLabel: 'Pengumuman Pondok Pesantren',
+        announcementToolsLabel: 'Pilihan pengumuman',
+        boardingProgramAlt: 'Program pendidikan pondok pesantren',
+        quranProgramAlt: 'Program kajian Al-Quran',
+        languageProgramAlt: 'Program pembelajaran bahasa',
+        institutionImageAlt: 'Lembaga An-Nur',
+        studentJourneyAlt: 'Suasana perjalanan santri',
+        journeyViewAlt: 'Pemandangan selama perjalanan',
+        natureViewAlt: 'Pemandangan alam',
+        aerialViewAlt: 'Pemandangan dari pesawat',
+        studentTogethernessAlt: 'Kegiatan dan kebersamaan santri'
     },
     ar: {
-        pageTitle: 'النور - معلومات مدرسة النور الداخلية',
-        greeting: 'مرحباً بكم',
-        desktopGreeting: 'مدرسة النور الداخلية',
-        desktopHeroSubtitle: 'مدرسة داخلية اسلامية حديثة تجمع التعليم بالمعنى السياحي وتسعى إلى إعداد دعاة ومفكرين مؤمنين وأهلا للسنة والجماعة.',
-        heroSubtitle: 'مدرسة النور الداخلية، سومبر تامان',
+        pageTitle: 'النور — معلومات عن مدرسة النور الداخلية',
+        greeting: 'مرحبًا بكم',
+        desktopGreeting: 'مدرسة النور الداخلية سومبر تامان',
+        desktopHeroSubtitle: 'مدرسة داخلية إسلامية حديثة تجمع التعليم الشرعي التقليدي بالتعليم السياحي، وتسعى إلى إعداد طلاب صالحين ومثقفين يتمسكون بأهل السنة والجماعة.',
+        heroSubtitle: 'مدرسة النور الداخلية سومبر تامان',
         pondokAgenda: 'جدول المدرسة الداخلية',
         fajrPrayer: 'صلاة الفجر',
         fajrActivity: 'ابدأ يومك بعبادة جماعية',
         morningStudy: 'الدروس الصباحية',
-        morningStudyActivity: 'تعلم العلوم الإسلامية وتعميقها',
-        learning: 'التعليم',
+        morningStudyActivity: 'تعلم العلوم الإسلامية وفهمها بعمق',
+        learning: 'الحصة الدراسية',
         learningActivity: 'تجري الأنشطة التعليمية للطلاب',
         breakfastTogether: 'الإفطار الجماعي',
         breakfastActivity: 'الإفطار والاستعداد للدرس التالي',
@@ -2627,6 +3001,11 @@ const translations = {
         searchPlaceholder: 'ابحث عن المعلومات',
         saveProgram: 'حفظ البرنامج',
         nextTool: 'التالي',
+        shareLabel: 'مشاركة',
+        viewPhoto: 'عرض الصور',
+        viewVideo: 'عرض الفيديو',
+        viewPost: 'عرض المنشور',
+        copyLink: 'نسخ الرابط',
         journeyStarted: 'ابدأ رحلتك!',
         slideLabel: 'الشريحة',
         mainNavigation: 'التنقل الرئيسي',
@@ -2639,17 +3018,17 @@ const translations = {
         youtubeLabel: 'يوتيوب',
         galleryLabel: 'المعرض',
         filterToggle: 'فتح المرشحات',
-        topChoice: 'أحدث البرامج',
+        topChoice: 'أحدث الأنشطة',
         viewAll: 'عرض الكل',
-        tripPrompt: 'عرض فعاليات المدرسة الداخلية',
+        tripPrompt: 'استكشف أحدث أنشطة مدرسة النور الداخلية',
         filterHeading: 'اختر فئة',
         all: 'الكل',
         luxury: 'المجتمع',
         suv: 'الجمهور',
         sport: 'الطلاب',
-        emptyCars: 'لم يتم العثور على معلومات.',
-        creatorMessage: 'تهانينا للأخ علم لفوزه بالمركز الثالث في مسابقة قراءة الكتب ضمن فعالية الذكرى السنوية الرابعة عشرة للحُدَى.',
-        generateVideo: 'عرض الفيديو',
+        emptyCars: 'لم يتم العثور على معلومات مطابقة.',
+        creatorMessage: 'تهانينا للأخ علم لحصوله على المركز الثالث في مسابقة قراءة الكتب ضمن احتفال الذكرى الرابعة عشرة للحُدَى.',
+        generateVideo: 'عرض المقال',
         moreCreationTools: 'أدوات الإبداع الأخرى',
         stickers: 'عرض الصور',
         image: 'صورة',
@@ -2670,23 +3049,37 @@ const translations = {
         annurInstitutions: 'مؤسسات النور',
         exploreOtherInfo: 'استكشف معلومات أخرى',
         sorogan: 'سوروغان',
-        quranStudy: 'تدريس القرآن',
+        quranStudy: 'دراسة القرآن',
         languageClass: 'فصل اللغة',
-        feedbackTitle: 'أرسل انتقادك واقتراحاتك',
-        feedbackText: 'أرسل انتقادك واقتراحاتك لمساعدتنا على التحسين.',
+        feedbackTitle: 'نقدك واقتراحاتك',
+        feedbackText: 'شاركنا نقدك واقتراحاتك لمساعدتنا على تقديم خدمة أفضل.',
         sendNow: 'أرسل الآن',
         poweredBy: 'بدعم من النور بروبولينجو',
-        officialWebsite: 'الموقع الرسمي للنور بروبولينجو كمركز للمعلومات التعليمية.',
+        officialWebsite: 'الموقع الرسمي للنور بروبولينجو كمركز للمعلومات والخدمات التعليمية.',
         editorialTeam: 'فريق التحرير',
-        searchResult: 'البحث عن '
+        searchResult: 'البحث عن ',
+        logoAlt: 'شعار مدرسة النور الداخلية',
+        announcementLabel: 'إعلان المدرسة الداخلية',
+        announcementToolsLabel: 'خيارات الإعلان',
+        boardingProgramAlt: 'برنامج التعليم في المدرسة الداخلية',
+        quranProgramAlt: 'برنامج دراسة القرآن الكريم',
+        languageProgramAlt: 'برنامج تعلم اللغات',
+        institutionImageAlt: 'مؤسسة النور',
+        studentJourneyAlt: 'أجواء رحلة الطلاب',
+        journeyViewAlt: 'مناظر الرحلة',
+        natureViewAlt: 'مناظر طبيعية',
+        aerialViewAlt: 'منظر من الطائرة',
+        studentTogethernessAlt: 'أنشطة الطلاب وتعاونهم'
     }
 };
 
-let selectedLanguage = 'id';
+const savedLanguage = localStorage.getItem('annur-language');
+let selectedLanguage = ['id', 'en', 'ar'].includes(savedLanguage) ? savedLanguage : 'id';
 let lastDestination = '';
 
 function applyLanguage(language) {
     selectedLanguage = language;
+    localStorage.setItem('annur-language', language);
     const copy = translations[language];
     document.documentElement.lang = language;
     document.documentElement.dir = language === 'ar' ? 'rtl' : 'ltr';
@@ -2836,6 +3229,7 @@ const newsDots = document.querySelectorAll('.news-dot');
 const openNewsArticle = (card) => {
     const copy = translations[selectedLanguage];
     const params = new URLSearchParams({
+        lang: selectedLanguage,
         title: card.dataset.titleKey ? copy[card.dataset.titleKey] || '' : '',
         description: card.dataset.descriptionKey ? copy[card.dataset.descriptionKey] || '' : '',
         image: card.dataset.image || '',
@@ -2952,9 +3346,10 @@ const desktopClockDate = document.querySelector('.desktop-clock-date');
 
 const updateDesktopClock = () => {
     const now = new Date();
+    const locale = selectedLanguage === 'ar' ? 'ar-SA' : selectedLanguage === 'en' ? 'en-US' : 'id-ID';
 
     if (desktopClockTime) {
-        desktopClockTime.textContent = new Intl.DateTimeFormat('id-ID', {
+        desktopClockTime.textContent = new Intl.DateTimeFormat(locale, {
             hour: '2-digit',
             minute: '2-digit',
             hour12: false
@@ -2962,7 +3357,7 @@ const updateDesktopClock = () => {
     }
 
     if (desktopClockDate) {
-        desktopClockDate.textContent = new Intl.DateTimeFormat('id-ID', {
+        desktopClockDate.textContent = new Intl.DateTimeFormat(locale, {
             weekday: 'short',
             day: 'numeric',
             month: 'short'

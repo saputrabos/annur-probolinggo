@@ -1,10 +1,10 @@
 
 <!DOCTYPE html>
-<html lang="en">
+<html lang="id">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Melbourne City Details</title>
+<title>Detail Artikel</title>
 
 <!-- Font Awesome -->
 <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
@@ -484,13 +484,13 @@ body {
     <!-- HEADER -->
     <header class="header">
 
-        <button class="header-btn" onclick="goBack()" aria-label="Go back">
+        <button class="header-btn" onclick="goBack()" aria-label="Kembali" data-i18n-aria-label="back">
             <i class="fa-solid fa-chevron-left"></i>
         </button>
 
-        <div class="header-title">ARTICLE</div>
+        <div class="header-title" data-i18n="articleLabel">ARTIKEL</div>
 
-        <button class="header-btn" id="bookmarkBtn" onclick="toggleBookmark()" aria-label="Bookmark">
+        <button class="header-btn" id="bookmarkBtn" onclick="toggleBookmark()" aria-label="Simpan artikel" data-i18n-aria-label="bookmark">
             <i class="fa-regular fa-bookmark"></i>
         </button>
 
@@ -498,7 +498,7 @@ body {
 
     <!-- HERO IMAGE -->
     <div class="hero">
-        <img id="articleHero" src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e?w=700&q=90" alt="Article image">
+        <img id="articleHero" src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e?w=700&q=90" alt="Gambar artikel" data-i18n-alt="articleImageAlt">
     </div>
 
     <!-- CONTENT -->
@@ -506,10 +506,10 @@ body {
 
         <div class="title-row">
 
-            <h2 class="city-title" id="articleTitle">MELBOURNE CITY</h2>
+            <h2 class="city-title" id="articleTitle">Aktivitas dan Informasi An-Nur</h2>
 
             <div class="rental-post-profile">
-                <img id="articleAuthorImage" src="https://i.pinimg.com/736x/82/44/f6/8244f61037a522a4911692b991d52890.jpg" alt="">
+                <img id="articleAuthorImage" src="https://i.pinimg.com/736x/82/44/f6/8244f61037a522a4911692b991d52890.jpg" alt="Foto profil penulis" data-i18n-alt="authorProfileAlt">
             </div>
 
         </div>
@@ -521,7 +521,7 @@ body {
 
             <span class="rating-number" id="articleRating">4.9</span>
 
-            <span class="review-count" id="articleReviews">(2536 reviews)</span>
+            <span class="review-count" id="articleReviews">(2536 ulasan)</span>
 
         </div>
 
@@ -540,41 +540,149 @@ body {
 
 </div>
 
-    <nav class="rental-bottom-nav" aria-label="Navigasi utama">
-        <button class="rental-nav-item active" type="button" aria-label="Beranda" aria-current="page" onclick="window.location.href='index.html'">
-            <i class="fa-solid fa-house"></i><span>Beranda</span>
+    <nav class="rental-bottom-nav" aria-label="Navigasi utama" data-i18n-aria-label="mainNavigation">
+        <button class="rental-nav-item active" type="button" aria-label="Beranda" aria-current="page" data-i18n-aria-label="home" onclick="window.location.href='index.html'">
+            <i class="fa-solid fa-house"></i><span data-i18n="home">Beranda</span>
         </button>
-        <button class="rental-nav-item" type="button" aria-label="WhatsApp">
-            <i class="fa-brands fa-whatsapp"></i><span>WhatsApp</span>
+        <button class="rental-nav-item" type="button" aria-label="WhatsApp" data-i18n-aria-label="whatsapp">
+            <i class="fa-brands fa-whatsapp"></i><span data-i18n="whatsapp">WhatsApp</span>
         </button>
-        <button class="rental-nav-item" type="button" aria-label="Galeri">
-            <i class="fa-solid fa-camera"></i><span>Galeri</span>
+        <button class="rental-nav-item" type="button" aria-label="Galeri" data-i18n-aria-label="gallery">
+            <i class="fa-solid fa-camera"></i><span data-i18n="gallery">Galeri</span>
         </button>
-        <button class="rental-nav-item desktop-youtube-nav" type="button" aria-label="YouTube">
+        <button class="rental-nav-item desktop-youtube-nav" type="button" aria-label="YouTube" data-i18n-aria-label="youtube">
             <i class="fa-brands fa-youtube"></i><span>YouTube</span>
         </button>
-        <button class="rental-nav-item desktop-calendar-nav" type="button" aria-label="Kalender Pendidikan">
-            <i class="fa-solid fa-calendar-days"></i><span>Kalender Pendidikan</span>
+        <button class="rental-nav-item desktop-calendar-nav" type="button" aria-label="Kalender Pendidikan" data-i18n-aria-label="calendar">
+            <i class="fa-solid fa-calendar-days"></i><span data-i18n="calendar">Kalender Pendidikan</span>
         </button>
-        <button class="rental-nav-item desktop-clock-nav" type="button" aria-label="Jam">
-            <i class="fa-solid fa-clock"></i><span>Jam</span>
+        <button class="rental-nav-item desktop-clock-nav" type="button" aria-label="Jam" data-i18n-aria-label="clock">
+            <i class="fa-solid fa-clock"></i><span data-i18n="clock">Jam</span>
         </button>
-        <button class="rental-nav-item" type="button" aria-label="Berita">
-            <i class="fa-solid fa-earth-asia"></i><span>Berita</span>
+        <button class="rental-nav-item" type="button" aria-label="Berita" data-i18n-aria-label="news">
+            <i class="fa-solid fa-earth-asia"></i><span data-i18n="news">Berita</span>
         </button>
-        <button class="rental-nav-item" type="button" aria-label="Lokasi">
-            <i class="fa-solid fa-location-dot"></i><span>Lokasi</span>
+        <button class="rental-nav-item" type="button" aria-label="Lokasi" data-i18n-aria-label="location">
+            <i class="fa-solid fa-location-dot"></i><span data-i18n="location">Lokasi</span>
         </button>
     </nav>
 
-    <aside class="desktop-clock-panel" aria-live="polite" aria-label="Jam sekarang">
+    <aside class="desktop-clock-panel" aria-live="polite" aria-label="Jam sekarang" data-i18n-aria-label="clockLabel">
         <div class="desktop-clock-time">00:00</div>
         <div class="desktop-clock-date"></div>
     </aside>
 
 <script>
 
+const articleTranslations = {
+    id: {
+        articleLabel: 'ARTIKEL',
+        back: 'Kembali',
+        bookmark: 'Simpan artikel',
+        articleImageAlt: 'Gambar artikel',
+        mainNavigation: 'Navigasi utama',
+        home: 'Beranda',
+        whatsapp: 'WhatsApp',
+        gallery: 'Galeri',
+        youtube: 'YouTube',
+        calendar: 'Kalender Pendidikan',
+        clock: 'Jam',
+        news: 'Berita',
+        location: 'Lokasi',
+        clockLabel: 'Jam sekarang',
+        defaultArticleTitle: 'Aktivitas dan Informasi An-Nur',
+        reviews: 'ulasan',
+        authorProfileAlt: 'Foto profil penulis',
+        paragraphs: [
+            'Kegiatan ini menjadi bagian penting dalam membangun pengalaman bersama, mempererat hubungan, serta memberikan informasi yang bermanfaat bagi seluruh santri dan keluarga An-Nur.',
+            'Setiap momen memiliki makna tersendiri, mulai dari persiapan, pelaksanaan, hingga hasil yang dapat dinikmati dan dikenang.',
+            'Informasi lebih lanjut dapat diikuti melalui pemberitahuan resmi Pondok Pesantren An-Nur agar Anda tidak melewatkan jadwal, persyaratan, atau pembaruan terkait kegiatan.',
+            'Pondok Pesantren An-Nur terus berkomitmen menghadirkan pembelajaran, pembinaan, dan kegiatan yang mendukung perkembangan santri secara menyeluruh.',
+            'Silakan kembali ke halaman utama untuk menemukan artikel, pengumuman, dan informasi lainnya.'
+        ]
+    },
+    en: {
+        articleLabel: 'ARTICLE',
+        back: 'Go back',
+        bookmark: 'Bookmark',
+        articleImageAlt: 'Article image',
+        mainNavigation: 'Main navigation',
+        home: 'Home',
+        whatsapp: 'WhatsApp',
+        gallery: 'Gallery',
+        youtube: 'YouTube',
+        calendar: 'Academic Calendar',
+        clock: 'Clock',
+        news: 'News',
+        location: 'Location',
+        clockLabel: 'Current time',
+        defaultArticleTitle: 'An-Nur Activities and Information',
+        reviews: 'reviews',
+        authorProfileAlt: 'Author profile',
+        paragraphs: [
+            'This activity is an important part of building shared experiences, strengthening relationships, and providing useful information for students and the An-Nur community.',
+            'Every moment has meaning, from preparation and implementation to outcomes that can be appreciated and remembered.',
+            'Follow official Pondok Pesantren An-Nur announcements for schedules, requirements, and updates related to this activity.',
+            'Pondok Pesantren An-Nur remains committed to providing learning, guidance, and activities that support students’ overall development.',
+            'Return to the main page to explore more articles, announcements, and other information.'
+        ]
+    },
+    ar: {
+        articleLabel: 'المقال',
+        back: 'رجوع',
+        bookmark: 'حفظ المقال',
+        articleImageAlt: 'صورة المقال',
+        mainNavigation: 'التنقل الرئيسي',
+        home: 'الرئيسية',
+        whatsapp: 'واتساب',
+        gallery: 'المعرض',
+        youtube: 'يوتيوب',
+        calendar: 'التقويم الأكاديمي',
+        clock: 'الساعة',
+        news: 'الأخبار',
+        location: 'الموقع',
+        clockLabel: 'الساعة الآن',
+        defaultArticleTitle: 'أنشطة ومعلومات النور',
+        reviews: 'تقييمًا',
+        authorProfileAlt: 'صورة الكاتب',
+        paragraphs: [
+            'تعد هذه الفعالية جزءًا مهمًا من بناء التجارب المشتركة وتقوية العلاقات وتقديم معلومات مفيدة لجميع الطلاب وأسرهم.',
+            'لكل لحظة معناها الخاص، بدءًا من التحضير والتنفيذ وصولًا إلى النتائج التي يمكن الاستمتاع بها وتذكرها.',
+            'تابع الإعلانات الرسمية لمدرسة النور الداخلية للاطلاع على المواعيد والمتطلبات والتحديثات المتعلقة بالفعالية.',
+            'تواصل مدرسة النور الداخلية الالتزام بتقديم التعليم والتوجيه والأنشطة التي تدعم نمو الطلاب على نحو متكامل.',
+            'يمكنك العودة إلى الصفحة الرئيسية للاطلاع على المزيد من المقالات والإعلانات والمعلومات الأخرى.'
+        ]
+    }
+};
+
 const articleParams = new URLSearchParams(window.location.search);
+const requestedArticleLanguage = articleParams.get('lang');
+const savedArticleLanguage = localStorage.getItem('annur-language');
+const articleLanguage = ['id', 'en', 'ar'].includes(requestedArticleLanguage)
+    ? requestedArticleLanguage
+    : ['id', 'en', 'ar'].includes(savedArticleLanguage)
+        ? savedArticleLanguage
+        : 'id';
+const articleCopy = articleTranslations[articleLanguage];
+
+document.documentElement.lang = articleLanguage;
+document.documentElement.dir = articleLanguage === 'ar' ? 'rtl' : 'ltr';
+
+document.querySelectorAll('[data-i18n]').forEach(element => {
+    const key = element.dataset.i18n;
+    if (articleCopy[key]) element.textContent = articleCopy[key];
+});
+
+document.querySelectorAll('[data-i18n-aria-label]').forEach(element => {
+    const key = element.dataset.i18nAriaLabel;
+    if (articleCopy[key]) element.setAttribute('aria-label', articleCopy[key]);
+});
+
+document.querySelectorAll('[data-i18n-alt]').forEach(element => {
+    const key = element.dataset.i18nAlt;
+    if (articleCopy[key]) element.setAttribute('alt', articleCopy[key]);
+});
+
 const articleTitle = articleParams.get('title');
 const articleDescription = articleParams.get('description');
 const articleImage = articleParams.get('image');
@@ -585,20 +693,26 @@ const articleReviews = articleParams.get('reviews');
 if (articleTitle) {
     document.getElementById('articleTitle').textContent = articleTitle;
     document.title = articleTitle;
+} else {
+    document.getElementById('articleTitle').textContent = articleCopy.defaultArticleTitle;
+    document.title = articleCopy.defaultArticleTitle;
 }
 
 if (articleDescription) {
     const description = document.getElementById('articleDescription');
     const paragraphs = [
         articleDescription,
-        'Kegiatan ini menjadi bagian penting dalam membangun pengalaman bersama, mempererat hubungan, serta memberikan informasi yang bermanfaat bagi seluruh santri dan keluarga Annur.',
-        'Setiap momen memiliki makna tersendiri, mulai dari persiapan, pelaksanaan, hingga hasil yang dapat dinikmati dan dikenang untuk waktu yang lama.',
-        'Informasi lebih lanjut dapat diikuti melalui pemberitahuan resmi Pondok Pesantren Annur agar tidak melewatkan jadwal, persyaratan, maupun pembaruan terkait kegiatan.',
-        'Pondok Pesantren Annur terus berkomitmen menghadirkan pembelajaran, pembinaan, dan kegiatan yang mendukung perkembangan santri secara menyeluruh.',
-        'Silakan kembali ke halaman utama untuk menemukan artikel, pengumuman, dan informasi lainnya yang tersedia.'
+        ...articleCopy.paragraphs
     ];
 
     description.replaceChildren(...paragraphs.map(text => {
+        const paragraph = document.createElement('p');
+        paragraph.textContent = text;
+        return paragraph;
+    }));
+} else {
+    const description = document.getElementById('articleDescription');
+    description.replaceChildren(...articleCopy.paragraphs.map(text => {
         const paragraph = document.createElement('p');
         paragraph.textContent = text;
         return paragraph;
@@ -616,13 +730,14 @@ if (articleRating) {
 }
 
 if (articleReviews) {
-    document.getElementById('articleReviews').textContent = `(${articleReviews} reviews)`;
+    document.getElementById('articleReviews').textContent =
+        `(${articleReviews} ${articleCopy.reviews})`;
 }
 
 if (articleAuthorImage) {
     const authorImage = document.getElementById('articleAuthorImage');
     authorImage.src = articleAuthorImage;
-    authorImage.alt = 'Author profile';
+    authorImage.alt = articleCopy.authorProfileAlt;
 }
 
 const bottomNav = document.querySelector('.rental-bottom-nav');
@@ -672,9 +787,14 @@ const desktopClockDate = document.querySelector('.desktop-clock-date');
 
 const updateDesktopClock = () => {
     const now = new Date();
+    const locale = articleLanguage === 'ar'
+        ? 'ar-SA'
+        : articleLanguage === 'en'
+            ? 'en-US'
+            : 'id-ID';
 
     if (desktopClockTime) {
-        desktopClockTime.textContent = new Intl.DateTimeFormat('id-ID', {
+        desktopClockTime.textContent = new Intl.DateTimeFormat(locale, {
             hour: '2-digit',
             minute: '2-digit',
             hour12: false
@@ -682,7 +802,7 @@ const updateDesktopClock = () => {
     }
 
     if (desktopClockDate) {
-        desktopClockDate.textContent = new Intl.DateTimeFormat('id-ID', {
+        desktopClockDate.textContent = new Intl.DateTimeFormat(locale, {
             weekday: 'short',
             day: 'numeric',
             month: 'short'
