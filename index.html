@@ -457,7 +457,7 @@ button {
    EMPTY CAR SECTION
 ========================= */
 
-.car-placeholder {
+.search-empty {
     display: none;
     min-height: 92px;
     margin: 0 0 16px;
@@ -471,24 +471,24 @@ button {
     text-align: center;
 }
 
-.car-placeholder.show {
+.search-empty.show {
     display: flex;
 }
 
-.car-placeholder i {
+.search-empty i {
     font-size: 24px;
     color: #aaa;
     margin-bottom: 10px;
 }
 
-.car-placeholder p {
+.search-empty p {
     font-size: 12px;
     color: #777;
 }
 
 /* FEATURE SECTION */
 
-.airpods-feature {
+.news-feature {
     position: relative;
     display: flex;
     flex-direction: column;
@@ -500,7 +500,7 @@ button {
     border-top: 1px solid #e2e6e2;
 }
 
-.rental-creator {
+.announcement-card {
     position: relative;
     min-height: 200px;
     overflow: hidden;
@@ -513,18 +513,18 @@ button {
     box-shadow: 0 12px 30px rgba(0,0,0,.2);
 }
 
-.rental-creator-section {
+.announcement-section {
     width: 100%;
 }
 
-.rental-creator-head {
+.announcement-head {
     display: flex;
     align-items: center;
     gap: 9px;
     padding: 14px 14px 0;
 }
 
-.rental-creator-avatar {
+.announcement-avatar {
     width: 31px;
     height: 31px;
     display: grid;
@@ -535,12 +535,12 @@ button {
     font-size: 15px;
 }
 
-.rental-creator-name {
+.announcement-name {
     font-size: 12px;
     font-weight: 700;
 }
 
-.rental-token-count {
+.announcement-meta {
     display: inline-flex;
     align-items: center;
     gap: 5px;
@@ -549,7 +549,7 @@ button {
     font-weight: 600;
 }
 
-.rental-creator-message {
+.announcement-message {
     max-width: 290px;
     margin: 8px 14px 0 16px;
     color: rgba(48,52,48,.7);
@@ -557,7 +557,7 @@ button {
     line-height: 1.4;
 }
 
-.rental-creator-art {
+.announcement-gallery {
     position: absolute;
     left: 14px;
     bottom: 20px;
@@ -565,7 +565,7 @@ button {
     height: 85px;
 }
 
-.rental-art-tile {
+.announcement-gallery-item {
     position: absolute;
     width: 76px;
     height: 67px;
@@ -576,25 +576,25 @@ button {
     box-shadow: 0 7px 18px rgba(53,78,70,.14);
 }
 
-.rental-art-tile img {
+.announcement-gallery-item img {
     width: 100%;
     height: 100%;
     object-fit: cover;
 }
 
-.rental-art-tile:nth-child(1) {
+.announcement-gallery-item:nth-child(1) {
     left: 8px;
     bottom: 0;
     transform: rotate(-8deg);
 }
 
-.rental-art-tile:nth-child(2) {
+.announcement-gallery-item:nth-child(2) {
     left: 72px;
     top: 0;
     transform: rotate(7deg);
 }
 
-.rental-art-tile:nth-child(3) {
+.announcement-gallery-item:nth-child(3) {
     left: 48px;
     bottom: -7px;
     width: 68px;
@@ -605,7 +605,7 @@ button {
     transform: rotate(-13deg);
 }
 
-.rental-creator-tools {
+.announcement-tools {
     position: absolute;
     right: 10px;
     bottom: 12px;
@@ -615,7 +615,7 @@ button {
     gap: 7px;
 }
 
-.rental-creator-tool {
+.announcement-tool {
     min-height: 29px;
     padding: 0 8px;
     border: 1px solid rgba(255,255,255,.46);
@@ -628,12 +628,12 @@ button {
     cursor: pointer;
 }
 
-.rental-creator-tool.active {
+.announcement-tool.active {
     color: #30402e;
     background: rgba(255,255,255,.68);
 }
 
-.beach-section {
+.program-section {
     width: 100%;
     max-width: 390px;
     margin: 0 auto;
@@ -641,27 +641,27 @@ button {
     overflow: hidden;
 }
 
-.beach-header {
+.program-header {
     display: flex;
     align-items: center;
     justify-content: space-between;
     padding: 20px 0px 0px 10px;
 }
 
-.beach-title-heading {
+.program-title {
     font-size: 15px;
     font-weight: 750;
     letter-spacing: -.6px;
 }
 
-.beach-view-all {
+.program-view-all {
     color: #1a1a1a;
     font-size: 11px;
     font-weight: 700;
     text-decoration: none;
 }
 
-.beach-section-subtitle {
+.program-subtitle {
     padding: 5px 10px 20px;
     color: #858585;
     font-size: 11px;
@@ -671,7 +671,7 @@ button {
     display: none;
 }
 
-.beach-slider {
+.program-slider {
     display: flex;
     gap: 13px;
     overflow-x: auto;
@@ -682,11 +682,11 @@ button {
     -webkit-overflow-scrolling: touch;
 }
 
-.beach-slider::-webkit-scrollbar {
+.program-slider::-webkit-scrollbar {
     display: none;
 }
 
-.beach-card {
+.program-card {
     position: relative;
     flex: 0 0 224px;
     height: 207px;
@@ -697,7 +697,7 @@ button {
     background: #ddd;
 }
 
-.beach-card img.beach-image {
+.program-card img.program-image {
     position: absolute;
     inset: 0;
     width: 100%;
@@ -706,7 +706,7 @@ button {
     z-index: -2;
 }
 
-.beach-card::after {
+.program-card::after {
     content: "";
     position: absolute;
     inset: 0;
@@ -719,7 +719,7 @@ button {
     );
 }
 
-.beach-section .glass-button {
+.program-section .program-save-btn {
     position: absolute;
     top: 17px;
     right: 16px;
@@ -742,12 +742,12 @@ button {
     transition: .3s ease;
 }
 
-.beach-section .glass-button:hover {
+.program-section .program-save-btn:hover {
     background: rgba(255,255,255,.35);
     transform: scale(1.06);
 }
 
-.beach-info {
+.program-info {
     position: absolute;
     bottom: 14px;
     left: 0;
@@ -756,7 +756,7 @@ button {
     color: #fff;
 }
 
-.beach-title {
+.program-name {
     font-size: 16px;
     font-weight: 700;
     letter-spacing: .2px;
@@ -764,7 +764,7 @@ button {
     text-transform: uppercase;
 }
 
-.beach-subtitle {
+.program-description {
     font-size: 12px;
     font-weight: 400;
     letter-spacing: .3px;
@@ -772,7 +772,7 @@ button {
     opacity: .95;
 }
 
-.travel-card {
+.montage-card {
     width: calc(100% + 28px);
     margin: 0 -14px;
     padding: 30px 24px 15px;
@@ -783,14 +783,14 @@ button {
     position: relative;
 }
 
-.travel-image-area {
+.montage-image-area {
     width: 100%;
     height: 260px;
     position: relative;
     margin: 0 auto 10px;
 }
 
-.travel-photo {
+.montage-photo {
     position: absolute;
     width: 145px;
     height: 190px;
@@ -800,21 +800,21 @@ button {
     box-shadow: 0 10px 25px rgba(25,45,75,.12);
 }
 
-.travel-photo-left {
+.montage-photo-left {
     top: 5px;
     left: 12px;
     transform: rotate(-8deg);
     z-index: 1;
 }
 
-.travel-photo-right {
+.montage-photo-right {
     top: 17px;
     right: 12px;
     transform: rotate(8deg);
     z-index: 2;
 }
 
-.travel-photo-center {
+.montage-photo-center {
     width: 155px;
     height: 200px;
     top: 45px;
@@ -825,16 +825,16 @@ button {
     box-shadow: 0 12px 30px rgba(20,35,60,.19);
 }
 
-.travel-photo-extra {
+.montage-photo-extra {
     display: none;
 }
 
-.travel-card-content {
+.montage-card-content {
     position: relative;
     z-index: 5;
 }
 
-.travel-card-content h2 {
+.montage-card-content h2 {
     font-size: 19px;
     font-weight: 750;
     line-height: 1.35;
@@ -843,14 +843,14 @@ button {
     margin-bottom: 7px;
 }
 
-.travel-card-content p {
+.montage-card-content p {
     font-size: 12.5px;
     color: #777d87;
     line-height: 1.5;
     margin-bottom: 16px;
 }
 
-.create-trip-btn {
+.feedback-button {
     width: 100%;
     max-width: 225px;
     height: 42px;
@@ -866,12 +866,12 @@ button {
     transition: all .3s ease;
 }
 
-.create-trip-btn i {
+.feedback-button i {
     margin-left: 6px;
     font-size: 11px;
 }
 
-.booking-reminder-card {
+.info-card {
     width: 100%;
     min-height: 94px;
     margin: 0px;
@@ -888,13 +888,13 @@ button {
     text-align: left;
 }
 
-.booking-reminder-content {
+.info-card-content {
     min-width: 0;
     align-self: flex-start;
     padding-top: 2px;
 }
 
-.booking-reminder-content h3 {
+.info-card-content h3 {
     margin: 0 0 7px;
     color: #f7f8fb;
     font-size: 12px;
@@ -902,7 +902,7 @@ button {
     line-height: 1.2;
 }
 
-.booking-reminder-content p {
+.info-card-content p {
     max-width: 215px;
     margin: 0;
     color: rgba(238,240,245,.67);
@@ -910,7 +910,7 @@ button {
     line-height: 1.45;
 }
 
-.booking-reminder-icon {
+.info-card-icon {
     width: 76px;
     height: 65px;
     flex: 0 0 76px;
@@ -924,37 +924,37 @@ button {
     font-size: 24px;
 }
 
-.friends-section {
+.institutions-section {
     padding: 26px 10px 0;
 }
 
-.friends-heading {
+.institutions-heading {
     font-size: 12px;
     font-weight: 800;
     margin-bottom: 8px;
     text-transform: uppercase;
 }
 
-.friends-bottom {
+.institutions-bottom {
     display: flex;
     align-items: center;
     justify-content: space-between;
 }
 
-.friends-description {
+.institutions-description {
     font-size: 11.5px;
     font-weight: 500;
     text-transform: uppercase;
     white-space: nowrap;
 }
 
-.friends-avatars {
+.institutions-avatars {
     display: flex;
     align-items: center;
     padding-right: 2px;
 }
 
-.friends-avatars img {
+.institutions-avatars img {
     width: 25px;
     height: 25px;
     border-radius: 50%;
@@ -963,7 +963,7 @@ button {
     margin-left: -5px;
 }
 
-.more-friends {
+.institutions-more {
     width: 27px;
     height: 27px;
     margin-left: -4px;
@@ -979,12 +979,12 @@ button {
     z-index: 2;
 }
 
-.rental-actions {
+.organization-actions {
     display: grid;
     gap: 10px;
 }
 
-.rental-action {
+.organization-action {
     width: 100%;
     min-height: 62px;
     padding: 0 18px;
@@ -999,17 +999,17 @@ button {
     transition: transform .18s ease;
 }
 
-.rental-action:active {
+.organization-action:active {
     transform: scale(.985);
 }
 
-.rental-action-primary {
+.organization-action-primary {
     color: #151515;
     background: rgba(255,255,255,.96);
     box-shadow: 0 8px 20px rgba(24,35,28,.1);
 }
 
-.rental-action-arrow {
+.organization-action-arrow {
     width: 32px;
     height: 32px;
     display: grid;
@@ -1018,7 +1018,7 @@ button {
     background: #f1f1f1;
 }
 
-.rental-action-secondary {
+.organization-action-secondary {
     min-height: 60px;
     justify-content: center;
     border: 1px solid #d9dfda;
@@ -1026,7 +1026,7 @@ button {
     background: #e2e7e3;
 }
 
-.rental-carousel {
+.news-carousel {
     width: 100%;
     overflow-x: auto;
     overflow-y: hidden;
@@ -1037,18 +1037,18 @@ button {
     touch-action: pan-x pan-y;
 }
 
-.rental-carousel::-webkit-scrollbar {
+.news-carousel::-webkit-scrollbar {
     display: none;
 }
 
-.rental-track {
+.news-track {
     display: flex;
     gap: 10px;
     width: 100%;
     height: 250px;
 }
 
-.rental-post {
+.news-post {
     position: relative;
     flex: 0 0 100%;
     min-width: 0;
@@ -1061,7 +1061,7 @@ button {
     cursor: pointer;
 }
 
-.rental-post-image {
+.news-post-image {
     width: 100%;
     height: 100%;
     display: block;
@@ -1069,13 +1069,13 @@ button {
     object-position: center 36%;
 }
 
-.rental-post-shade {
+.news-post-shade {
     position: absolute;
     inset: 0;
     background: linear-gradient(180deg, rgba(0,0,0,.3), transparent 38%, rgba(0,0,0,.72));
 }
 
-.rental-post-profile {
+.news-post-profile {
     position: absolute;
     top: 13px;
     left: 14px;
@@ -1087,7 +1087,7 @@ button {
     text-shadow: 0 1px 5px rgba(0,0,0,.6);
 }
 
-.rental-post-profile img {
+.news-post-profile img {
     width: 40px;
     height: 40px;
     border: 1px solid rgba(255,255,255,.9);
@@ -1095,25 +1095,25 @@ button {
     object-fit: cover;
 }
 
-.rental-post-profile strong {
+.news-post-profile strong {
     display: block;
     font-size: 12px;
     font-weight: 600;
 }
 
-.rental-post-profile small {
+.news-post-profile small {
     display: block;
     margin-top: 2px;
     color: rgba(255,255,255,.82);
     font-size: 10px;
 }
 
-.rental-verified {
+.news-verified {
     color: #55a4ff;
     font-size: 9px;
 }
 
-.rental-more {
+.news-more {
     position: absolute;
     top: 11px;
     right: 11px;
@@ -1128,7 +1128,7 @@ button {
     -webkit-backdrop-filter: blur(12px);
 }
 
-.rental-post-details {
+.news-post-details {
     position: absolute;
     left: 14px;
     right: 12px;
@@ -1138,7 +1138,7 @@ button {
     text-shadow: 0 1px 5px rgba(0,0,0,.8);
 }
 
-.rental-post-stats {
+.news-post-stats {
     display: flex;
     align-items: center;
     gap: 15px;
@@ -1146,7 +1146,7 @@ button {
     font-size: 10px;
 }
 
-.rental-post-details p {
+.news-post-details p {
     overflow: hidden;
     font-size: 10px;
     line-height: 1.35;
@@ -1154,7 +1154,7 @@ button {
     text-overflow: ellipsis;
 }
 
-.rental-pagination {
+.news-pagination {
     min-height: 10px;
     display: flex;
     justify-content: center;
@@ -1162,7 +1162,7 @@ button {
     gap: 8px;
 }
 
-.rental-dot {
+.news-dot {
     width: 7px;
     height: 7px;
     border: 0;
@@ -1170,12 +1170,12 @@ button {
     background: rgba(39,49,43,.28);
 }
 
-.rental-dot.active {
+.news-dot.active {
     width: 19px;
     background: #27322c;
 }
 
-.rental-bottom-nav {
+.main-bottom-nav {
     position: fixed;
     left: 50%;
     bottom: 12px;
@@ -1201,13 +1201,13 @@ button {
         transform .55s cubic-bezier(.4, 0, .2, 1);
 }
 
-.rental-bottom-nav.is-fading {
+.main-bottom-nav.is-fading {
     opacity: 0;
     transform: translate(-50%, 18px) scale(.96);
     pointer-events: none;
 }
 
-.rental-nav-item {
+.main-nav-item {
     min-width: 0;
     height: 54px;
     flex: 1;
@@ -1221,15 +1221,15 @@ button {
     transition: color .2s ease, transform .2s ease;
 }
 
-.rental-nav-item i {
+.main-nav-item i {
     font-size: 18px;
 }
 
-.rental-nav-item.active {
+.main-nav-item.active {
     color: white;
 }
 
-.rental-nav-item.active i {
+.main-nav-item.active i {
     width: 48px;
     height: 48px;
     display: grid;
@@ -1240,7 +1240,7 @@ button {
     box-shadow: 0 7px 16px rgba(20,118,232,.32);
 }
 
-.rental-nav-item span {
+.main-nav-item span {
     display: none;
 }
 
@@ -1309,89 +1309,89 @@ button {
     }
 
     .section-title,
-    .beach-title-heading {
+    .program-title {
         font-size: 18px;
     }
 
     .section-subtitle,
-    .beach-section-subtitle {
+    .program-subtitle {
         font-size: 12px;
     }
 
-    .airpods-feature {
+    .news-feature {
         padding: 24px;
     }
 
-    .rental-track {
+    .news-track {
         height: 340px;
     }
 
-    .rental-post {
+    .news-post {
         flex-basis: calc((100% - 20px) / 2);
     }
 
-    .rental-creator {
+    .announcement-card {
         min-height: 280px;
     }
 
-    .rental-creator-section {
+    .announcement-section {
         min-height: 280px;
     }
 
-    .beach-section {
+    .program-section {
         max-width: none;
     }
 
-    .beach-slider {
+    .program-slider {
         gap: 16px;
     }
 
-    .beach-card {
+    .program-card {
         flex-basis: calc((100% - 32px) / 2.25);
         height: 260px;
     }
 
-    .travel-card {
+    .montage-card {
         width: 100%;
         margin: 0;
         padding: 30px 24px 18px;
     }
 
-    .travel-image-area {
+    .montage-image-area {
         max-width: 520px;
         height: 300px;
     }
 
-    .travel-photo-left,
-    .travel-photo-right {
+    .montage-photo-left,
+    .montage-photo-right {
         width: 190px;
         height: 220px;
     }
 
-    .travel-photo-left {
+    .montage-photo-left {
         left: 15%;
     }
 
-    .travel-photo-right {
+    .montage-photo-right {
         right: 15%;
     }
 
-    .travel-photo-center {
+    .montage-photo-center {
         width: 205px;
         height: 245px;
     }
 
-    .rental-bottom-nav {
+    .main-bottom-nav {
         width: min(560px, calc(100% - 48px));
     }
 
-    .rental-nav-item {
+    .main-nav-item {
         border-radius: 18px;
         gap: 7px;
         font-size: 11px;
     }
 
-    .rental-nav-item span {
+    .main-nav-item span {
         display: inline;
     }
 }
@@ -1409,7 +1409,7 @@ button {
         display: none;
     }
 
-    .rental-bottom-nav {
+    .main-bottom-nav {
         left: 24px;
         bottom: auto;
         top: 41%;
@@ -1425,13 +1425,13 @@ button {
             inset 0 1px 1px rgba(255,255,255,.9);
     }
 
-    .rental-bottom-nav.is-fading {
+    .main-bottom-nav.is-fading {
         opacity: 1;
         transform: translateY(-50%);
         pointer-events: auto;
     }
 
-    .rental-nav-item {
+    .main-nav-item {
         width: 56px;
         height: 56px;
         flex: none;
@@ -1440,12 +1440,12 @@ button {
         font-size: 11px;
     }
 
-    .rental-nav-item.active i {
+    .main-nav-item.active i {
         width: 48px;
         height: 48px;
     }
 
-    .rental-nav-item span {
+    .main-nav-item span {
         display: none;
     }
 
@@ -1702,14 +1702,14 @@ button {
     }
 
     .section-title,
-    .beach-title-heading {
+    .program-title {
         font-size: 15px;
         font-weight: 750;
         letter-spacing: -.6px;
     }
 
     .view-all,
-    .beach-view-all {
+    .program-view-all {
         color: #1a1a1a;
         font-size: 11px;
         font-weight: 700;
@@ -1723,7 +1723,7 @@ button {
         font-weight: 400;
     }
 
-    .airpods-feature {
+    .news-feature {
         display: flex;
         flex-direction: column;
         gap: 22px;
@@ -1735,93 +1735,93 @@ button {
         width: 100%;
     }
 
-    .desktop-news-header .beach-header {
+    .desktop-news-header .program-header {
         padding: 0;
     }
 
-    .desktop-news-header .beach-title-heading {
+    .desktop-news-header .program-title {
         font-size: 15px;
         letter-spacing: -.8px;
     }
 
-    .desktop-news-header .beach-section-subtitle {
+    .desktop-news-header .program-subtitle {
         padding: 7px 0 0;
         font-size: 12px;
     }
 
-    .rental-carousel {
+    .news-carousel {
         width: 100%;
     }
 
-    .rental-track {
+    .news-track {
         height: 300px;
     }
 
-    .rental-post {
+    .news-post {
         flex-basis: calc((100% - 20px) / 3);
     }
 
-    .rental-pagination {
+    .news-pagination {
         width: 100%;
     }
 
-    .rental-creator-section {
+    .announcement-section {
         width: 100%;
     }
 
-    .rental-creator {
+    .announcement-card {
         width: 100%;
         min-height: 300px;
     }
 
-    .beach-section,
-    .rental-actions,
-    .booking-reminder-card {
+    .program-section,
+    .organization-actions,
+    .info-card {
         grid-column: 1 / -1;
     }
 
-    .beach-card {
+    .program-card {
         flex-basis: calc((100% - 32px) / 3);
         height: 300px;
     }
 
-    .rental-actions {
+    .organization-actions {
         grid-template-columns: 1fr 1fr;
     }
 
-    .rental-action-primary {
+    .organization-action-primary {
         order: 2;
     }
 
-    .rental-action-secondary {
+    .organization-action-secondary {
         order: 1;
         background: rgba(255,255,255,.96);
     }
 
-    .travel-card {
+    .montage-card {
         grid-column: 1;
         max-width: none;
     }
 
-    .travel-card {
+    .montage-card {
         width: 100%;
         margin: 0;
         padding: 38px 24px 28px;
     }
 
-    .travel-image-area {
+    .montage-image-area {
         width: 100%;
         max-width: none;
         height: 420px;
         overflow: hidden;
     }
 
-    .travel-photo-extra {
+    .montage-photo-extra {
         display: block;
     }
 
-    .travel-photo-far-left,
-    .travel-photo-far-right {
+    .montage-photo-far-left,
+    .montage-photo-far-right {
         width: 200px;
         height: 280px;
         top: 78px;
@@ -1831,18 +1831,18 @@ button {
         filter: saturate(.82);
     }
 
-    .travel-photo-far-left {
+    .montage-photo-far-left {
         left: 1.5%;
         transform: rotate(-9deg);
     }
 
-    .travel-photo-far-right {
+    .montage-photo-far-right {
         right: 1.5%;
         transform: rotate(9deg);
     }
 
-    .travel-photo-left,
-    .travel-photo-right {
+    .montage-photo-left,
+    .montage-photo-right {
         width: 235px;
         height: 330px;
         top: 48px;
@@ -1850,17 +1850,17 @@ button {
         border-width: 4px;
     }
 
-    .travel-photo-left {
+    .montage-photo-left {
         left: 16%;
         transform: rotate(-5deg);
     }
 
-    .travel-photo-right {
+    .montage-photo-right {
         right: 16%;
         transform: rotate(5deg);
     }
 
-    .travel-photo-center {
+    .montage-photo-center {
         width: 280px;
         height: 370px;
         top: 12px;
@@ -1870,33 +1870,33 @@ button {
         box-shadow: 0 18px 38px rgba(20,35,60,.24);
     }
 
-    .travel-card-content {
+    .montage-card-content {
         padding-top: 10px;
         background: transparent;
     }
 
-    .travel-card-content h2 {
+    .montage-card-content h2 {
         font-size: 26px;
     }
 
-    .travel-card-content p {
+    .montage-card-content p {
         max-width: 620px;
         margin: 0 auto 18px;
         font-size: 14px;
     }
 
-    .create-trip-btn {
+    .feedback-button {
         max-width: 260px;
         height: 48px;
         font-size: 13px;
     }
 
-    .booking-reminder-card {
+    .info-card {
         grid-column: 2;
         align-self: end;
     }
 
-    .booking-reminder-content p {
+    .info-card-content p {
         max-width: 315px;
     }
 }
@@ -1912,23 +1912,23 @@ button {
         box-shadow: none;
     }
 
-    .rental-bottom-nav .rental-nav-item:nth-child(2) {
+    .main-bottom-nav .main-nav-item:nth-child(2) {
         order: 1;
     }
 
-    .rental-bottom-nav .rental-nav-item:nth-child(3) {
+    .main-bottom-nav .main-nav-item:nth-child(3) {
         order: 2;
     }
 
-    .rental-bottom-nav .rental-nav-item:nth-child(1) {
+    .main-bottom-nav .main-nav-item:nth-child(1) {
         order: 3;
     }
 
-    .rental-bottom-nav .rental-nav-item:nth-child(7) {
+    .main-bottom-nav .main-nav-item:nth-child(7) {
         order: 4;
     }
 
-    .rental-bottom-nav .rental-nav-item:nth-child(8) {
+    .main-bottom-nav .main-nav-item:nth-child(8) {
         order: 5;
     }
 }
@@ -1943,20 +1943,20 @@ button {
         padding-right: 12px;
     }
 
-    .rental-art-tile:nth-child(2) {
+    .announcement-gallery-item:nth-child(2) {
         left: 44px;
     }
 
-    .rental-art-tile:nth-child(3) {
+    .announcement-gallery-item:nth-child(3) {
         left: 30px;
     }
 
-    .rental-creator-tools {
+    .announcement-tools {
         width: 49%;
         grid-template-columns: minmax(0, 1fr) 36px;
     }
 
-    .rental-creator-tool {
+    .announcement-tool {
         padding: 0 6px;
         font-size: 8px;
     }
@@ -1974,14 +1974,14 @@ button {
         <!-- HEADER -->
         <header class="header">
             <div class="user-avatar">
-                <img src="./annur.png" alt="logo an-nur ">
+                <img src="./annur.png" alt="Logo Pondok Pesantren An-Nur">
             </div>
             <div class="language-picker">
                 <button
                     class="location-label"
                     id="languageToggle"
                     type="button"
-                    aria-label="Select language"
+                    aria-label="Pilih bahasa"
                     aria-haspopup="menu"
                     aria-expanded="false"
                     aria-controls="languageMenu"
@@ -1990,7 +1990,7 @@ button {
                     <span id="currentLanguage">Indonesia</span>
                     <i class="fa-solid fa-chevron-down language-chevron"></i>
                 </button>
-                <div class="language-menu" id="languageMenu" role="menu" aria-label="Choose language">
+                <div class="language-menu" id="languageMenu" role="menu" aria-label="Pilih bahasa" data-i18n-aria-label="chooseLanguage">
                     <button class="language-option active" type="button" role="menuitem" data-language="id">
                         <span>Indonesia</span><i class="fa-solid fa-check" aria-hidden="true"></i>
                     </button>
@@ -2003,7 +2003,7 @@ button {
                     <p class="language-error" id="languageError" role="status" aria-live="polite"></p>
                 </div>
             </div>
-            <button class="profile-btn" aria-label="Open menu">
+            <button class="profile-btn" aria-label="Buka menu" data-i18n-aria-label="openMenu">
                 <i class="fa-solid fa-bars"></i>
             </button>
         </header>
@@ -2011,44 +2011,44 @@ button {
         <div class="hero-greeting">
             <h1>
                 <span class="mobile-greeting" data-i18n="greeting">Selamat Datang</span>
-                <span class="desktop-greeting">Pondok Pesantren<br>An-Nur Sumber Taman</span>
+                <span class="desktop-greeting" data-i18n="desktopGreeting">Pondok Pesantren<br>An-Nur Sumber Taman</span>
             </h1>
             <p>
                 <span class="mobile-hero-subtitle" data-i18n="heroSubtitle">Pondok Pesantren An-Nur Sumber Taman</span>
-                <span class="desktop-hero-subtitle">Merupakan pesantren salaf modern bernuansa wisata dengan visi tercetaknya putra-putri kader ulama' intelektual &amp; berhaluan Ahlussunnah Wal Jama'ah.</span>
+                <span class="desktop-hero-subtitle" data-i18n="desktopHeroSubtitle">Merupakan pesantren salaf modern bernuansa wisata dengan visi tercetaknya putra-putri kader ulama' intelektual &amp; berhaluan Ahlussunnah Wal Jama'ah.</span>
             </p>
         </div>
 
-        <div class="hero-timeline" aria-label="Agenda pondok">
+        <div class="hero-timeline" aria-label="Agenda pondok" data-i18n-aria-label="pondokAgenda">
             <article class="hero-timeline-item">
                 <div class="hero-timeline-copy">
-                    <strong>Shalat Subuh</strong>
-                    <span>Mulai hari dengan ibadah berjamaah</span>
+                    <strong data-i18n="fajrPrayer">Shalat Subuh</strong>
+                    <span data-i18n="fajrActivity">Mulai hari dengan ibadah berjamaah</span>
                     <small class="hero-timeline-time">04:30</small>
                 </div>
             </article>
             <article class="hero-timeline-item">
                 <div class="hero-timeline-copy">
-                    <strong>Kajian Pagi</strong>
-                    <span>Mengaji dan memperdalam ilmu agama</span>
+                    <strong data-i18n="morningStudy">Kajian Pagi</strong>
+                    <span data-i18n="morningStudyActivity">Mengaji dan memperdalam ilmu agama</span>
                     <small class="hero-timeline-time">06:30</small>
                 </div>
             </article>
             <article class="hero-timeline-item active">
                 <div class="hero-timeline-copy">
-                    <strong>Pembelajaran</strong>
-                    <span>Kegiatan pendidikan santri berlangsung</span>
+                    <strong data-i18n="learning">Pembelajaran</strong>
+                    <span data-i18n="learningActivity">Kegiatan pendidikan santri berlangsung</span>
                     <small class="hero-timeline-time">09:00</small>
                 </div>
             </article>
             <article class="hero-timeline-item">
                 <div class="hero-timeline-copy">
-                    <strong>Makan Bersama</strong>
-                    <span>Sarapan dan persiapan belajar kembali</span>
+                    <strong data-i18n="breakfastTogether">Makan Bersama</strong>
+                    <span data-i18n="breakfastActivity">Sarapan dan persiapan belajar kembali</span>
                     <small class="hero-timeline-time">10:30</small>
                 </div>
             </article>
-            <a class="hero-timeline-see-all" href="#topChoice">Lihat Semua</a>
+            <a class="hero-timeline-see-all" href="#topChoice" data-i18n="viewAll">Lihat semua</a>
         </div>
 
         <!-- SEARCH -->
@@ -2083,21 +2083,21 @@ button {
     <main class="content">
 
         <!-- EMPTY STATE -->
-        <div class="car-placeholder" id="carPlaceholder">
+        <div class="search-empty" id="searchEmpty">
             <i class="fa-solid fa-xmark"></i>
             <p data-i18n="emptyCars">
-                Start exploring your favorite cars.
+                Tidak ditemukan informasi.
             </p>
         </div>
 
         <div class="section-header">
 
             <h2 class="section-title" data-i18n="topChoice">
-                Top Choice Cars
+                Berita Terbaru
             </h2>
 
             <a href="#" class="view-all" id="viewAll" data-i18n="viewAll">
-                View all
+                Lihat semua
             </a>
 
         </div>
@@ -2110,7 +2110,7 @@ button {
         <div class="filter-panel" id="filterPanel">
 
             <h3 class="filter-heading" data-i18n="filterHeading">
-                Choose car category
+                Pilih kategori
             </h3>
 
             <div class="filter-options">
@@ -2137,33 +2137,33 @@ button {
 
     </main>
 
-    <section class="airpods-feature" aria-label="AirPods inspiration">
-        <section class="desktop-news-header" aria-label="Agenda terbaru">
-            <div class="beach-header">
-                <h2 class="beach-title-heading" data-i18n="topChoice">Agenda Terbaru</h2>
-                <a href="#" class="beach-view-all" data-i18n="viewAll">Lihat semua</a>
+    <section class="news-feature" aria-label="Berita dan agenda An-Nur" data-i18n-aria-label="newsFeatureLabel">
+        <section class="desktop-news-header" aria-label="Agenda terbaru" data-i18n-aria-label="newsHeaderLabel">
+            <div class="program-header">
+                <h2 class="program-title" data-i18n="topChoice">Agenda Terbaru</h2>
+                <a href="#" class="program-view-all" data-i18n="viewAll">Lihat semua</a>
             </div>
-            <p class="beach-section-subtitle" data-i18n="tripPrompt">Lihat Acara Pondok Pesantren</p>
+            <p class="program-subtitle" data-i18n="tripPrompt">Lihat Acara Pondok Pesantren</p>
         </section>
-        <section class="rental-carousel" aria-label="AirPods post carousel">
-            <div class="rental-track">
-                <article class="rental-post" role="link" tabindex="0"
-                    data-title="Informasi Pendaftaran Santri Baru"
-                    data-description="Informasi lengkap mengenai proses pendaftaran santri baru Pondok Pesantren Annur. Temukan persyaratan, jadwal, dan langkah yang perlu dipersiapkan untuk bergabung bersama keluarga Annur."
+        <section class="news-carousel" aria-label="Daftar berita pondok" data-i18n-aria-label="newsCarouselLabel">
+            <div class="news-track">
+                <article class="news-post" role="link" tabindex="0"
+                    data-title-key="newStudentTitle"
+                    data-description-key="newStudentDescription"
                     data-image="https://i.pinimg.com/736x/05/51/7c/05517c7c72324025eb3211238d71c134.jpg"
                     data-author="Naila Faza Aisyi Nadhira"
                     data-author-image="https://i.pinimg.com/736x/82/44/f6/8244f61037a522a4911692b991d52890.jpg"
                     data-rating="4.9"
                     data-reviews="1245">
-                    <img class="rental-post-image" src="https://i.pinimg.com/736x/05/51/7c/05517c7c72324025eb3211238d71c134.jpg" alt="Alana Maesya portrait">
-                    <div class="rental-post-shade"></div>
-                    <header class="rental-post-profile">
+                    <img class="news-post-image" src="https://i.pinimg.com/736x/05/51/7c/05517c7c72324025eb3211238d71c134.jpg" alt="Pengumuman pendaftaran santri baru" data-i18n-alt="newStudentImageAlt">
+                    <div class="news-post-shade"></div>
+                    <header class="news-post-profile">
                         <img src="https://i.pinimg.com/736x/82/44/f6/8244f61037a522a4911692b991d52890.jpg" alt="">
                         <span><strong>Naila Faza Aisyi Nadhira </strong><small data-i18n="editorialTeam">Tim Redaksi</small></span>
                     </header>
-                    <button class="rental-more" aria-label="More post options"><i class="fa-solid fa-ellipsis-vertical"></i></button>
-                    <footer class="rental-post-details">
-                        <div class="rental-post-stats">
+                    <button class="news-more" aria-label="Pilihan berita lainnya" data-i18n-aria-label="morePostOptions"><i class="fa-solid fa-ellipsis-vertical"></i></button>
+                    <footer class="news-post-details">
+                        <div class="news-post-stats">
                             <span><i class="fa-solid fa-heart"></i> 1245</span>
                             <span><i class="fa-solid fa-comment"></i> 173</span>
                             <span><i class="fa-solid fa-share"></i> 229</span>
@@ -2172,23 +2172,23 @@ button {
                         <p>#psb #annur #probolinggo</p>
                     </footer>
                 </article>
-                <article class="rental-post" role="link" tabindex="0"
-                    data-title="Hari-hari Baik, Momen-momen Indah"
-                    data-description="Catatan tentang hari-hari penuh makna, kebersamaan, dan momen-momen indah yang layak dikenang. Setiap perjalanan menghadirkan pengalaman baru untuk tumbuh bersama."
+                <article class="news-post" role="link" tabindex="0"
+                    data-title-key="goodMomentsTitle"
+                    data-description-key="goodMomentsDescription"
                     data-image="https://i.pinimg.com/736x/40/b9/70/40b97054e5e5dba4bc74b9553c982b4d.jpg"
                     data-author="Zadiel Mirbath Al-Bash"
                     data-author-image="https://i.pinimg.com/736x/e9/40/c7/e940c79e37476823a81e6d0e22eed341.jpg"
                     data-rating="4.8"
                     data-reviews="982">
-                    <img class="rental-post-image" src="https://i.pinimg.com/736x/40/b9/70/40b97054e5e5dba4bc74b9553c982b4d.jpg" alt="Alana Maesya portrait">
-                    <div class="rental-post-shade"></div>
-                    <header class="rental-post-profile">
+                    <img class="news-post-image" src="https://i.pinimg.com/736x/40/b9/70/40b97054e5e5dba4bc74b9553c982b4d.jpg" alt="Kegiatan pondok yang penuh makna" data-i18n-alt="goodMomentsImageAlt">
+                    <div class="news-post-shade"></div>
+                    <header class="news-post-profile">
                         <img src="https://i.pinimg.com/736x/e9/40/c7/e940c79e37476823a81e6d0e22eed341.jpg" alt="">
                         <span><strong>Zadiel Mirbath Al-Bash</strong><small data-i18n="editorialTeam">Tim Redaksi</small></span>
                     </header>
-                    <button class="rental-more" aria-label="More post options"><i class="fa-solid fa-ellipsis-vertical"></i></button>
-                    <footer class="rental-post-details">
-                        <div class="rental-post-stats">
+                    <button class="news-more" aria-label="Pilihan berita lainnya" data-i18n-aria-label="morePostOptions"><i class="fa-solid fa-ellipsis-vertical"></i></button>
+                    <footer class="news-post-details">
+                        <div class="news-post-stats">
                             <span><i class="fa-solid fa-heart"></i> 1245</span>
                             <span><i class="fa-solid fa-comment"></i> 173</span>
                             <span><i class="fa-solid fa-share"></i> 229</span>
@@ -2197,23 +2197,23 @@ button {
                         <p>#daily #beautiful #moments</p>
                     </footer>
                 </article>
-                <article class="rental-post" role="link" tabindex="0"
-                    data-title="Hari ini Aku Menjadi Diriku Sendiri"
-                    data-description="Pencarian jati diri tidak selalu harus dibuat rumit. Melalui gaya, ekspresi, dan hal-hal sederhana dalam keseharian, kita dapat belajar lebih percaya untuk menjadi diri sendiri."
+                <article class="news-post" role="link" tabindex="0"
+                    data-title-key="beingMyselfTitle"
+                    data-description-key="beingMyselfDescription"
                     data-image="https://i.pinimg.com/1200x/04/cc/f3/04ccf3e64f18785896d4b3b9f43d5766.jpg"
                     data-author="Fadli Iwan Saputra"
                     data-author-image="https://i.pinimg.com/1200x/f7/8c/e0/f78ce0a1a51e19a9ae82fbae6ac87cb0.jpg"
                     data-rating="4.9"
                     data-reviews="1502">
-                    <img class="rental-post-image" src="https://i.pinimg.com/1200x/04/cc/f3/04ccf3e64f18785896d4b3b9f43d5766.jpg" alt="Alana Maesya portrait">
-                    <div class="rental-post-shade"></div>
-                    <header class="rental-post-profile">
+                    <img class="news-post-image" src="https://i.pinimg.com/1200x/04/cc/f3/04ccf3e64f18785896d4b3b9f43d5766.jpg" alt="Santri menampilkan karakter terbaiknya" data-i18n-alt="beingMyselfImageAlt">
+                    <div class="news-post-shade"></div>
+                    <header class="news-post-profile">
                         <img src="https://i.pinimg.com/1200x/f7/8c/e0/f78ce0a1a51e19a9ae82fbae6ac87cb0.jpg" alt="">
                         <span><strong>Fadli Iwan Saputra</strong><small data-i18n="editorialTeam">Tim Redaksi</small></span>
                     </header>
-                    <button class="rental-more" aria-label="More post options"><i class="fa-solid fa-ellipsis-vertical"></i></button>
-                    <footer class="rental-post-details">
-                        <div class="rental-post-stats">
+                    <button class="news-more" aria-label="Pilihan berita lainnya" data-i18n-aria-label="morePostOptions"><i class="fa-solid fa-ellipsis-vertical"></i></button>
+                    <footer class="news-post-details">
+                        <div class="news-post-stats">
                             <span><i class="fa-solid fa-heart"></i> 1245</span>
                             <span><i class="fa-solid fa-comment"></i> 173</span>
                             <span><i class="fa-solid fa-share"></i> 229</span>
@@ -2225,187 +2225,187 @@ button {
             </div>
         </section>
 
-        <div class="rental-pagination" aria-label="Post slides">
-            <button class="rental-dot active" aria-label="Slide 1"></button>
-            <button class="rental-dot" aria-label="Slide 2"></button>
-            <button class="rental-dot" aria-label="Slide 3"></button>
+        <div class="news-pagination" aria-label="Tampilan berita" data-i18n-aria-label="slideLabel">
+            <button class="news-dot active" aria-label="Halaman 1"></button>
+            <button class="news-dot" aria-label="Halaman 2"></button>
+            <button class="news-dot" aria-label="Halaman 3"></button>
         </div>
 
-        <section class="rental-creator-section" aria-label="Pusat kreator">
-        <article class="rental-creator">
-            <header class="rental-creator-head">
-                <span class="rental-creator-avatar"><i class="fa-solid fa-fire"></i></span>
-                <span class="rental-creator-name">Alamsyah Almalibari</span>
-                <span class="rental-token-count">
+        <section class="announcement-section" aria-label="Pengumuman pondok">
+        <article class="announcement-card">
+            <header class="announcement-head">
+                <span class="announcement-avatar"><i class="fa-solid fa-fire"></i></span>
+                <span class="announcement-name">Alamsyah Almalibari</span>
+                <span class="announcement-meta">
             </header>
-            <p class="rental-creator-message" data-i18n="creatorMessage">
+            <p class="announcement-message" data-i18n="creatorMessage">
                 Congratulations! You've just received 55 free tokens. Let's put them to work and create something truly amazing!
             </p>
-            <div class="rental-creator-art" aria-hidden="true">
-                <span class="rental-art-tile">
+            <div class="announcement-gallery" aria-hidden="true">
+                <span class="announcement-gallery-item">
                     <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQzsewjAe9G5fKDvkmMb_Y1BeMesUHc3K6YWzmsh5HmIg&s=10" alt="">
                 </span>
-                <span class="rental-art-tile">
+                <span class="announcement-gallery-item">
                     <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ7_d1rC6VzS1JEq8gQ3Z7F93Jad9bt8l7AlUGx-ftPuQ&s=10" alt="">
                 </span>
-                <span class="rental-art-tile">
+                <span class="announcement-gallery-item">
                     <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSXbJdLtC-dpz-nLFBm3zznVAxSlK34l4m6TJ8n0C4SMA&s=10" alt="">
                 </span>
             </div>
-            <div class="rental-creator-tools" aria-label="Creation options">
-                <button class="rental-creator-tool active" aria-pressed="true" data-i18n="generateVideo">Generate video</button>
-                <button class="rental-creator-tool" aria-label="More creation tools" data-i18n-aria-label="moreCreationTools" aria-pressed="false">
+            <div class="announcement-tools" aria-label="Pilihan pengumuman">
+                <button class="announcement-tool active" aria-pressed="true" data-i18n="generateVideo">Generate video</button>
+                <button class="announcement-tool" aria-label="More creation tools" data-i18n-aria-label="moreCreationTools" aria-pressed="false">
                     <i class="fa-solid fa-share-nodes"></i>
                 </button>
-                <button class="rental-creator-tool" aria-pressed="false" data-i18n="stickers">Stickers</button>
-                <button class="rental-creator-tool" aria-label="Next" aria-pressed="false">
+                <button class="announcement-tool" aria-pressed="false" data-i18n="stickers">Stickers</button>
+                <button class="announcement-tool" aria-label="Selanjutnya" aria-pressed="false" data-i18n-aria-label="nextTool">
                     <i class="fa-solid fa-earth-asia"></i>
                 </button>
             </div>
         </article>
         </section>
 
-        <div class="beach-section">
-            <div class="beach-header">
-                <h2 class="beach-title-heading" data-i18n="pondokPrograms">Program Pondok</h2>
-                <a href="#" class="beach-view-all" data-i18n="viewAll">Lihat semua</a>
+        <div class="program-section">
+            <div class="program-header">
+                <h2 class="program-title" data-i18n="pondokPrograms">Program Pondok</h2>
+                <a href="#" class="program-view-all" data-i18n="viewAll">Lihat semua</a>
             </div>
-            <p class="beach-section-subtitle" data-i18n="discoverPrograms">Cari tahu program-program kami</p>
+            <p class="program-subtitle" data-i18n="discoverPrograms">Cari tahu program-program kami</p>
 
-            <div class="beach-slider" id="beachSlider">
-                <div class="beach-card">
-                    <img class="beach-image"
+            <div class="program-slider" id="programSlider">
+                <div class="program-card">
+                    <img class="program-image"
                     src="https://i.pinimg.com/736x/90/da/0d/90da0dae59e9bca017137a40227ae34f.jpg"
-                    alt="Goa Beach">
-                    <button class="glass-button" aria-label="Save beach">
+                    alt="Program pendidikan pondok">
+                    <button class="program-save-btn" aria-label="Simpan program" data-i18n-aria-label="saveProgram">
                         <i class="fa-solid fa-globe"></i>
                     </button>
-                    <div class="beach-info">
-                        <div class="beach-title" data-i18n="sorogan">Sorogan</div>
-                        <div class="beach-subtitle" data-i18n="specializationProgram">Program Peminatan</div>
+                    <div class="program-info">
+                        <div class="program-name" data-i18n="sorogan">Sorogan</div>
+                        <div class="program-description" data-i18n="specializationProgram">Program Peminatan</div>
                     </div>
                 </div>
 
-                <div class="beach-card">
-                    <img class="beach-image"
+                <div class="program-card">
+                    <img class="program-image"
                     src="https://i.pinimg.com/1200x/b7/25/dc/b725dc2dbba62d6735f9e4f38693ee24.jpg"
-                    alt="Jimbaran Beach">
-                    <button class="glass-button" aria-label="Save beach">
+                    alt="Program kajian Al-Quran">
+                    <button class="program-save-btn" aria-label="Simpan program" data-i18n-aria-label="saveProgram">
                         <i class="fa-solid fa-globe"></i>
                     </button>
-                    <div class="beach-info">
-                        <div class="beach-title" data-i18n="quranStudy">Ngaji</div>
-                        <div class="beach-subtitle" data-i18n="coreProgram">Program Inti</div>
+                    <div class="program-info">
+                        <div class="program-name" data-i18n="quranStudy">Ngaji</div>
+                        <div class="program-description" data-i18n="coreProgram">Program Inti</div>
                     </div>
                 </div>
 
-                <div class="beach-card">
-                    <img class="beach-image"
+                <div class="program-card">
+                    <img class="program-image"
                     src="https://i.pinimg.com/1200x/48/7d/ac/487daca6835d051ce6b50b463f20b1ca.jpg"
-                    alt="Tropical Beach">
-                    <button class="glass-button" aria-label="Save beach">
+                    alt="Program pembelajaran bahasa">
+                    <button class="program-save-btn" aria-label="Simpan program" data-i18n-aria-label="saveProgram">
                         <i class="fa-solid fa-globe"></i>
                     </button>
-                    <div class="beach-info">
-                        <div class="beach-title" data-i18n="languageClass">Kelas Bahasa</div>
-                        <div class="beach-subtitle" data-i18n="coreProgram">Program Inti</div>
+                    <div class="program-info">
+                        <div class="program-name" data-i18n="languageClass">Kelas Bahasa</div>
+                        <div class="program-description" data-i18n="coreProgram">Program Inti</div>
                     </div>
                 </div>
             </div>
 
-            <div class="friends-section">
-                <div class="friends-heading" data-i18n="annurInstitutions">Lembaga An-Nur</div>
-                <div class="friends-bottom">
-                    <div class="friends-description" data-i18n="exploreOtherInfo">Jelajahi informasi lainnya</div>
-                    <div class="friends-avatars">
-                        <img src="https://i.pinimg.com/736x/4a/f6/ef/4af6efb62440c7a655f9607707546a06.jpg" alt="Friend">
-                        <img src="https://i.pinimg.com/236x/5d/c0/19/5dc019e9fa1cfe3160327f366a8bb639.jpg" alt="Friend">
-                        <img src="https://i.pinimg.com/736x/ce/95/e8/ce95e8d917109c0591c9f9872f3d4bef.jpg" alt="Friend">
-                        <img src="https://i.pinimg.com/1200x/c8/d6/47/c8d64787fc1217df7b107cae22822f23.jpg" alt="Friend">
-                        <div class="more-friends">2+</div>
+            <div class="institutions-section">
+                <div class="institutions-heading" data-i18n="annurInstitutions">Lembaga An-Nur</div>
+                <div class="institutions-bottom">
+                    <div class="institutions-description" data-i18n="exploreOtherInfo">Jelajahi informasi lainnya</div>
+                    <div class="institutions-avatars">
+                        <img src="https://i.pinimg.com/736x/4a/f6/ef/4af6efb62440c7a655f9607707546a06.jpg" alt="Lembaga An-Nur">
+                        <img src="https://i.pinimg.com/236x/5d/c0/19/5dc019e9fa1cfe3160327f366a8bb639.jpg" alt="Lembaga An-Nur">
+                        <img src="https://i.pinimg.com/736x/ce/95/e8/ce95e8d917109c0591c9f9872f3d4bef.jpg" alt="Lembaga An-Nur">
+                        <img src="https://i.pinimg.com/1200x/c8/d6/47/c8d64787fc1217df7b107cae22822f23.jpg" alt="Lembaga An-Nur">
+                        <div class="institutions-more">2+</div>
                     </div>
                 </div>
             </div>
 
         </div>
 
-        <div class="rental-actions">
-            <button class="rental-action rental-action-primary">
-                <span data-i18n="exploreAirPods">Explore AirPods</span>
-                <span class="rental-action-arrow"><i class="fa-solid fa-arrow-right"></i></span>
+        <div class="organization-actions">
+            <button class="organization-action organization-action-primary">
+                <span data-i18n="organizationStructure">Struktur Pengurus</span>
+                <span class="organization-action-arrow"><i class="fa-solid fa-arrow-right"></i></span>
             </button>
-            <button class="rental-action rental-action-secondary" data-i18n="compareModels">Compare Models</button>
+            <button class="organization-action organization-action-secondary" data-i18n="compareModels">Compare Models</button>
         </div>
 
-        <div class="travel-card">
-            <div class="travel-image-area">
-                <img class="travel-photo travel-photo-extra travel-photo-far-left"
+        <div class="montage-card">
+            <div class="montage-image-area">
+                <img class="montage-photo montage-photo-extra montage-photo-far-left"
                     src="https://i.pinimg.com/736x/0f/1f/53/0f1f53ad3360ce3bcbe69708ce9e1d89.jpg"
                     alt="Suasana perjalanan santri">
-                <img class="travel-photo travel-photo-left"
+                <img class="montage-photo montage-photo-left"
                     src="https://i.pinimg.com/736x/d4/96/a3/d496a339333c6a2c2571d6b2271441f6.jpg"
                     alt="Pemandangan perjalanan">
-                <img class="travel-photo travel-photo-right"
+                <img class="montage-photo montage-photo-right"
                     src="https://i.pinimg.com/736x/c6/71/a5/c671a5ee722c48325b09b533cc746ff1.jpg"
                     alt="Pemandangan alam">
-                <img class="travel-photo travel-photo-center"
+                <img class="montage-photo montage-photo-center"
                     src="https://i.pinimg.com/736x/94/6a/cb/946acbfa0bfee53834165291146cc0f0.jpg"
                     alt="Pemandangan dari pesawat">
-                <img class="travel-photo travel-photo-extra travel-photo-far-right"
+                <img class="montage-photo montage-photo-extra montage-photo-far-right"
                     src="https://i.pinimg.com/736x/94/2f/62/942f62dc02a92dd97ae4bad816573219.jpg"
                     alt="Kegiatan dan kebersamaan santri">
             </div>
 
-            <div class="travel-card-content">
+            <div class="montage-card-content">
                 <h2 data-i18n="feedbackTitle">Kirimkan Kritik &amp; Saran Anda</h2>
                 <p data-i18n="feedbackText">Sampaikan kritik dan saran Anda untuk membantu kami menjadi lebih baik.</p>
-                <button class="create-trip-btn" id="createTrip">
+                <button class="feedback-button" id="feedbackButton">
                     <span data-i18n="sendNow">Kirimkan Sekarang</span>
                     <i class="fa-solid fa-arrow-right"></i>
                 </button>
             </div>
         </div>
 
-        <div class="booking-reminder-card">
-            <div class="booking-reminder-content">
+        <div class="info-card">
+            <div class="info-card-content">
                 <h3 data-i18n="poweredBy">Didukung oleh An-Nur Probolinggo</h3>
                 <p data-i18n="officialWebsite">Website resmi An-Nur Probolinggo sebagai pusat informasi pendidikan.</p>
             </div>
-            <div class="booking-reminder-icon" aria-hidden="true">
+            <div class="info-card-icon" aria-hidden="true">
                 <i class="fa-solid fa-code"></i>
             </div>
         </div>
 
     </section>
 
-    <nav class="rental-bottom-nav" aria-label="Navigasi utama">
-        <button class="rental-nav-item active" aria-current="page" aria-label="Beranda">
+    <nav class="main-bottom-nav" aria-label="Navigasi utama" data-i18n-aria-label="mainNavigation">
+        <button class="main-nav-item active" aria-current="page" aria-label="Beranda" data-i18n-aria-label="home">
             <i class="fa-solid fa-house"></i><span data-i18n="home">Beranda</span>
         </button>
-        <button class="rental-nav-item" aria-label="WhatsApp">
+        <button class="main-nav-item" aria-label="WhatsApp" data-i18n-aria-label="whatsapp">
             <i class="fa-brands fa-whatsapp"></i><span data-i18n="whatsapp">WhatsApp</span>
         </button>
-        <button class="rental-nav-item" aria-label="Galeri">
+        <button class="main-nav-item" aria-label="Galeri" data-i18n-aria-label="galleryLabel">
             <i class="fa-solid fa-camera"></i><span data-i18n="gallery">Galeri</span>
         </button>
-        <button class="rental-nav-item desktop-youtube-nav" type="button" aria-label="YouTube">
+        <button class="main-nav-item desktop-youtube-nav" type="button" aria-label="YouTube" data-i18n-aria-label="youtubeLabel">
             <i class="fa-brands fa-youtube"></i><span>YouTube</span>
         </button>
-        <button class="rental-nav-item desktop-calendar-nav" type="button" aria-label="Kalender Pendidikan">
+        <button class="main-nav-item desktop-calendar-nav" type="button" aria-label="Kalender Pendidikan" data-i18n-aria-label="compareModels">
             <i class="fa-solid fa-calendar-days"></i><span data-i18n="compareModels">Kalender Pendidikan</span>
         </button>
-        <button class="rental-nav-item desktop-clock-nav" type="button" aria-label="Jam">
+        <button class="main-nav-item desktop-clock-nav" type="button" aria-label="Jam" data-i18n-aria-label="clockTitle">
             <i class="fa-solid fa-clock"></i><span>Jam</span>
         </button>
-        <button class="rental-nav-item" aria-label="Berita">
+        <button class="main-nav-item" aria-label="Berita" data-i18n-aria-label="newsLabel">
             <i class="fa-solid fa-earth-asia"></i><span data-i18n="news">Berita</span>
         </button>
-        <button class="rental-nav-item" aria-label="Lokasi">
+        <button class="main-nav-item" aria-label="Lokasi" data-i18n-aria-label="locationLabel">
             <i class="fa-solid fa-location-dot"></i><span data-i18n="location">Lokasi</span>
         </button>
     </nav>
 
-    <aside class="desktop-clock-panel" aria-live="polite" aria-label="Jam sekarang">
+    <aside class="desktop-clock-panel" aria-live="polite" aria-label="Jam sekarang" data-i18n-aria-label="clockLabel">
         <div class="desktop-clock-time">00:00</div>
         <div class="desktop-clock-date"></div>
     </aside>
@@ -2420,7 +2420,7 @@ const searchInput = document.getElementById('searchInput');
 const viewAll = document.getElementById('viewAll');
 
 const filterOptions = document.querySelectorAll('.filter-option');
-const carPlaceholder = document.getElementById('carPlaceholder');
+const searchEmpty = document.getElementById('searchEmpty');
 const languageToggle = document.getElementById('languageToggle');
 const languageMenu = document.getElementById('languageMenu');
 const languagePicker = document.querySelector('.language-picker');
@@ -2431,8 +2431,45 @@ const translations = {
     en: {
         pageTitle: 'An-Nur — Information for An-Nur Islamic Boarding School',
         greeting: 'Welcome',
+        desktopGreeting: 'An-Nur Islamic Boarding School',
+        desktopHeroSubtitle: 'A modern Islamic boarding school with educational tourism, committed to nurturing scholars and intellectual leaders who follow Ahlussunnah wal Jamaah.',
         heroSubtitle: 'An-Nur Islamic Boarding School, Sumber Taman',
+        pondokAgenda: 'Islamic boarding school schedule',
+        fajrPrayer: 'Fajr Prayer',
+        fajrActivity: 'Start the day with congregational worship',
+        morningStudy: 'Morning Study',
+        morningStudyActivity: 'Study and deepen Islamic knowledge',
+        learning: 'Learning',
+        learningActivity: 'Students’ educational activities are in progress',
+        breakfastTogether: 'Community Breakfast',
+        breakfastActivity: 'Breakfast and prepare for the next lesson',
+        newsFeatureLabel: 'An-Nur news and agenda',
+        newsHeaderLabel: 'Latest agenda',
+        newsCarouselLabel: 'Islamic boarding school news list',
+        morePostOptions: 'More news options',
+        newStudentImageAlt: 'New student registration announcement',
+        goodMomentsImageAlt: 'Meaningful Islamic boarding school activities',
+        beingMyselfImageAlt: 'A student expressing personal character',
+        newStudentTitle: 'New Student Registration Information',
+        newStudentDescription: 'Complete information about the new student admission process at An-Nur Islamic Boarding School, including requirements, schedules, and preparation steps.',
+        goodMomentsTitle: 'Good Days and Beautiful Moments',
+        goodMomentsDescription: 'Notes about meaningful days, togetherness, and beautiful moments worth remembering.',
+        beingMyselfTitle: 'Today I Am Myself',
+        beingMyselfDescription: 'Finding your identity can begin with simple daily expressions and a sincere effort to become more confident.',
         searchPlaceholder: 'Search for information',
+        saveProgram: 'Save program',
+        nextTool: 'Next',
+        journeyStarted: 'Start your journey!',
+        slideLabel: 'Slide',
+        mainNavigation: 'Main navigation',
+        clockLabel: 'Current time',
+        openMenu: 'Open menu',
+        chooseLanguage: 'Choose language',
+        clockTitle: 'Clock',
+        newsLabel: 'News',
+        locationLabel: 'Location',
+        youtubeLabel: 'YouTube',
+        galleryLabel: 'Gallery',
         filterToggle: 'Open filters',
         topChoice: 'Latest Programs',
         viewAll: 'View all',
@@ -2448,7 +2485,7 @@ const translations = {
         moreCreationTools: 'More creation tools',
         stickers: 'Stickers',
         image: 'Image',
-        exploreAirPods: 'Management Structure',
+        organizationStructure: 'Organizational Structure',
         compareModels: 'Academic Calendar',
         home: 'Home',
         whatsapp: 'WhatsApp',
@@ -2478,8 +2515,45 @@ const translations = {
     id: {
         pageTitle: 'An-Nur — Informasi Pondok Pesantren An-Nur',
         greeting: 'Selamat Datang',
+        desktopGreeting: 'Pondok Pesantren An-Nur Sumber Taman',
+        desktopHeroSubtitle: 'Pesantren salaf modern bernuansa wisata dengan visi mencetak putra-putri kader ulama yang intelektual dan berhaluan Ahlussunnah Wal Jamaah.',
         heroSubtitle: 'Pondok Pesantren An-Nur Sumber Taman',
+        pondokAgenda: 'Agenda pondok pesantren',
+        fajrPrayer: 'Shalat Subuh',
+        fajrActivity: 'Mulai hari dengan ibadah berjamaah',
+        morningStudy: 'Kajian Pagi',
+        morningStudyActivity: 'Mengaji dan memperdalam ilmu agama',
+        learning: 'Pembelajaran',
+        learningActivity: 'Kegiatan pendidikan santri berlangsung',
+        breakfastTogether: 'Makan Bersama',
+        breakfastActivity: 'Sarapan dan persiapan belajar kembali',
+        newsFeatureLabel: 'Berita dan agenda An-Nur',
+        newsHeaderLabel: 'Agenda terbaru',
+        newsCarouselLabel: 'Daftar berita pondok',
+        morePostOptions: 'Pilihan berita lainnya',
+        newStudentImageAlt: 'Pengumuman pendaftaran santri baru',
+        goodMomentsImageAlt: 'Kegiatan pondok yang penuh makna',
+        beingMyselfImageAlt: 'Santri menampilkan karakter terbaiknya',
+        newStudentTitle: 'Informasi Pendaftaran Santri Baru',
+        newStudentDescription: 'Informasi lengkap mengenai proses pendaftaran santri baru Pondok Pesantren An-Nur, termasuk persyaratan, jadwal, dan langkah persiapan.',
+        goodMomentsTitle: 'Hari-hari Baik, Momen-momen Indah',
+        goodMomentsDescription: 'Catatan tentang hari-hari penuh makna, kebersamaan, dan momen indah yang layak dikenang.',
+        beingMyselfTitle: 'Hari Ini Aku Menjadi Diriku Sendiri',
+        beingMyselfDescription: 'Menemukan jati diri dapat dimulai dari ekspresi sederhana dalam keseharian dan upaya untuk menjadi lebih percaya diri.',
         searchPlaceholder: 'Cari Informasi Kami di Sini',
+        saveProgram: 'Simpan program',
+        nextTool: 'Selanjutnya',
+        journeyStarted: 'Mulai perjalanan Anda!',
+        slideLabel: 'Halaman',
+        mainNavigation: 'Navigasi utama',
+        clockLabel: 'Jam sekarang',
+        openMenu: 'Buka menu',
+        chooseLanguage: 'Pilih bahasa',
+        clockTitle: 'Jam',
+        newsLabel: 'Berita',
+        locationLabel: 'Lokasi',
+        youtubeLabel: 'YouTube',
+        galleryLabel: 'Galeri',
         filterToggle: 'Buka filter',
         topChoice: 'Berita Terbaru',
         viewAll: 'Lihat semua',
@@ -2495,7 +2569,7 @@ const translations = {
         moreCreationTools: 'Alat kreasi lainnya',
         stickers: 'Lihat Foto',
         image: 'Gambar',
-        exploreAirPods: 'Struktur Pengurus',
+        organizationStructure: 'Struktur Pengurus',
         compareModels: 'Kalender Pendidikan',
         home: 'Beranda',
         whatsapp: 'WhatsApp',
@@ -2515,7 +2589,7 @@ const translations = {
         quranStudy: 'Ngaji',
         languageClass: 'Kelas Bahasa',
         feedbackTitle: 'Agenda Pondok Pesantren',
-        feedbackText: 'Aktifkan notifikasi di telponmu agar tidak melewatkan acara terbaru pondok pesantren.',
+        feedbackText: 'Aktifkan notifikasi di ponsel Anda agar tidak melewatkan agenda terbaru Pondok Pesantren An-Nur.',
         sendNow: 'Lihat Sekarang',
         poweredBy: 'Didukung oleh An-Nur Probolinggo',
         officialWebsite: 'Website resmi An-Nur Probolinggo sebagai pusat informasi pendidikan.',
@@ -2525,8 +2599,45 @@ const translations = {
     ar: {
         pageTitle: 'النور - معلومات مدرسة النور الداخلية',
         greeting: 'مرحباً بكم',
+        desktopGreeting: 'مدرسة النور الداخلية',
+        desktopHeroSubtitle: 'مدرسة داخلية اسلامية حديثة تجمع التعليم بالمعنى السياحي وتسعى إلى إعداد دعاة ومفكرين مؤمنين وأهلا للسنة والجماعة.',
         heroSubtitle: 'مدرسة النور الداخلية، سومبر تامان',
+        pondokAgenda: 'جدول المدرسة الداخلية',
+        fajrPrayer: 'صلاة الفجر',
+        fajrActivity: 'ابدأ يومك بعبادة جماعية',
+        morningStudy: 'الدروس الصباحية',
+        morningStudyActivity: 'تعلم العلوم الإسلامية وتعميقها',
+        learning: 'التعليم',
+        learningActivity: 'تجري الأنشطة التعليمية للطلاب',
+        breakfastTogether: 'الإفطار الجماعي',
+        breakfastActivity: 'الإفطار والاستعداد للدرس التالي',
+        newsFeatureLabel: 'أخبار وجداول النور',
+        newsHeaderLabel: 'أحدث الأنشطة',
+        newsCarouselLabel: 'قائمة أخبار المدرسة الداخلية',
+        morePostOptions: 'خيارات إضافية للخبر',
+        newStudentImageAlt: 'إعلان تسجيل الطلاب الجدد',
+        goodMomentsImageAlt: 'أنشطة المدرسة الداخلية ذات المعنى',
+        beingMyselfImageAlt: 'طالب يعبر عن شخصيته',
+        newStudentTitle: 'معلومات تسجيل الطلاب الجدد',
+        newStudentDescription: 'معلومات كاملة عن إجراءات قبول الطلاب الجدد في مدرسة النور الداخلية، تشمل الشروط والجداول وخطوات الاستعداد.',
+        goodMomentsTitle: 'أيام سعيدة ولحظات جميلة',
+        goodMomentsDescription: 'ملاحظات عن أيام مليئة بالمعنى، والألفة، واللحظات الجميلة التي تستحق الذكر.',
+        beingMyselfTitle: 'اليوم أنا على طبيعتي',
+        beingMyselfDescription: 'يمكن أن يبدأ اكتشاف الهوية بالتعبيرات البسيطة في الحياة اليومية وبمحاولة الثقة بالنفس.',
         searchPlaceholder: 'ابحث عن المعلومات',
+        saveProgram: 'حفظ البرنامج',
+        nextTool: 'التالي',
+        journeyStarted: 'ابدأ رحلتك!',
+        slideLabel: 'الشريحة',
+        mainNavigation: 'التنقل الرئيسي',
+        clockLabel: 'الساعة الآن',
+        openMenu: 'فتح القائمة',
+        chooseLanguage: 'اختر اللغة',
+        clockTitle: 'الساعة',
+        newsLabel: 'الأخبار',
+        locationLabel: 'الموقع',
+        youtubeLabel: 'يوتيوب',
+        galleryLabel: 'المعرض',
         filterToggle: 'فتح المرشحات',
         topChoice: 'أحدث البرامج',
         viewAll: 'عرض الكل',
@@ -2542,7 +2653,7 @@ const translations = {
         moreCreationTools: 'أدوات الإبداع الأخرى',
         stickers: 'عرض الصور',
         image: 'صورة',
-        exploreAirPods: 'هيكل الإدارة',
+        organizationStructure: 'هيكل الإدارة',
         compareModels: 'التقويم الأكاديمي',
         home: 'الرئيسية',
         whatsapp: 'واتساب',
@@ -2601,12 +2712,20 @@ function applyLanguage(language) {
         element.setAttribute('aria-label', copy[element.dataset.i18nAriaLabel]);
     });
 
+    document.querySelectorAll('[data-i18n-alt]').forEach(element => {
+        element.setAttribute('alt', copy[element.dataset.i18nAlt]);
+    });
+
+    document.querySelectorAll('.news-dot').forEach((dot, index) => {
+        dot.setAttribute('aria-label', `${copy.slideLabel} ${index + 1}`);
+    });
+
     languageOptions.forEach(option => {
         option.classList.toggle('active', option.dataset.language === language);
     });
 
     if (lastDestination) {
-        carPlaceholder.querySelector('p').textContent =
+        searchEmpty.querySelector('p').textContent =
             copy.searchResult + lastDestination + '...';
     }
 }
@@ -2645,12 +2764,12 @@ let placeholderTimer;
 
 function showPlaceholderTemporarily(message) {
     window.clearTimeout(placeholderTimer);
-    carPlaceholder.querySelector('p').textContent = message;
-    carPlaceholder.classList.add('show');
-    carPlaceholder.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
+    searchEmpty.querySelector('p').textContent = message;
+    searchEmpty.classList.add('show');
+    searchEmpty.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
 
     placeholderTimer = window.setTimeout(() => {
-        carPlaceholder.classList.remove('show');
+        searchEmpty.classList.remove('show');
     }, 1000);
 }
 
@@ -2704,17 +2823,21 @@ filterOptions.forEach(option => {
 viewAll.addEventListener('click', (event) => {
     event.preventDefault();
 
-    console.log('View all cars');
+    document.querySelector('.desktop-news-header')?.scrollIntoView({
+        behavior: 'smooth',
+        block: 'start'
+    });
 });
 
-const rentalCarousel = document.querySelector('.rental-carousel');
-const rentalSlides = [...document.querySelectorAll('.rental-post')];
-const rentalDots = document.querySelectorAll('.rental-dot');
+const newsCarousel = document.querySelector('.news-carousel');
+const newsSlides = [...document.querySelectorAll('.news-post')];
+const newsDots = document.querySelectorAll('.news-dot');
 
-const openRentalArticle = (card) => {
+const openNewsArticle = (card) => {
+    const copy = translations[selectedLanguage];
     const params = new URLSearchParams({
-        title: card.dataset.title || '',
-        description: card.dataset.description || '',
+        title: card.dataset.titleKey ? copy[card.dataset.titleKey] || '' : '',
+        description: card.dataset.descriptionKey ? copy[card.dataset.descriptionKey] || '' : '',
         image: card.dataset.image || '',
         author: card.dataset.author || '',
         authorImage: card.dataset.authorImage || '',
@@ -2725,52 +2848,52 @@ const openRentalArticle = (card) => {
     window.location.href = `article.html?${params.toString()}`;
 };
 
-rentalSlides.forEach(card => {
+newsSlides.forEach(card => {
     card.addEventListener('click', event => {
-        if (event.target.closest('.rental-more')) return;
-        openRentalArticle(card);
+        if (event.target.closest('.news-more')) return;
+        openNewsArticle(card);
     });
 
     card.addEventListener('keydown', event => {
         if (event.key === 'Enter' || event.key === ' ') {
             event.preventDefault();
-            openRentalArticle(card);
+            openNewsArticle(card);
         }
     });
 });
 
-rentalDots.forEach((dot, index) => {
+newsDots.forEach((dot, index) => {
     dot.addEventListener('click', () => {
-        rentalCarousel.scrollTo({
-            left: rentalSlides[index].offsetLeft - rentalSlides[0].offsetLeft,
+        newsCarousel.scrollTo({
+            left: newsSlides[index].offsetLeft - newsSlides[0].offsetLeft,
             behavior: 'smooth'
         });
-        rentalDots.forEach(item => item.classList.remove('active'));
+        newsDots.forEach(item => item.classList.remove('active'));
         dot.classList.add('active');
     });
 });
 
-rentalCarousel.addEventListener('scroll', () => {
-    const activeIndex = rentalSlides.reduce((closestIndex, slide, index) => {
+newsCarousel.addEventListener('scroll', () => {
+    const activeIndex = newsSlides.reduce((closestIndex, slide, index) => {
         const distance = Math.abs(
-            slide.offsetLeft - rentalSlides[0].offsetLeft - rentalCarousel.scrollLeft
+            slide.offsetLeft - newsSlides[0].offsetLeft - newsCarousel.scrollLeft
         );
         const closestDistance = Math.abs(
-            rentalSlides[closestIndex].offsetLeft -
-            rentalSlides[0].offsetLeft -
-            rentalCarousel.scrollLeft
+            newsSlides[closestIndex].offsetLeft -
+            newsSlides[0].offsetLeft -
+            newsCarousel.scrollLeft
         );
         return distance < closestDistance ? index : closestIndex;
     }, 0);
 
-    rentalDots.forEach((dot, index) => {
+    newsDots.forEach((dot, index) => {
         dot.classList.toggle('active', index === activeIndex);
     });
 }, { passive: true });
 
-document.querySelectorAll('.rental-creator-tool').forEach(tool => {
+document.querySelectorAll('.announcement-tool').forEach(tool => {
     tool.addEventListener('click', () => {
-        document.querySelectorAll('.rental-creator-tool').forEach(item => {
+        document.querySelectorAll('.announcement-tool').forEach(item => {
             const selected = item === tool;
             item.classList.toggle('active', selected);
             item.setAttribute('aria-pressed', String(selected));
@@ -2778,7 +2901,7 @@ document.querySelectorAll('.rental-creator-tool').forEach(tool => {
     });
 });
 
-document.querySelectorAll('.beach-section .glass-button').forEach(button => {
+document.querySelectorAll('.program-section .program-save-btn').forEach(button => {
     button.addEventListener('click', function() {
         const icon = this.querySelector('i');
         icon.classList.toggle('fa-regular');
@@ -2790,13 +2913,13 @@ document.querySelectorAll('.beach-section .glass-button').forEach(button => {
     });
 });
 
-document.getElementById('createTrip')?.addEventListener('click', function() {
-    window.alert('Start Your Journey!');
+document.getElementById('feedbackButton')?.addEventListener('click', function() {
+    window.alert(translations[selectedLanguage].journeyStarted);
 });
 
-document.querySelectorAll('.rental-nav-item').forEach(item => {
+document.querySelectorAll('.main-nav-item').forEach(item => {
     item.addEventListener('click', () => {
-        document.querySelectorAll('.rental-nav-item').forEach(nav => {
+        document.querySelectorAll('.main-nav-item').forEach(nav => {
             nav.classList.remove('active');
         });
         item.classList.add('active');
@@ -2850,23 +2973,23 @@ const updateDesktopClock = () => {
 updateDesktopClock();
 setInterval(updateDesktopClock, 1000);
 
-const bottomNav = document.querySelector('.rental-bottom-nav');
-const secondaryAction = document.querySelector('.rental-action-secondary');
+const mainBottomNav = document.querySelector('.main-bottom-nav');
+const secondaryOrganizationAction = document.querySelector('.organization-action-secondary');
 
-if (bottomNav && secondaryAction) {
+if (mainBottomNav && secondaryOrganizationAction) {
     const updateBottomNav = () => {
         if (window.matchMedia('(min-width: 1024px)').matches) {
-            bottomNav.classList.remove('is-fading');
+            mainBottomNav.classList.remove('is-fading');
             return;
         }
 
-        const actionTop = secondaryAction.getBoundingClientRect().top + window.scrollY;
+        const actionTop = secondaryOrganizationAction.getBoundingClientRect().top + window.scrollY;
         const hideThreshold = actionTop - window.innerHeight + 70;
 
         if (window.scrollY >= hideThreshold) {
-            bottomNav.classList.add('is-fading');
+            mainBottomNav.classList.add('is-fading');
         } else {
-            bottomNav.classList.remove('is-fading');
+            mainBottomNav.classList.remove('is-fading');
         }
     };
 
