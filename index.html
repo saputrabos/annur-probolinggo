@@ -667,6 +667,10 @@ button {
     font-size: 11px;
 }
 
+.desktop-news-header {
+    display: none;
+}
+
 .beach-slider {
     display: flex;
     gap: 13px;
@@ -821,6 +825,10 @@ button {
     box-shadow: 0 12px 30px rgba(20,35,60,.19);
 }
 
+.travel-photo-extra {
+    display: none;
+}
+
 .travel-card-content {
     position: relative;
     z-index: 5;
@@ -934,7 +942,7 @@ button {
 }
 
 .friends-description {
-    font-size: 12px;
+    font-size: 11.5px;
     font-weight: 500;
     text-transform: uppercase;
     white-space: nowrap;
@@ -1236,6 +1244,16 @@ button {
     display: none;
 }
 
+.desktop-youtube-nav,
+.desktop-calendar-nav,
+.desktop-clock-nav {
+    display: none;
+}
+
+.desktop-clock-panel {
+    display: none;
+}
+
 /* =========================
    RESPONSIVE
 ========================= */
@@ -1387,6 +1405,98 @@ button {
         max-width: 1180px;
     }
 
+    .content {
+        display: none;
+    }
+
+    .rental-bottom-nav {
+        left: 24px;
+        bottom: auto;
+        top: 41%;
+        width: 72px;
+        height: 502px;
+        padding: 8px;
+        flex-direction: column;
+        transform: translateY(-50%);
+        border-radius: 28px;
+        background: rgba(255,255,255,.78);
+        box-shadow:
+            0 14px 34px rgba(30,38,48,.18),
+            inset 0 1px 1px rgba(255,255,255,.9);
+    }
+
+    .rental-bottom-nav.is-fading {
+        opacity: 1;
+        transform: translateY(-50%);
+        pointer-events: auto;
+    }
+
+    .rental-nav-item {
+        width: 56px;
+        height: 56px;
+        flex: none;
+        border-radius: 18px;
+        gap: 0;
+        font-size: 11px;
+    }
+
+    .rental-nav-item.active i {
+        width: 48px;
+        height: 48px;
+    }
+
+    .rental-nav-item span {
+        display: none;
+    }
+
+    .desktop-youtube-nav,
+    .desktop-calendar-nav,
+    .desktop-clock-nav {
+        display: flex;
+    }
+
+    .desktop-clock-panel {
+        position: fixed;
+        left: 108px;
+        top: 50%;
+        z-index: 19;
+        width: 138px;
+        min-height: 72px;
+        padding: 13px 16px;
+        display: grid;
+        place-content: center;
+        border: 1px solid rgba(255,255,255,.72);
+        border-radius: 20px;
+        background: rgba(255,255,255,.82);
+        box-shadow: 0 14px 34px rgba(30,38,48,.16);
+        backdrop-filter: blur(18px);
+        -webkit-backdrop-filter: blur(18px);
+        opacity: 0;
+        transform: translateX(-8px);
+        pointer-events: none;
+        transition: opacity .2s ease, transform .2s ease;
+    }
+
+    .desktop-clock-panel.show {
+        opacity: 1;
+        transform: translateX(0);
+    }
+
+    .desktop-clock-time {
+        color: #1a1a1a;
+        font-size: 22px;
+        font-weight: 800;
+        letter-spacing: -.5px;
+    }
+
+    .desktop-clock-date {
+        margin-top: 3px;
+        color: #68727b;
+        font-size: 9px;
+        font-weight: 700;
+        text-align: center;
+    }
+
     .hero {
         height: 520px;
         overflow: hidden;
@@ -1512,7 +1622,7 @@ button {
     .hero-timeline-see-all {
         justify-self: end;
         height: 10px;
-        margin: 4px 2px 0 0;
+        margin: 5px 2px 0 0;
         color: #17212b;
         font-size: 11px;
         font-weight: 800;
@@ -1587,6 +1697,32 @@ button {
         padding: 34px 42px 26px;
     }
 
+    .section-header {
+        padding: 20px 10px 0;
+    }
+
+    .section-title,
+    .beach-title-heading {
+        font-size: 15px;
+        font-weight: 750;
+        letter-spacing: -.6px;
+    }
+
+    .view-all,
+    .beach-view-all {
+        color: #1a1a1a;
+        font-size: 11px;
+        font-weight: 700;
+    }
+
+    .section-subtitle {
+        margin: 0;
+        padding: 5px 10px 20px;
+        color: #858585;
+        font-size: 11px;
+        font-weight: 400;
+    }
+
     .airpods-feature {
         display: flex;
         flex-direction: column;
@@ -1594,12 +1730,31 @@ button {
         padding: 32px 42px;
     }
 
+    .desktop-news-header {
+        display: block;
+        width: 100%;
+    }
+
+    .desktop-news-header .beach-header {
+        padding: 0;
+    }
+
+    .desktop-news-header .beach-title-heading {
+        font-size: 15px;
+        letter-spacing: -.8px;
+    }
+
+    .desktop-news-header .beach-section-subtitle {
+        padding: 7px 0 0;
+        font-size: 12px;
+    }
+
     .rental-carousel {
         width: 100%;
     }
 
     .rental-track {
-        height: 390px;
+        height: 300px;
     }
 
     .rental-post {
@@ -1634,14 +1789,115 @@ button {
         grid-template-columns: 1fr 1fr;
     }
 
+    .rental-action-primary {
+        order: 2;
+    }
+
+    .rental-action-secondary {
+        order: 1;
+        background: rgba(255,255,255,.96);
+    }
+
     .travel-card {
         grid-column: 1;
         max-width: none;
     }
 
+    .travel-card {
+        width: 100%;
+        margin: 0;
+        padding: 38px 24px 28px;
+    }
+
+    .travel-image-area {
+        width: 100%;
+        max-width: none;
+        height: 420px;
+        overflow: hidden;
+    }
+
+    .travel-photo-extra {
+        display: block;
+    }
+
+    .travel-photo-far-left,
+    .travel-photo-far-right {
+        width: 200px;
+        height: 280px;
+        top: 78px;
+        z-index: 1;
+        border-radius: 24px;
+        opacity: .92;
+        filter: saturate(.82);
+    }
+
+    .travel-photo-far-left {
+        left: 1.5%;
+        transform: rotate(-9deg);
+    }
+
+    .travel-photo-far-right {
+        right: 1.5%;
+        transform: rotate(9deg);
+    }
+
+    .travel-photo-left,
+    .travel-photo-right {
+        width: 235px;
+        height: 330px;
+        top: 48px;
+        z-index: 2;
+        border-width: 4px;
+    }
+
+    .travel-photo-left {
+        left: 16%;
+        transform: rotate(-5deg);
+    }
+
+    .travel-photo-right {
+        right: 16%;
+        transform: rotate(5deg);
+    }
+
+    .travel-photo-center {
+        width: 280px;
+        height: 370px;
+        top: 12px;
+        z-index: 4;
+        border-width: 5px;
+        border-radius: 30px;
+        box-shadow: 0 18px 38px rgba(20,35,60,.24);
+    }
+
+    .travel-card-content {
+        padding-top: 10px;
+        background: transparent;
+    }
+
+    .travel-card-content h2 {
+        font-size: 26px;
+    }
+
+    .travel-card-content p {
+        max-width: 620px;
+        margin: 0 auto 18px;
+        font-size: 14px;
+    }
+
+    .create-trip-btn {
+        max-width: 260px;
+        height: 48px;
+        font-size: 13px;
+    }
+
     .booking-reminder-card {
         grid-column: 2;
         align-self: end;
+    }
+
+    .booking-reminder-content p {
+        max-width: 315px;
     }
 }
 
@@ -1654,6 +1910,26 @@ button {
         max-width: 430px;
         border-radius: 0;
         box-shadow: none;
+    }
+
+    .rental-bottom-nav .rental-nav-item:nth-child(2) {
+        order: 1;
+    }
+
+    .rental-bottom-nav .rental-nav-item:nth-child(3) {
+        order: 2;
+    }
+
+    .rental-bottom-nav .rental-nav-item:nth-child(1) {
+        order: 3;
+    }
+
+    .rental-bottom-nav .rental-nav-item:nth-child(7) {
+        order: 4;
+    }
+
+    .rental-bottom-nav .rental-nav-item:nth-child(8) {
+        order: 5;
     }
 }
 
@@ -1862,6 +2138,13 @@ button {
     </main>
 
     <section class="airpods-feature" aria-label="AirPods inspiration">
+        <section class="desktop-news-header" aria-label="Agenda terbaru">
+            <div class="beach-header">
+                <h2 class="beach-title-heading" data-i18n="topChoice">Agenda Terbaru</h2>
+                <a href="#" class="beach-view-all" data-i18n="viewAll">Lihat semua</a>
+            </div>
+            <p class="beach-section-subtitle" data-i18n="tripPrompt">Lihat Acara Pondok Pesantren</p>
+        </section>
         <section class="rental-carousel" aria-label="AirPods post carousel">
             <div class="rental-track">
                 <article class="rental-post" role="link" tabindex="0"
@@ -2056,6 +2339,9 @@ button {
 
         <div class="travel-card">
             <div class="travel-image-area">
+                <img class="travel-photo travel-photo-extra travel-photo-far-left"
+                    src="https://i.pinimg.com/736x/0f/1f/53/0f1f53ad3360ce3bcbe69708ce9e1d89.jpg"
+                    alt="Suasana perjalanan santri">
                 <img class="travel-photo travel-photo-left"
                     src="https://i.pinimg.com/736x/d4/96/a3/d496a339333c6a2c2571d6b2271441f6.jpg"
                     alt="Pemandangan perjalanan">
@@ -2065,6 +2351,9 @@ button {
                 <img class="travel-photo travel-photo-center"
                     src="https://i.pinimg.com/736x/94/6a/cb/946acbfa0bfee53834165291146cc0f0.jpg"
                     alt="Pemandangan dari pesawat">
+                <img class="travel-photo travel-photo-extra travel-photo-far-right"
+                    src="https://i.pinimg.com/736x/94/2f/62/942f62dc02a92dd97ae4bad816573219.jpg"
+                    alt="Kegiatan dan kebersamaan santri">
             </div>
 
             <div class="travel-card-content">
@@ -2087,24 +2376,39 @@ button {
             </div>
         </div>
 
-        <nav class="rental-bottom-nav" aria-label="Navigasi utama">
-            <button class="rental-nav-item">
-                <i class="fa-brands fa-whatsapp"></i><span data-i18n="whatsapp">WhatsApp</span>
-            </button>
-            <button class="rental-nav-item">
-                <i class="fa-solid fa-camera"></i><span data-i18n="gallery">Galeri</span>
-            </button>
-            <button class="rental-nav-item active" aria-current="page">
-                <i class="fa-solid fa-house"></i><span data-i18n="home">Beranda</span>
-            </button>
-            <button class="rental-nav-item">
-                <i class="fa-solid fa-earth-asia"></i><span data-i18n="news">Berita</span>
-            </button>
-            <button class="rental-nav-item">
-                <i class="fa-solid fa-location-dot"></i><span data-i18n="location">Lokasi</span>
-            </button>
-        </nav>
     </section>
+
+    <nav class="rental-bottom-nav" aria-label="Navigasi utama">
+        <button class="rental-nav-item active" aria-current="page" aria-label="Beranda">
+            <i class="fa-solid fa-house"></i><span data-i18n="home">Beranda</span>
+        </button>
+        <button class="rental-nav-item" aria-label="WhatsApp">
+            <i class="fa-brands fa-whatsapp"></i><span data-i18n="whatsapp">WhatsApp</span>
+        </button>
+        <button class="rental-nav-item" aria-label="Galeri">
+            <i class="fa-solid fa-camera"></i><span data-i18n="gallery">Galeri</span>
+        </button>
+        <button class="rental-nav-item desktop-youtube-nav" type="button" aria-label="YouTube">
+            <i class="fa-brands fa-youtube"></i><span>YouTube</span>
+        </button>
+        <button class="rental-nav-item desktop-calendar-nav" type="button" aria-label="Kalender Pendidikan">
+            <i class="fa-solid fa-calendar-days"></i><span data-i18n="compareModels">Kalender Pendidikan</span>
+        </button>
+        <button class="rental-nav-item desktop-clock-nav" type="button" aria-label="Jam">
+            <i class="fa-solid fa-clock"></i><span>Jam</span>
+        </button>
+        <button class="rental-nav-item" aria-label="Berita">
+            <i class="fa-solid fa-earth-asia"></i><span data-i18n="news">Berita</span>
+        </button>
+        <button class="rental-nav-item" aria-label="Lokasi">
+            <i class="fa-solid fa-location-dot"></i><span data-i18n="location">Lokasi</span>
+        </button>
+    </nav>
+
+    <aside class="desktop-clock-panel" aria-live="polite" aria-label="Jam sekarang">
+        <div class="desktop-clock-time">00:00</div>
+        <div class="desktop-clock-date"></div>
+    </aside>
 
 </div>
 
@@ -2177,9 +2481,9 @@ const translations = {
         heroSubtitle: 'Pondok Pesantren An-Nur Sumber Taman',
         searchPlaceholder: 'Cari Informasi Kami di Sini',
         filterToggle: 'Buka filter',
-        topChoice: 'Agenda Terbaru',
+        topChoice: 'Berita Terbaru',
         viewAll: 'Lihat semua',
-        tripPrompt: 'Lihat Acara Pondok Pesantren',
+        tripPrompt: 'Lihat Artikel Teratas Pondok Pesantren',
         filterHeading: 'Pilih kategori ',
         all: 'Semua',
         luxury: 'Masyarakat',
@@ -2206,13 +2510,13 @@ const translations = {
         specializationProgram: 'Program Peminatan',
         coreProgram: 'Program Inti',
         annurInstitutions: 'Lembaga An-Nur',
-        exploreOtherInfo: 'Jelajahi informasi lainnya',
+        exploreOtherInfo: 'Jelajahi Website Kami Yang Lain',
         sorogan: 'Sorogan',
         quranStudy: 'Ngaji',
         languageClass: 'Kelas Bahasa',
-        feedbackTitle: 'Kirimkan Kritik & Saran Anda',
-        feedbackText: 'Sampaikan kritik dan saran Anda untuk membantu kami menjadi lebih baik.',
-        sendNow: 'Kirimkan Sekarang',
+        feedbackTitle: 'Agenda Pondok Pesantren',
+        feedbackText: 'Aktifkan notifikasi di telponmu agar tidak melewatkan acara terbaru pondok pesantren.',
+        sendNow: 'Lihat Sekarang',
         poweredBy: 'Didukung oleh An-Nur Probolinggo',
         officialWebsite: 'Website resmi An-Nur Probolinggo sebagai pusat informasi pendidikan.',
         editorialTeam: 'Tim Redaksi',
@@ -2496,14 +2800,66 @@ document.querySelectorAll('.rental-nav-item').forEach(item => {
             nav.classList.remove('active');
         });
         item.classList.add('active');
+
+        if (item.classList.contains('desktop-youtube-nav')) {
+            window.open(
+                'https://www.youtube.com/results?search_query=Pondok+Pesantren+An-Nur+Probolinggo',
+                '_blank',
+                'noopener,noreferrer'
+            );
+        }
+
+        if (item.classList.contains('desktop-calendar-nav')) {
+            document.querySelector('.hero-timeline')?.scrollIntoView({
+                behavior: 'smooth',
+                block: 'center'
+            });
+        }
+
+        if (item.classList.contains('desktop-clock-nav')) {
+            document.querySelector('.desktop-clock-panel')?.classList.toggle('show');
+        } else {
+            document.querySelector('.desktop-clock-panel')?.classList.remove('show');
+        }
     });
 });
+
+const desktopClockTime = document.querySelector('.desktop-clock-time');
+const desktopClockDate = document.querySelector('.desktop-clock-date');
+
+const updateDesktopClock = () => {
+    const now = new Date();
+
+    if (desktopClockTime) {
+        desktopClockTime.textContent = new Intl.DateTimeFormat('id-ID', {
+            hour: '2-digit',
+            minute: '2-digit',
+            hour12: false
+        }).format(now);
+    }
+
+    if (desktopClockDate) {
+        desktopClockDate.textContent = new Intl.DateTimeFormat('id-ID', {
+            weekday: 'short',
+            day: 'numeric',
+            month: 'short'
+        }).format(now);
+    }
+};
+
+updateDesktopClock();
+setInterval(updateDesktopClock, 1000);
 
 const bottomNav = document.querySelector('.rental-bottom-nav');
 const secondaryAction = document.querySelector('.rental-action-secondary');
 
 if (bottomNav && secondaryAction) {
     const updateBottomNav = () => {
+        if (window.matchMedia('(min-width: 1024px)').matches) {
+            bottomNav.classList.remove('is-fading');
+            return;
+        }
+
         const actionTop = secondaryAction.getBoundingClientRect().top + window.scrollY;
         const hideThreshold = actionTop - window.innerHeight + 70;
 

@@ -4,7 +4,11 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Minimalist Profile Footer</title>
+<title>Kartu Apresiasi</title>
+
+<!-- Font Awesome -->
+<link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
 
 <style>
 * {
@@ -14,74 +18,408 @@
 }
 
 body {
-    font-family: Arial, Helvetica, sans-serif;
-}
-
-/* FOOTER */
-.profile-footer {
-    width: 100%;
-    min-height: 150px;
-    background: #edf0f7;
+    min-height: 100vh;
     display: flex;
     justify-content: center;
     align-items: center;
-    padding: 25px 15px;
-    text-align: center;
+    padding: 35px;
+    font-family: Arial, Helvetica, sans-serif;
+    background: #f4f6fa;
 }
 
-/* CONTENT */
-.footer-content {
+/* CARD UTAMA */
+.card {
+    position: relative;
+    width: 100%;
+    max-width: 1050px;
+    min-height: 560px;
+    padding: 55px 60px;
+    overflow: hidden;
+    border-radius: 32px;
+    background:
+        radial-gradient(circle at 90% 10%,
+        rgba(255,255,255,.65), transparent 32%),
+        linear-gradient(125deg,
+        #eaf2f4 0%,
+        #c6ddeb 45%,
+        #2181d5 100%);
+    box-shadow:
+        0 15px 45px rgba(31, 91, 150, .13),
+        inset 0 0 0 1px rgba(255,255,255,.5);
+}
+
+/* DEKORASI */
+.card::before {
+    content: "";
+    position: absolute;
+    width: 420px;
+    height: 420px;
+    right: -170px;
+    top: 120px;
+    background: rgba(255,255,255,.08);
+    border-radius: 50%;
+    filter: blur(30px);
+}
+
+.card::after {
+    content: "";
+    position: absolute;
+    width: 100%;
+    height: 2px;
+    top: 15px;
+    left: 0;
+    background: rgba(255,255,255,.65);
+}
+
+/* HEADER */
+.header {
+    display: flex;
+    align-items: center;
+    gap: 22px;
+    position: relative;
+    z-index: 2;
+}
+
+.logo {
+    width: 72px;
+    height: 72px;
+    min-width: 72px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: #1874d4;
+    color: white;
+    border-radius: 50%;
+    font-size: 35px;
+    box-shadow: 0 5px 15px rgba(0, 91, 190, .15);
+}
+
+.header h2 {
+    color: #202c39;
+    font-size: 30px;
+    font-weight: 700;
+    letter-spacing: -.5px;
+}
+
+/* UCAPAN */
+.description {
+    position: relative;
+    z-index: 2;
+    margin-top: 30px;
+    max-width: 850px;
+    color: #62717d;
+    font-size: 20px;
+    line-height: 1.65;
+    font-weight: 400;
+}
+
+/* BAGIAN BAWAH */
+.bottom {
+    position: relative;
+    z-index: 2;
+    display: flex;
+    align-items: flex-end;
+    justify-content: space-between;
+    gap: 40px;
+    margin-top: 35px;
+}
+
+/* KOLASE FOTO */
+.photo-area {
+    position: relative;
+    width: 48%;
+    height: 265px;
+    flex-shrink: 0;
+}
+
+.photo {
+    position: absolute;
+    overflow: hidden;
+    border-radius: 25px;
+    border: 4px solid rgba(255,255,255,.5);
+    box-shadow: 0 8px 20px rgba(30, 73, 115, .17);
+    transition: .35s ease;
+}
+
+.photo img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+}
+
+.photo:hover {
+    transform: translateY(-8px) rotate(0deg) !important;
+    z-index: 10;
+}
+
+/* FOTO KIRI */
+.photo.one {
+    width: 48%;
+    height: 190px;
+    left: 0;
+    bottom: 10px;
+    transform: rotate(-9deg);
+    z-index: 1;
+}
+
+/* FOTO TENGAH */
+.photo.two {
+    width: 49%;
+    height: 225px;
+    left: 27%;
+    bottom: 0;
+    transform: rotate(-3deg);
+    z-index: 3;
+}
+
+/* FOTO KANAN */
+.photo.three {
+    width: 42%;
+    height: 200px;
+    right: 0;
+    top: 0;
+    transform: rotate(8deg);
+    z-index: 2;
+}
+
+/* TOMBOL */
+.action-area {
+    width: 48%;
     display: flex;
     flex-direction: column;
+    gap: 16px;
+    padding-bottom: 8px;
+}
+
+.action-row {
+    display: flex;
+    gap: 15px;
+    width: 100%;
+}
+
+.btn {
+    height: 66px;
+    border-radius: 50px;
+    display: flex;
+    justify-content: center;
     align-items: center;
-}
-
-/* PROFILE IMAGE */
-.profile-image {
-    width: 42px;
-    height: 42px;
-    border-radius: 50%;
-    object-fit: cover;
-    object-position: center;
-    border: 2px solid rgba(255,255,255,0.8);
-    margin-bottom: 16px;
-    transition: transform 0.3s ease;
-}
-
-.profile-image:hover {
-    transform: scale(1.12);
-}
-
-/* NAME */
-.profile-name {
-    font-size: 16px;
-    font-weight: 700;
-    color: #17191e;
-    margin-bottom: 6px;
-    letter-spacing: -0.4px;
-}
-
-/* FOLLOW LINK */
-.follow-link {
-    font-size: 13px;
-    font-weight: 400;
-    color: #92949b;
     text-decoration: none;
-    transition: all 0.3s ease;
+    cursor: pointer;
+    font-family: inherit;
+    font-size: 18px;
+    font-weight: 500;
+    transition: .25s ease;
+    border: 1.5px solid rgba(255,255,255,.6);
 }
 
-.follow-link:hover {
-    color: #17191e;
+/* TOMBOL UTAMA */
+.btn-main {
+    flex: 1;
+    color: #53677b;
+    background: rgba(255,255,255,.78);
 }
 
-/* RESPONSIVE */
-@media (max-width: 480px) {
-    .profile-footer {
-        min-height: 145px;
+.btn-main:hover {
+    background: white;
+    transform: translateY(-3px);
+    box-shadow: 0 8px 20px rgba(0, 75, 150, .13);
+}
+
+/* TOMBOL IKON */
+.btn-icon {
+    width: 75px;
+    min-width: 75px;
+    color: white;
+    background: rgba(35, 125, 204, .2);
+    border: 1.5px solid rgba(255,255,255,.5);
+    font-size: 21px;
+}
+
+.btn-icon:hover {
+    background: rgba(255,255,255,.25);
+    transform: translateY(-3px);
+}
+
+/* MODAL */
+.modal {
+    position: fixed;
+    inset: 0;
+    background: rgba(12, 29, 48, .75);
+    backdrop-filter: blur(7px);
+    display: none;
+    align-items: center;
+    justify-content: center;
+    padding: 20px;
+    z-index: 999;
+}
+
+.modal.active {
+    display: flex;
+}
+
+.modal-content {
+    position: relative;
+    background: white;
+    width: 100%;
+    max-width: 750px;
+    border-radius: 22px;
+    padding: 25px;
+    animation: show .3s ease;
+}
+
+@keyframes show {
+    from {
+        opacity: 0;
+        transform: scale(.9);
+    }
+    to {
+        opacity: 1;
+        transform: scale(1);
+    }
+}
+
+.modal-content h3 {
+    color: #263b50;
+    margin-bottom: 20px;
+    font-size: 22px;
+}
+
+.modal-content img,
+.modal-content video {
+    width: 100%;
+    max-height: 65vh;
+    object-fit: contain;
+    border-radius: 12px;
+}
+
+.close {
+    position: absolute;
+    top: 18px;
+    right: 20px;
+    border: none;
+    background: #edf2f7;
+    color: #263b50;
+    width: 35px;
+    height: 35px;
+    border-radius: 50%;
+    cursor: pointer;
+    font-size: 17px;
+}
+
+/* RESPONSIVE TABLET */
+@media (max-width: 800px) {
+    body {
+        padding: 20px;
     }
 
-    .profile-name {
+    .card {
+        padding: 40px 35px;
+        min-height: auto;
+    }
+
+    .bottom {
+        gap: 25px;
+    }
+
+    .photo-area {
+        height: 210px;
+    }
+
+    .photo.one {
+        height: 145px;
+    }
+
+    .photo.two {
+        height: 175px;
+    }
+
+    .photo.three {
+        height: 155px;
+    }
+
+    .btn {
+        height: 55px;
         font-size: 15px;
+    }
+
+    .btn-icon {
+        width: 55px;
+        min-width: 55px;
+    }
+}
+
+/* RESPONSIVE HP */
+@media (max-width: 580px) {
+    body {
+        padding: 15px;
+        align-items: center;
+    }
+
+    .card {
+        padding: 28px 23px;
+        border-radius: 23px;
+    }
+
+    .header {
+        gap: 14px;
+    }
+
+    .logo {
+        width: 52px;
+        height: 52px;
+        min-width: 52px;
+        font-size: 25px;
+    }
+
+    .header h2 {
+        font-size: 20px;
+    }
+
+    .description {
+        font-size: 14px;
+        line-height: 1.6;
+        margin-top: 20px;
+    }
+
+    .bottom {
+        flex-direction: column;
+        align-items: stretch;
+        gap: 25px;
+        margin-top: 25px;
+    }
+
+    .photo-area {
+        width: 100%;
+        height: 190px;
+    }
+
+    .photo.one {
+        height: 140px;
+    }
+
+    .photo.two {
+        height: 165px;
+    }
+
+    .photo.three {
+        height: 145px;
+    }
+
+    .action-area {
+        width: 100%;
+        gap: 10px;
+    }
+
+    .btn {
+        height: 48px;
+        font-size: 14px;
+    }
+
+    .btn-icon {
+        width: 50px;
+        min-width: 50px;
+        font-size: 16px;
     }
 }
 </style>
@@ -89,38 +427,165 @@ body {
 
 <body>
 
-<footer class="profile-footer">
-    <div class="footer-content">
+<div class="card">
 
-        <a href="https://instagram.com/" target="_blank">
-            <img
-                class="profile-image"
-                src="https://images.unsplash.com/photo-1534528741775-53994a69daeb?w=120&h=120&fit=crop&crop=faces"
-                alt="Profile"
-                onerror="this.style.display='none'"
-            >
-        </a>
+    <!-- HEADER -->
+    <div class="header">
+        <div class="logo">
+            <i class="fa-solid fa-fire-flame-curved"></i>
+        </div>
 
-        <h3 class="profile-name">
-            © 2025 Mediatech An-Nur II. All Rights Reserved.
-        </h3>
+        <h2>Alamsyah Almalibari</h2>
+    </div>
 
-        <a
-            href="https://instagram.com/"
-            target="_blank"
-            class="follow-link"
-            id="followLink"
-        >
-            Follow me
-        </a>
+    <!-- UCAPAN -->
+    <p class="description">
+        Selamat kepada Ananda Alam atas keberhasilannya meraih
+        juara 3 lomba baca kitab pada acara haul ke-14 Al-Huda.
+    </p>
+
+    <!-- BAGIAN FOTO DAN TOMBOL -->
+    <div class="bottom">
+
+        <!-- KOLASE FOTO -->
+        <div class="photo-area">
+
+            <div class="photo one">
+                <img src="foto-1.jpg" alt="Dokumentasi 1">
+            </div>
+
+            <div class="photo two">
+                <img src="foto-2.jpg" alt="Dokumentasi 2">
+            </div>
+
+            <div class="photo three">
+                <img src="foto-3.jpg" alt="Dokumentasi 3">
+            </div>
+
+        </div>
+
+        <!-- TOMBOL -->
+        <div class="action-area">
+
+            <div class="action-row">
+                <button class="btn btn-main" onclick="openModal('video')">
+                    Lihat Video
+                </button>
+
+                <button class="btn btn-icon"
+                    onclick="shareCard()"
+                    title="Bagikan">
+                    <i class="fa-solid fa-share-nodes"></i>
+                </button>
+            </div>
+
+            <div class="action-row">
+                <button class="btn btn-main" onclick="openModal('foto')">
+                    Lihat Foto
+                </button>
+
+                <button class="btn btn-icon"
+                    onclick="openModal('foto')"
+                    title="Galeri Foto">
+                    <i class="fa-solid fa-earth-asia"></i>
+                </button>
+            </div>
+
+        </div>
 
     </div>
-</footer>
+</div>
+
+<!-- MODAL -->
+<div class="modal" id="modal" onclick="closeOutside(event)">
+    <div class="modal-content">
+
+        <button class="close" onclick="closeModal()">
+            <i class="fa-solid fa-xmark"></i>
+        </button>
+
+        <h3 id="modalTitle">Dokumentasi</h3>
+
+        <div id="modalBody"></div>
+
+    </div>
+</div>
 
 <script>
-document.getElementById("followLink").addEventListener("click", function() {
-    this.style.opacity = "0.7";
+
+// BUKA MODAL
+function openModal(type) {
+
+    const modal = document.getElementById('modal');
+    const title = document.getElementById('modalTitle');
+    const body = document.getElementById('modalBody');
+
+    modal.classList.add('active');
+
+    if (type === 'video') {
+
+        title.innerText = 'Video Dokumentasi';
+
+        body.innerHTML = `
+            <video controls autoplay>
+                <source src="video.mp4" type="video/mp4">
+                Browser Anda tidak mendukung video.
+            </video>
+        `;
+
+    } else {
+
+        title.innerText = 'Foto Dokumentasi';
+
+        body.innerHTML = `
+            <img src="foto-2.jpg" alt="Foto Dokumentasi">
+        `;
+
+    }
+}
+
+// TUTUP MODAL
+function closeModal() {
+    document.getElementById('modal').classList.remove('active');
+    document.getElementById('modalBody').innerHTML = '';
+}
+
+function closeOutside(event) {
+    if (event.target.id === 'modal') {
+        closeModal();
+    }
+}
+
+// SHARE
+async function shareCard() {
+
+    const shareData = {
+        title: 'Apresiasi Alamsyah Almalibari',
+        text: 'Selamat atas keberhasilannya meraih juara 3 lomba baca kitab pada acara haul ke-14 Al-Huda.'
+    };
+
+    if (navigator.share) {
+        try {
+            await navigator.share(shareData);
+        } catch (error) {
+            // Pengguna membatalkan share
+        }
+    } else {
+        await navigator.clipboard.writeText(
+            shareData.title + '\n' + shareData.text
+        );
+
+        alert('Informasi berhasil disalin!');
+    }
+}
+
+// TUTUP MODAL DENGAN ESC
+document.addEventListener('keydown', function(e) {
+    if (e.key === 'Escape') {
+        closeModal();
+    }
 });
+
 </script>
 
 </body>
